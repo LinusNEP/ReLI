@@ -123,7 +123,7 @@ class RobotConfig(_Section):
 # ------------------------------------------------------------------ language
 class LanguageConfig(_Section):
     fixed: str | None = Field(
-        None, description="BCP-47 tag; when set, language detection is skipped (paper Sec. III-B)"
+        None, description="BCP-47 tag; when set, language detection is skipped"
     )
     default: str = Field("en", description="language before the first utterance")
 

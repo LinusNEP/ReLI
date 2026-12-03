@@ -21,7 +21,7 @@ source ~/reli_env/bin/activate
 pip install --upgrade pip
 ```
 
-For GPU inference, first install the PyTorch build that matches the local CUDA version ([pytorch.org](https://pytorch.org/get-started/locally/)), and then ReLI with the extras setups:
+For GPU inference, first install the PyTorch build that matches the local CUDA version ([pytorch.org](https://pytorch.org/get-started/locally/)), and then ReLI with the extras required by the setup:
 
 ```bash
 pip install reli                       # core: planning, safety, simulator, CLI

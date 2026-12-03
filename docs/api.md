@@ -95,9 +95,6 @@ The full list of options is in {doc}`configuration`.
 
 .. autoclass:: reli.robot.sim.SimRobot
 
-.. automodule:: reli.robot.rosbridge
-   :no-members:
-
 .. autoclass:: reli.robot.rosbridge.RosbridgeRobot
 
 .. autoclass:: reli.robot.rosbridge.RosbridgeCamera
