@@ -51,9 +51,8 @@ copybutton_prompt_text = r"\$ "
 copybutton_prompt_is_regexp = True
 
 # -- HTML ------------------------------------------------------------------------------
-from sphinx.builders.html import StandaloneHTMLBuilder  # noqa: E402
+from sphinx.builders.html import StandaloneHTMLBuilder 
 
-# Animated figures are lossless WebP; "media/<name>.*" resolves to them.
 StandaloneHTMLBuilder.supported_image_types = [
     *StandaloneHTMLBuilder.supported_image_types,
     "image/webp",
@@ -65,6 +64,7 @@ html_baseurl = "https://linusnep.github.io/ReLI/"
 html_static_path = ["_static"]
 html_css_files = ["custom.css"]
 html_show_sourcelink = False
+html_show_sphinx = False  
 html_theme_options = {
     "navigation_depth": 3,
     "collapse_navigation": False,
