@@ -1,7 +1,5 @@
 name: Release
 
-# Publishes to PyPI when a version tag (e.g. v3.0.0) is pushed. Uses PyPI trusted
-# publishing (no API token in the repository).
 on:
   push:
     tags: ["v*"]
