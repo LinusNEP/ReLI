@@ -1,19 +1,17 @@
 # ReLI: Cross-Lingual Language-to-Action Grounding for Human-Robot Interaction
 
+[![Documentation](https://img.shields.io/badge/docs-linusnep.github.io%2FReLI-2a7ae2.svg?logo=readthedocs&logoColor=white)](https://linusnep.github.io/ReLI/)
 [![PyPI](https://img.shields.io/pypi/v/reli-robot.svg)](https://pypi.org/project/reli-robot/)
 [![Python](https://img.shields.io/pypi/pyversions/reli-robot.svg)](https://pypi.org/project/reli-robot/)
-[![Documentation](https://img.shields.io/badge/docs-linusnep.github.io%2FReLI-2a7ae2.svg?logo=readthedocs&logoColor=white)](https://linusnep.github.io/ReLI/)
 [![CI](https://github.com/LinusNEP/ReLI/actions/workflows/ci.yml/badge.svg)](https://github.com/LinusNEP/ReLI/actions/workflows/ci.yml)
 [![arXiv](https://img.shields.io/badge/arXiv-2505.01862-b31b1b.svg)](https://arxiv.org/abs/2505.01862)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/LinusNEP/ReLI/blob/main/LICENSE)
 
 ![ReLI overview](https://raw.githubusercontent.com/LinusNEP/ReLI/main/docs/media/hero.webp)
 
-**Documentation: [linusnep.github.io/ReLI](https://linusnep.github.io/ReLI/)**
+We present ReLI, a framework that enables humans to instruct a mobile robot **in their own language**, written or spoken, and turns the instructions into safe robot actions. A ReLI robot can answer questions, navigate to named destinations and coordinates, find and approach objects it sees, draw shapes, and report what is around it, etc., all in the user's language.
 
-We present ReLI, a framework that enables human to instruct a mobile robot **in their own language**, written or spoken, and turns the instructions into safe robot actions. A ReLI robot can answer questions, navigates to named destinations and coordinates, finds and approaches objects it sees, draws shapes, and reports what is around it, etc., all in the user's language.
-
-This repository provides the guideline to re-implement the corresponding paper [*ReLI: Cross-Lingual Language-to-Action Grounding for Human-Robot Interaction*](https://arxiv.org/abs/2505.01862).
+This repository provides the guidelines to re-implement the corresponding paper [*ReLI: Cross-Lingual Language-to-Action Grounding for Human-Robot Interaction*](https://arxiv.org/abs/2505.01862).
 
 ```text
 "Fahre zwei Meter vor und dreh dich nach rechts."   ->  MOVE 2 m, TURN right 90°
