@@ -32,8 +32,6 @@ python3 -m venv ~/reli_env && source ~/reli_env/bin/activate
 pip install "reli-robot[web]"                 # core + browser interface
 ```
 
-The package is published on PyPI as `reli-robot`; it is imported as `reli` and provides the `reli` command.
-
 From source: `git clone https://github.com/LinusNEP/ReLI.git && pip install -e "ReLI[dev,web]"`.
 
 **With Docker.** The image includes the browser interface, perception, rosbridge and speech:
