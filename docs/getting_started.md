@@ -21,7 +21,7 @@ source ~/reli_env/bin/activate
 pip install --upgrade pip
 ```
 
-For GPU inference, first install the PyTorch build that matches the local CUDA version ([pytorch.org](https://pytorch.org/get-started/locally/)), and then ReLI with the extras required by the setup:
+For GPU inference, first install the PyTorch build that matches the local CUDA version ([pytorch.org](https://pytorch.org/get-started/locally/)), and then install ReLI with the extras required by the setup:
 
 ```bash
 pip install reli-robot                       # core: planning, safety, simulator, CLI
@@ -132,7 +132,7 @@ Instructions can be given in any language, or a mix of languages:
 | *"Go to the kitchen, then come back to the origin."* | Two navigation goals, after consent |
 | *"Draw a square with 1.5 m sides, turning right."* | One `POLYGON` step, expanded into eight primitives |
 | *"Turn to face the plant."* / *"Va vers la chaise."* | Visual grounding, with active search if the object is not in view |
-| *"Wo bist du?"* / *"你看到了什么？"* | Pose report / scene description |
+| *"Wo bist du?"* / *"你看到了什么？"* | Pose report/scene description |
 | *"Move forward."* | The robot asks how far (clarification) |
 | *"stop"*, *"halt"*, *"停"* | Immediate stop, without a model call |
 
