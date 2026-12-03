@@ -108,14 +108,6 @@ reli config -c sim
 
 Configurations can extend each other (`extends: sim`). Example prompts are in [`src/reli/resources/prompts.yaml`](https://github.com/LinusNEP/ReLI/blob/main/src/reli/resources/prompts.yaml) and can be overridden with `prompts_file:`.
 
-## Evaluation
-
-```bash
-reli eval -c sim paper --per-language 20   # IPA, TSR and ART on the bundled test instructions
-```
-
-The test instructions, translations and annotation guidelines are in [`benchmark/`](https://github.com/LinusNEP/ReLI/tree/main/benchmark). See [Evaluation](https://linusnep.github.io/ReLI/evaluation.html).
-
 ## Development
 
 ```bash
