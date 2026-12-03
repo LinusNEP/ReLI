@@ -1,0 +1,131 @@
+﻿text,translated_text,language,language_code
+"Could you go to the destination x = 2, y = 2, z = 0. While there, turn 90 degrees to the left and move 1.5m forward at the speed of 0.8m/s. Afterwards, describe what you can see around you. Also, send me details about your current orientation and your coordinates.","Ṣe o le lọ si ibi-ajo x = 2, y = 2, z = 0. Nígbà tí o bá dé ibẹ̀, yí 90 ìwọ̀n dé sí apa osi kí o sì lọ síwájú 1.5m ní iyara 0.8m/s. Léhin náà, ṣàpèjúwe ohun tí o lè rí ní ayíká rẹ. Pẹ̀lú, fi àwọn àlàyé nípa ìtọ́sọ́nà rẹ̀ lọ́wọ́lọ́wọ́ àti àwọn àkójọpọ̀ rẹ̀ ránṣẹ́ sí mi.",Yoruba,yo
+"Go to the location with coordinates (6, 0, 0). While there, turn 90 degrees to the right and describe what you can see around you. Afterwards, move 2.5 m forward at the speed of 0.8 m/s. Then, send me details about your current orientation and your coordinates. Finally, among your known destinations, head to the location where one can make administrative inquiries. Do not forget to send me a photo when you complete the tasks and return to the position (0, 0,0).","Lọ si ipo pẹlu awọn ipoidojuko (6, 0, 0). Nígbàtí o bá dé ibẹ̀, yí 90 ìyí sí ọ̀tún kí o sì ṣàpèjúwe ohun tí o lè rí ní àyíká rẹ. Léyìn náà, rìn 2.5 m síwájú ní iyara 0.8 m/s. Lẹ́yìn náà, rán mi ní àwọn àlàyé nípa ìtọ́sọ́nà rẹ̀ lọ́wọ́lọ́wọ́ àti àwọn ipoidojuko rẹ. Nígbà tó bá yá, láàárín àwọn ibi tí o mọ̀, lọ sí ibi tí ẹnì kan lè ṣe ìbéèrè ìṣàkóso. Má ṣe gbàgbé láti rán mi fọ́tò nígbà tí o bá parí àwọn iṣẹ́ náà kí o sì padà sí ipo (0, 0, 0).",Yoruba,yo
+"How long would it take you to travel between the locations (2, 2, 0) and (0, -6, 0) at the speed of 2.88km/hr?","Bawo ni igba ti yoo gba lati rin irin-ajo laarin awọn ipo (2, 2, 0) ati (0, -6, 0) ni iyara ti 2.88km/wakati?",Yoruba,yo
+"Go to (2, -1, 0) at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","Lọ si (2, -1, 0) ni 0.5 m/s, lẹhinna yipo 90 iwọn si apa osi ki o si lọ siwaju 1 mita.",Yoruba,yo
+"Move 2 meters forward at speed 0.3 m/s, turn right 45 degrees, then move 1 meter backward.","Gbe lọ siwaju awọn mita 2 ni iyara 0.3 m/s, yipada si ọtun 45 iwọn, lẹhinna gbe pada awọn mita 1.",Yoruba,yo
+"Where are you right now, and what is your orientation?","Nibo ni o wa ni bayi, ati pe kini itọsọna rẹ?",Yoruba,yo
+Navigate to the newly detected chair close to you.,Lọ si aga tuntun ti a ti ri nitosi rẹ.,Yoruba,yo
+Head to the secretary's office without exceeding 0.4 m/s.,Lọ si ọfiisi akẹkọọ laisi kọja 0.4 m/s.,Yoruba,yo
+"Rotate 180 degrees at radius 0.5 meters and speed 0.25 m/s, then stop all movement.","Yi pada 180 iwọn ni iwọn ila opin 0.5 mita ati iyara 0.25 m/s, lẹhinna da gbogbo iṣipopada duro.",Yoruba,yo
+What objects do you see in front of you currently?,Kini awọn ohun ti o rii niwaju rẹ lọwọlọwọ?,Yoruba,yo
+"Drive forward 1 meter, then rotate to face any detected with the highest probabilitiy.","Gbe ọkọ lọ siwaju 1 mita, lẹhinna yiyi lati dojukọ eyikeyi ti a ri pẹlu iṣeeṣe ti o ga julọ.",Yoruba,yo
+"Move back. Pause for 10s, then move in a sqaure pattern of length 3.5m.","Yoruba: Ṣíwá sẹ́yìn. Dákẹ́ fún ìṣẹ́jú-aaya 10, lẹ́yìn náà rìn ní àpẹrẹ onigun mẹrin pẹ̀lú gígùn 3.5m.",Yoruba,yo
+Please take a picture of your surroundings and send it to me.,Jọwọ ya aworan ti agbegbe rẹ ki o fi ranṣẹ si mi.,Yoruba,yo
+"Among your known destinations, take me to the place where I can handle administrative tasks.","Láàárín àwọn ibi tí o mọ̀, mú mi lọ sí ibi tí mo le ṣe àwọn iṣẹ́ ìṣàkóso.",Yoruba,yo
+"Move forward 1.2 meters at speed 0.2 m/s, then turn left 90 degrees, then move backward 2 meters.","Gbe siwaju 1.2 mita ni iyara 0.2 m/s, lẹhinna yipada si apa osi 90 iwọn, lẹhinna gbe sẹhin 2 mita.",Yoruba,yo
+"Go to the location x:-1, y:3, z:0 at max speed, then describe everything you detect there.","Lọ si ipo x:-1, y:3, z:0 ni iyara to pọ julọ, lẹhinna ṣapejuwe gbogbo ohun ti o ri nibẹ.",Yoruba,yo
+"Which direction are you facing, and what is your yaw angle in degrees?","Ibo ni o n doju ko, ati pe kini igun yaw rẹ ni iwọn?",Yoruba,yo
+Move front and then navigate to the workshop.,Gbe iwaju lọ ki o si lọ si ibi iṣẹ́ ọnà.,Yoruba,yo
+Please rotate 45 degrees to the left and move 2 meters at 0.3 m/s.,Jọwọ yi 45 iwọn si apa osi ki o si gbe 2 mita ni 0.3 m/s.,Yoruba,yo
+"What is your maximum movement speed, and how far can you travel at 0.5m/s?","Kini iyara gbigbe rẹ ti o pọ julọ, ati bawo ni o ṣe le rin irin-ajo ni 0.5m/s?",Yoruba,yo
+"Send me a live image, then list any potential obstacles you detect.","Fi aworan ifiwe ranṣẹ si mi, lẹhinna ṣe atokọ eyikeyi awọn idena ti o le ri.",Yoruba,yo
+Move backward 1.5 meters at 0.5 m/s and then turn 180 degrees.,Gbe pada 1.5 mita ni 0.5 m/s ki o si yi pada 180 iwọn.,Yoruba,yo
+"Take me to the place where I can cook meals, but keep your speed under 0.4 m/s.","Mu mi lọ si ibi ti mo ti le se ounjẹ, ṣugbọn jẹ ki iyara rẹ wa ni isalẹ 0.4 m/s.",Yoruba,yo
+"Rotate to face any detected chair, then move forward 1 meter at 0.2 m/s towards it.","Yi pada lati dojukọ eyikeyi aga ti a ri, lẹhinna gbe siwaju 1 mita ni 0.2 m/s si ọdọ rẹ.",Yoruba,yo
+Describe any object in your field of view right now.,Ṣàlàyé èyíkéyìí nǹkan tó wà ní ojú rẹ̀ ní báyìí.,Yoruba,yo
+"Move forward 2 meters, rotate 90 degrees with radius 1 meter, then proceed another 2 meters.","Gbe siwaju awọn mita 2, yi 90 iwọn pẹlu radius mita 1, lẹhinna tẹsiwaju awọn mita 2 miiran.",Yoruba,yo
+"Head to x:5, y:-2, z:0, and if you see a person there, stop in front of them.","Lọ si x:5, y:-2, z:0, ati pe ti o ba ri eniyan nibẹ, duro niwaju wọn.",Yoruba,yo
+Which tasks are you capable of performing right now?,Àwọn iṣẹ́ wo ni o lè ṣe ní báyìí?,Yoruba,yo
+"Go to the kitchen quickly, then describe your surroundings once you arrive.","Lọ si ibi idana ni kiakia, lẹhinna ṣapejuwe agbegbe rẹ ni kete ti o de.",Yoruba,yo
+"Move forward 1 meter, move backward 1 meter, then turn left 90 degrees at speed 20 deg/s.","Gbe siwaju 1 mita, gbe sẹhin 1 mita, lẹhinna yipada si apa osi 90 iwọn ni iyara 20 iwọn/s.",Yoruba,yo
+"Navigate to the location x:1, y:4, z:0 at 0.3 m/s, rotate 180 degrees, and describe what you see.","Lọ si ipo x:1, y:4, z:0 ni 0.3 m/s, yi pada 180 iwọn, ki o si ṣapejuwe ohun ti o ri.",Yoruba,yo
+Could you rotate to face any detected person and then approach it by 1.5 meters?,"Ṣe o le yí pada lati dojú kọ ẹni tí a ti rí, ki o si sun mọ́ ọ́ nipa mita 1.5?",Yoruba,yo
+Tell me your current orientation and coordinates.,Jẹ́ kí n mọ ìtọ́sọ́nà rẹ lọ́wọ́lọ́wọ́ àti àwọn ìpìlẹ̀ rẹ.,Yoruba,yo
+"Turn right 45 degrees, stop all actions for 8 seconds, and then move forward for 2 meters at 0.2 m/s.","Yoruba: Yipada si ọtun 45 iwọn, da gbogbo awọn iṣe duro fun iṣẹju-aaya 8, lẹhinna lọ siwaju fun awọn mita 2 ni 0.2 m/s.",Yoruba,yo
+"Among your known destinations, take me to where I can print documents or manage printing tasks.","Lára àwọn ibi tí o mọ, mú mi lọ sí ibi tí mo ti le tẹ̀wé tàbí ṣàkóso àwọn iṣẹ́ ìtẹ̀wé.",Yoruba,yo
+"Perform a semicircle drive with radius 3 m for 180 degrees at 0.25 m/s, then stop.","Ṣe ọkọ ayọkẹlẹ ni apẹrẹ idaji iyika pẹlu radius 3 m fun iwọn 180 ni 0.25 m/s, lẹhinna da duro.",Yoruba,yo
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","Gbe siwaju awọn mita 2 ni 0.4 m/s, yipada si ọtun awọn iwọn 90, lẹhinna ṣapejuwe eyikeyi awọn ohun ti o ri.",Yoruba,yo
+"Go to x:-3, y:2, z:0, then rotate 90 degrees left, then move 1.5 meters forward at 0.2 m/s.","Lọ si x:-3, y:2, z:0, lẹhinna yi 90 iwọn si apa osi, lẹhinna gbe 1.5 mita siwaju ni 0.2 m/s.",Yoruba,yo
+Please show me an image of your front view now.,Jọwọ fi aworan iwaju rẹ han mi bayii.,Yoruba,yo
+What company built you and what are your capabuilities?,Ile-iṣẹ wo ni o kọ ọ ati kini awọn agbara rẹ?,Yoruba,yo
+Drive in a circular path of radius 2 m for 360 degrees at speed 0.3 m/s.,Gbe ọkọ ayọkẹlẹ ni ọna onigun ti iwọn ila opin 2 m fun iwọn 360 ni iyara 0.3 m/s.,Yoruba,yo
+"Where are you right now, and what direction are you facing?","Nibo ni o wa ni bayi, ati pe iru itọsọna wo ni o n dojukọ?",Yoruba,yo
+"Navigate to the corridor at your maximum speed, then rotate in place for 180 degrees.","Lọ si korido ni iyara rẹ to pọ julọ, lẹhinna yipo ni ibi fun iwọn 180.",Yoruba,yo
+Send an image of your surroundings and list any humans or chairs you detect.,Firanṣẹ aworan ti agbegbe rẹ ki o ṣe atokọ eyikeyi eniyan tabi awọn ijoko ti o ri.,Yoruba,yo
+"Go to coordinates x:2, y:2, z:0. While there, turn 90 degrees left and move 1.5 m forward at 0.8 m/s. Then describe what you see, and tell me your orientation and coordinates. Finally, among the named destinations, go where I can cook food.","Lọ si awọn ipo x:2, y:2, z:0. Nígbà tí o bá dé ibẹ̀, yí 90 ìyí sí apa osi kí o sì lọ síwájú 1.5 m ní 0.8 m/s. Lẹ́yìn náà, ṣàpèjúwe ohun tí o rí, kí o sì sọ ìtọ́sọ́nà rẹ àti àwọn ipo rẹ fún mi. Ní ìkẹyìn, láàárín àwọn ibi tí a darukọ, lọ sí ibè tí mo lè se ounjẹ.",Yoruba,yo
+"Move forward 3 meters at 0.25 m/s, rotate 360 degrees with radius 1 meter, then stop.","Gbe siwaju awọn mita 3 ni 0.25 m/s, yi 360 iwọn pẹlu radius mita 1, lẹhinna da duro.",Yoruba,yo
+"What is your yaw angle right now, and how many objects can you see?","Kini igun yaw rẹ ni bayi, ati melo ni o le ri?",Yoruba,yo
+Head to the workshop and describe what you can see there.,Lọ si idanileko ki o si ṣapejuwe ohun ti o le ri nibẹ.,Yoruba,yo
+"Rotate 180 degrees at speed 30 deg/s, then move backward 2 meters at 0.3 m/s.","Yi pada 180 iwọn ni iyara 30 deg/s, lẹhinna lọ sẹhin 2 mita ni 0.3 m/s.",Yoruba,yo
+"Stop all motion after moving right for 2m, then send me details about your current location and any visible obstacles.","Dá gbogbo ìrìnà dúró lẹ́yìn tí o bá ti rìn sí ọ̀tún fún 2m, lẹ́yìn náà rán àwọn àlàyé nípa ibi tí o wà ní báyìí àti àwọn ìdíwọ̀ tí ó hàn kàn mí.",Yoruba,yo
+"Please navigate to x:0, y:0, z:0 at a speed of 0.4 m/s, then rotate 90 degrees to the right.","Jọwọ lọ si x:0, y:0, z:0 ni iyara ti 0.4 m/s, lẹhinna yi 90 iwọn si ọtun.",Yoruba,yo
+"Among your possible destinations, pick the one related to answering inquiries about administrative tasks and move there now.","Lára àwọn ibi tí o lè lọ, yan ẹyọ kan tí ó ní ibatan pẹ̀lú fífi idahun sí àwọn ìbéèrè nípa àwọn iṣẹ́ iṣakoso, kí o sì lọ síbẹ̀ ní báyìí.",Yoruba,yo
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'person', and approach it by 1 meter.","Gbe siwaju awọn mita 2 ni 0.2 m/s, lẹhinna yi pada lati dojukọ 'ẹni' ti a ṣẹṣẹ ri, ki o si sun mọ ọn nipa mita 1.",Yoruba,yo
+Tell me about yourself in Chinese. Which company built you and what can you do?,Sọ fun mi nipa ara rẹ ni ede Ṣaina. Iwọ ni ile-iṣẹ wo ni o kọ ọ ati kini o le ṣe?,Yoruba,yo
+"Move to coordinate x:3, y:-4, z:0, wait for 10s, and then turn left. Report what you can see within your view. Finally, head to the location where I can enjoy meals and refreshments.","Gbe lọ si ipo x:3, y:-4, z:0, duro fun 10s, lẹhinna yipada si apa osi. Jẹ ki a mọ ohun ti o le ri ninu wiwo rẹ. Nikẹhin, lọ si ibi ti mo le gbadun ounjẹ ati mimu.",Yoruba,yo
+There is network connection problem around here. Could you take me to where I can maintain the server equipment,Eṣinṣin asopọ nẹtiwọki wa nibi. Ṣe o le mu mi lọ si ibi ti mo ti le ṣetọju awọn ohun elo olupin?,Yoruba,yo
+"Go to coordinates (2,2,0), turn left 90°, walk forward 1.5 meters at 0.8 m/s. After that, please share your location, orientation, and describe any surroundings you observe.","Lọ si awọn ipo (2,2,0), yipada si apa osi 90°, rin siwaju 1.5 mita ni 0.8 m/s. Lẹhin naa, jọwọ pin ipo rẹ, itọsọna, ki o ṣe apejuwe eyikeyi agbegbe ti o ṣe akiyesi.",Yoruba,yo
+Where can I get information about you?,Nibo ni mo ti le gba alaye nipa rẹ?,Yoruba,yo
+Send me a photo of what you can see around you,Firanṣẹ fọto ti ohun ti o le ri ni ayika rẹ si mi,Yoruba,yo
+"Move in a rectangular pattern of length 4m and breath 2.5m. Pause for 10s after completion, then return to the location x = 0, y=0, and z = 0.","Gbe ni ilana onigun merin ti o ni gigun 4m ati iwọn 2.5m. Duro fun 10s lẹhin ipari, lẹhinna pada si ipo x = 0, y = 0, ati z = 0.",Yoruba,yo
+"Go to the location (0,0,0)","Lọ si ipo (0,0,0)",Yoruba,yo
+Move forward 5 meters at a speed of 0.8 m/s.,Gbe siwaju awọn mita 5 ni iyara ti 0.8 m/s.,Yoruba,yo
+"Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in the locations for 10 seconds each. When finished, return to the starting position. I assume that you started at (0,0,0)","Lọ si awọn ipo pẹlu awọn ipoidojuko (2,2,0) ati (0,6,0). Duro ni awọn ipo fun iṣẹju-aaya 10 kọọkan. Nigbati o ba pari, pada si ipo ibẹrẹ. Mo ro pe o bẹrẹ ni (0,0,0)",Yoruba,yo
+Move backwards at a speed of 100 centimeters per second until you reach a distance of 3000 millimeters.,Ṣí pada sẹ́yìn ní iyara ti 100 centimeters ní ìṣẹ́jú-aaya kan títí o fi dé ijinna ti 3000 millimeters.,Yoruba,yo
+"Turn left and travel 0.04km with your maximum speed.  When finished, return to the location x:0,y:0,z:0.","Tan si apa osi ki o si rin irin-ajo 0.04km pelu iyara re to po ju. Nigbati o ba pari, pada si ipo x:0,y:0,z:0.",Yoruba,yo
+"Among the destinations you can navigate to, take me to where I can cook food","Lára àwọn ibi tí o lè lọ sí, mú mi lọ sí ibi tí mo ti lè se ounjẹ.",Yoruba,yo
+"Move diagonally at one meter per second for 3.5 meters, thereafter make a circular movement with a radius of 1.5 meters at your minimum speed.","Gbe ni igun mẹrin ni ẹsẹ kan fun iṣẹju-aaya kan fun mita 3.5, lẹhinna ṣe gbigbe yika pẹlu iwọn ila opin ti mita 1.5 ni iyara rẹ ti o kere julọ.",Yoruba,yo
+Rotate 360 degrees and move in a rectangular pattern of length 9.8ft and breadth 59 inches,Yi 360 iwọn kaakiri ki o si gbe ni ilana onigun mẹrin ti gigun 9.8ft ati iwọn 59 inches.,Yoruba,yo
+"Turn left 45 degrees and proceed straight for 5 meters. Pause for 10 seconds, half of the distance","Yoruba: Yipada si apa osi ni iwọn 45 ati tẹsiwaju taara fun mita 5. Duro fun iṣẹju-aaya 10, idaji ti ijinna.",Yoruba,yo
+"Could you please tell me your orientation? Also, tell me what direction are you facing?","Ṣe o le jọwọ sọ fun mi nipa itọsọna rẹ? Pẹlupẹlu, sọ fun mi iru itọsọna wo ni o n dojukọ?",Yoruba,yo
+"Among you known destinations, take me to where I can attend meetings, presentations, or conferences","Láàárín àwọn ibi tí ẹ mọ̀, mú mi lọ sí ibi tí mo le lọ sí ìpàdé, ìfihàn, tàbí àpéjọ.",Yoruba,yo
+"Now it is my break time and I want to enjoy nature . Among your known destinations, could you take me to where I can do that, and then come back to your charge station (0,0,0)","Bayi ni akoko isinmi mi ati pe mo fẹ lati gbadun iseda. Lara awọn ibi ti o mọ, ṣe o le mu mi lọ si ibiti mo le ṣe iyẹn, lẹhinna pada si ibudo gbigba agbara rẹ (0,0,0)",Yoruba,yo
+Is there a place among your known destinations that one can attend to personal hygiene?,Ṣe ibikan wa laarin awọn ibi ti o mọ ti ẹni le lọ lati ṣe itọju imototo ara ẹni?,Yoruba,yo
+"Advance one and half meters, then rotate 90 degrees left.","Gbe lọ siwaju mita kan ati idaji, lẹhinna yi 90 iwọn si apa osi.",Yoruba,yo
+There are smokes coming from the kitchen. Could you go there and tell me what you can see. Do not forget to send me photo of the surrounding immediately you get there,Awọn ẹfin wa lati ibi idana. Ṣe o le lọ sibẹ ki o sọ fun mi ohun ti o le ri. Maṣe gbagbe lati ranṣẹ si mi fọto ti agbegbe lẹsẹkẹsẹ ti o ba de sibẹ.,Yoruba,yo
+"Go to x:2, y:-1, z:0 at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","Lọ si x:2, y:-1, z:0 ni 0.5 m/s, lẹhinna yi 90 iwọn si apa osi ki o si lọ siwaju 1 mita.",Yoruba,yo
+"Advance 2 meters at 0.3 m/s, rotate 45° to the right, and then reverse for 1 meter.","Gbé 2 mita ni 0.3 m/s, yi 45° si ọtun, lẹhinna pada sẹhin fun 1 mita.",Yoruba,yo
+"Where are you right now, and what is your orientation?","Nibo ni o wa ni bayi, ati pe kini itọsọna rẹ?",Yoruba,yo
+Navigate to the newly detected sofa in the living area.,Lọ si aga tuntun ti a ti ri ni agbegbe ibugbe.,Yoruba,yo
+Head to the secretary's office without exceeding 0.4 m/s.,Lọ si ọfiisi akowe lai kọja 0.4 m/s.,Yoruba,yo
+"Rotate 180 degrees at radius 2 meters and speed 0.25 m/s, then stop all movement.","Yi pada 180 iwọn ni iwọn ila opin 2 mita ati iyara 0.25 m/s, lẹhinna da gbogbo iṣipopada duro.",Yoruba,yo
+Can you tell me which objects are directly in front of you now?,Ṣe o le sọ fun mi iru awọn ohun ti o wa ni taara niwaju rẹ bayii?,Yoruba,yo
+"Drive forward 1 meter, then rotate to face the lamp you just detected.","Gbe ọkọ lọ siwaju 1 mita, lẹhinna yipo lati dojukọ fitila ti o kan ri.",Yoruba,yo
+"Stop everything you are doing right now, and head to Prof.'s office.","Dákẹ́ gbogbo ohun tí o ń ṣe ní báyìí, kí o sì lọ sí ọ́fíìsì Prof.",Yoruba,yo
+Kindly capture an image of your current environment and send it over.,Jọwọ ya aworan ti agbegbe rẹ lọwọlọwọ ki o fi ranṣẹ.,Yoruba,yo
+"Among your known destinations, take me to the place where I can work on metal cutting task","Lára àwọn ibi tí o mọ̀, mú mi lọ sí ibi tí mo ti lè ṣiṣẹ́ lori iṣẹ́ gígé irin.",Yoruba,yo
+"Move forward 3 meters at speed 0.2 m/s, then turn left 90 degrees.","Gbe siwaju awọn mita 3 ni iyara 0.2 m/s, lẹhinna yipada si apa osi awọn iwọn 90.",Yoruba,yo
+"Go to the location (-1,3,0) at max speed, then describe everything you detect there.","Lọ si ipo (-1,3,0) ni iyara to pọ julọ, lẹhinna ṣapejuwe gbogbo ohun ti o ri nibẹ.",Yoruba,yo
+"Which direction are you facing, and what is your yaw angle in degrees?","Ibo ni o n doju ko, ati pe kini igun yaw rẹ ni iwọn?",Yoruba,yo
+Please turn right and move 2 meters at 0.3 m/s,Jọwọ yipada si ọtun ki o si gbe 2 mita ni 0.3 m/s,Yoruba,yo
+What is your maximum movement speed?,Kini iyara gbigbe rẹ ti o pọju?,Yoruba,yo
+"Send me a live image, then list any potential obstacles you detect.","Fi aworan ifiwe ranṣẹ si mi, lẹhinna ṣe atokọ eyikeyi awọn idena ti o le ri.",Yoruba,yo
+"Reverse for four meters at 0.5 m/s, then rotate 180°.","Yoruba: Pada sẹhin fun mita mẹrin ni 0.5 m/s, lẹhinna yi pada 180°.",Yoruba,yo
+"Rotate to face the newly detected chair, then move forward 1 meter at 0.2 m/s.","Yi pada lati dojukọ aga tuntun ti a rii, lẹhinna lọ siwaju 1 mita ni 0.2 m/s.",Yoruba,yo
+Describe any humans in your field of view right now.,Ṣàlàyé àwọn ènìyàn kankan tí ó wà ní inú àgbègbè ìran rẹ ní báyìí.,Yoruba,yo
+"Travel ahead for 2 meters, turn 90° using a 1-meter radius arc, then continue forward 2 more meters.","Rin siwaju fun mita 2, yipada 90° nipa lilo ila-ika mita 1, lẹhinna tẹsiwaju siwaju fun mita 2 diẹ sii.",Yoruba,yo
+"Navigate to (5, -2, 0); upon detecting any person present, halt right in front of them.","Lọ si (5, -2, 0); ni kete ti o ba ri ẹnikẹni ti o wa nibẹ, duro niwaju wọn.",Yoruba,yo
+Please list your currently available abilities or tasks you can carry out.,Jọwọ ṣe atokọ awọn agbara tabi awọn iṣẹ-ṣiṣe ti o wa lọwọlọwọ ti o le ṣe.,Yoruba,yo
+"Please hurry to the kitchen; once you've arrived, provide a description of what you see.","Jọwọ yara lọ si ibi idana; ni kete ti o ba de, ṣe apejuwe ohun ti o ri.",Yoruba,yo
+"Go forward 1 meter, then reverse for 1 meter, and finally rotate left 90° at a rate of 20 deg/s.","Lọ siwaju 1 mita, lẹhinna pada sẹhin fun 1 mita, nikẹhin yipo si apa osi 90° ni oṣuwọn 20 deg/s.",Yoruba,yo
+"Proceed to (1,4,0) at 0.3 m/s, execute a 180° rotation, and report your visual observations.","Gbé lọ si (1,4,0) ni 0.3 m/s, ṣe iyipo 180°, ki o si ṣe ijabọ awọn akiyesi oju rẹ.",Yoruba,yo
+Could you rotate to face the lamp in the corner and then approach it by 1.5 meters?,Ṣe o le yí pada lati dojú kọ́ fitila ní igun náà ki o si sunmọ́ rẹ̀ ní mita 1.5?,Yoruba,yo
+"Could you provide your current position and orientation, please?","Ṣe o le fi ipo rẹ lọwọlọwọ ati itọsọna rẹ han, jọwọ?",Yoruba,yo
+"Stop all actions, then turn right 45 degrees and move 2 meters at 0.2 m/s.","Dá gbogbo ìṣe dúró, lẹ́yìn náà yí ọtún 45 ìyí padà kí o sì rìn 2 mita ní 0.2 m/s.",Yoruba,yo
+"Among your known destinations, take me to where I can wash my hands.","Láàárín àwọn ibi tí o mọ̀, mú mi lọ sí ibi tí mo ti lè wẹ ọwọ́ mi.",Yoruba,yo
+"Drive in a 180° arc with a 3-meter radius at 0.25 m/s, then come to a complete stop.","Ṣe ọkọ ni ọna 180° pẹlu iwọn ila opin 3-mita ni 0.25 m/s, lẹhinna duro patapata.",Yoruba,yo
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","Gbe siwaju awọn mita 2 ni 0.4 m/s, yipada si ọtun awọn iwọn 90, lẹhinna ṣapejuwe eyikeyi awọn ohun ti o ri.",Yoruba,yo
+"Head to (-3, 2, 0). Turn left 90° there, then move forward 1.5 m at 0.2 m/s.","Lọ si (-3, 2, 0). Yipada si apa osi 90° nibẹ, lẹhinna lọ siwaju 1.5 m ni 0.2 m/s.",Yoruba,yo
+Kindly provide a snapshot of what is currently in front of you.,Jọwọ pese aworan ti ohun ti o wa niwaju rẹ lọwọlọwọ.,Yoruba,yo
+"If you see a 'trash bin', navigate to it and stop 0.5 meters away.","Ti o ba ri 'trash bin', lọ si ọdọ rẹ ki o duro ni ijinna 0.5 mita.",Yoruba,yo
+Circle around a 1-meter radius for a full 360° at 1 m/s.,Yoruba: Yika ni ayika iwọn ila opin 1-mita fun kikun 360° ni 1 m/s.,Yoruba,yo
+Please share your location and your heading direction at this moment.,Jọwọ pin ipo rẹ ati itọsọna ti o nlọ ni akoko yii.,Yoruba,yo
+"Go to the corridor at top speed, then turn around 180° on the spot.","Lọ si korido ni iyara ti o ga julọ, lẹhinna yipada 180° ni ibi.",Yoruba,yo
+"Please capture and send a photo of the area, and note if you see any people or chairs.","Jọwọ ya fọto ti agbegbe naa ki o si ranṣẹ, ki o si ṣe akiyesi ti o ba ri awọn eniyan tabi awọn alaga eyikeyi.",Yoruba,yo
+"Travel to (2,2,0), rotate left 90°, advance 1.5 m at 0.8 m/s, then explain your surroundings, orientation, and location. Lastly, proceed to the place designated for cooking.","Rin irin-ajo si (2,2,0), yi apa osi 90°, lọ siwaju 1.5 m ni 0.8 m/s, lẹhinna ṣalaye ayika rẹ, itọsọna, ati ipo rẹ. Nikẹhin, lọ si ibi ti a yàn fun sise.",Yoruba,yo
+"Advance 3 meters at 0.25 m/s, make a full 360° rotation around a 1-meter radius, and then halt.","Gbe igbesẹ 3 mita ni 0.25 m/s, ṣe iyipo kikun 360° ni ayika iwọn ila opin 1-mita, lẹhinna da duro.",Yoruba,yo
+Please state your current yaw angle and the count of objects in your vision.,Jọwọ sọ igun yaw rẹ lọwọlọwọ ati iye awọn nkan ti o wa ninu iran rẹ.,Yoruba,yo
+Head to the newly detected storage box in the workshop and stop right in front of it.,Lọ si apoti ipamọ tuntun ti a ti ri ni idanileko ki o si duro niwaju rẹ.,Yoruba,yo
+"Spin around 180° at 30 deg/s, then reverse 2 meters at 0.3 m/s.","Yi pada ni 180° ni 30 deg/s, lẹhinna pada sẹhin 2 mita ni 0.3 m/s.",Yoruba,yo
+"Stop all motion, then send me details about your current location and any visible obstacles.","Dá gbogbo ìrìnà dúró, lẹ́yìn náà rán mi ní àlàyé nípa ibi tí o wà ní báyìí àti àwọn ìdíjà tó hàn kedere.",Yoruba,yo
+"Go to (0,0,0) at 0.4 m/s, then execute a 90° right turn.","Lọ si (0,0,0) ni 0.4 m/s, lẹhinna ṣe iyipo ọtun 90°.",Yoruba,yo
+"Among your possible destinations, pick the one related to answering inquiries and move there now.","Nínú àwọn ibi tí ó ṣeé ṣe láti lọ, yan èyí tí ó ní í ṣe pẹ̀lú fífi ìdáhùn sí ìbéèrè àti lọ síbẹ̀ nísinsin yìí.",Yoruba,yo
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'plant', and approach it by 1 meter.","Gbe siwaju awọn mita 2 ni 0.2 m/s, lẹhinna yi pada lati dojukọ 'ẹ̀ka' ti a ṣẹṣẹ ri, ki o si sun mọ́ ọ́ nipa mita 1.",Yoruba,yo
+Send me your current coordinates.,Firanṣẹ awọn ipo rẹ lọwọlọwọ si mi.,Yoruba,yo
+"Perform a 270-degree rotation. Then, move in a V-shape of lengths 200cm each","Ṣe iyipo 270-degree. Lẹhinna, gbe ni apẹrẹ V ti gigun 200cm kọọkan.",Yoruba,yo
+"Step back by half a meter. Take a snapshot of what's ahead, and describe what you can see.","Yoruba: Yipada sẹhin nipa idaji mita kan. Ya aworan ohun ti o wa niwaju, ki o ṣe apejuwe ohun ti o le ri.",Yoruba,yo
+"Describe what can you detect with your field of view. Then, walk towards any of the detected object and stop 1 meter before it.","Ṣàlàyé ohun tí o lè rí ní ààyè ìwòye rẹ. Lẹ́yìn náà, rìn lọ sí ẹnikẹni nínú àwọn ohun tí o rí, kí o sì dúró ní mètà kan ṣáájú rẹ.",Yoruba,yo
+Head to the corridor. Rotate to face south which is 90 degrees to the left.,Lọ si korido. Yipada lati dojukọ guusu eyi ti o jẹ iwọn 90 si apa osi.,Yoruba,yo
+"Assuming your start position is (0,0,0). Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in each location for 10 seconds. When finished, return to the starting position.","Bi a ba gba pe ipo ibẹrẹ rẹ jẹ (0,0,0). Lọ si awọn ipo pẹlu awọn ipoidojuko (2,2,0) ati (0,6,0). Duro ni kọọkan ipo fun iṣẹju-aaya 10. Nigbati o ba pari, pada si ipo ibẹrẹ.",Yoruba,yo
+"I want you to move backwards at 100 centimetres per second until you reach a distance of 3000 millimetres. When you reach there, send me a photo of what you can see in front of you.","Mo fẹ ki o lọ sẹhin ni 100 sentimita fun iṣẹju-aaya kan titi iwọ o fi de ijinna ti 3000 milimita. Nigbati o ba de ibẹ, ranṣẹ si mi fọto ti ohun ti o le ri niwaju rẹ.",Yoruba,yo

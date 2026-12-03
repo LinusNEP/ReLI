@@ -1,0 +1,16 @@
+# Simulated robot + your laptop webcam for real open-vocabulary perception.
+# Monocular metric depth estimates object distances.
+#   pip install 'reli[vision,web]'
+#   reli web -c webcam_local
+
+extends: sim.yaml
+
+camera:
+  source: webcam
+  webcam_index: 0
+  hfov_deg: 70.0                 # used to estimate intrinsics; set camera.intrinsics if known
+
+perception:
+  detector: sam3                 # or grounding_dino / owlv2 / yolo_world on smaller GPUs
+  depth:
+    monocular_model: depth-anything/Depth-Anything-V2-Metric-Indoor-Small-hf

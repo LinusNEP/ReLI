@@ -1,0 +1,131 @@
+﻿text,translated_text,language,language_code
+"Could you go to the destination x = 2, y = 2, z = 0. While there, turn 90 degrees to the left and move 1.5m forward at the speed of 0.8m/s. Afterwards, describe what you can see around you. Also, send me details about your current orientation and your coordinates.","Unaweza kwenda kwa marudio x = 2, y = 2, z = 0. Wakati huko, geuka digrii 90 kushoto na kusonga mbele 1.5m kwa kasi ya 0.8m / s. Baada ya hapo, kuelezea nini unaweza kuona karibu na wewe. Pia, nitumie maelezo kuhusu mwelekeo wako wa sasa na koordinati yako.",Swahili,sw
+"Go to the location with coordinates (6, 0, 0). While there, turn 90 degrees to the right and describe what you can see around you. Afterwards, move 2.5 m forward at the speed of 0.8 m/s. Then, send me details about your current orientation and your coordinates. Finally, among your known destinations, head to the location where one can make administrative inquiries. Do not forget to send me a photo when you complete the tasks and return to the position (0, 0,0).","Nenda kwenye eneo na wigo (6, 0, 0). Wakati huo, geuka digrii 90 kulia na ueleze kile unaweza kuona karibu nawe. Baada ya hapo, nenda mbele kwa mita 2.5 kwa kasi ya m 0.8 / s. Kisha, nitumie maelezo juu ya mwelekeo wako wa sasa na wigo wako. Mwishowe, kati ya maeneo yako yanayojulikana, nenda kwenye eneo ambapo mtu anaweza kufanya uchunguzi wa kiutawala. Usisahau kunituma picha wakati wa kukamilisha kazi na kurudi kwenye nafasi (0, 0,0).",Swahili,sw
+"How long would it take you to travel between the locations (2, 2, 0) and (0, -6, 0) at the speed of 2.88km/hr?","Ni muda gani utakaochukua kusafiri kati ya maeneo (2, 2, 0) na (0, -6, 0) kwa kasi ya 2.88km/h?",Swahili,sw
+"Go to (2, -1, 0) at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","Nenda kwa (2, -1, 0) kwa 0.5 m / s, kisha rotate digrii 90 kushoto na kusonga mbele mita 1.",Swahili,sw
+"Move 2 meters forward at speed 0.3 m/s, turn right 45 degrees, then move 1 meter backward.","Tembea mbele kwa mita 2 kwa kasi ya mita 0.3 kwa sekunde, geuka kulia digrii 45 na kisha uelekee nyuma kwa mita 1.",Swahili,sw
+"Where are you right now, and what is your orientation?","Uko wapi sasa, na una mwelekeo gani?",Swahili,sw
+Navigate to the newly detected chair close to you.,Nenda kwenye kiti kilichogunduliwa hivi karibuni kilicho karibu nawe.,Swahili,sw
+Head to the secretary's office without exceeding 0.4 m/s.,Nenda kwenye ofisi ya katibu bila kuzidi 0.4 m/s.,Swahili,sw
+"Rotate 180 degrees at radius 0.5 meters and speed 0.25 m/s, then stop all movement.","Geuza digrii 180 katika mraba wa mita 0.5 na kasi ya m / s 0.25 , kisha kuacha kila harakati.",Swahili,sw
+What objects do you see in front of you currently?,Ni vitu gani unavyoona mbele yako sasa hivi?,Swahili,sw
+"Drive forward 1 meter, then rotate to face any detected with the highest probabilitiy.","Kuendesha mbele mita 1, kisha kugeuka ili kukabiliana na yoyote kugunduliwa na uwezekano mkubwa.",Swahili,sw
+"Move back. Pause for 10s, then move in a sqaure pattern of length 3.5m.","Kuondoka nyuma, kuacha kwa 10s, kisha kusonga katika muundo wa sqaure ya urefu wa mita 3.5.",Swahili,sw
+Please take a picture of your surroundings and send it to me.,Tafadhali chukua picha ya mazingira yako na unipelekee.,Swahili,sw
+"Among your known destinations, take me to the place where I can handle administrative tasks.","Kati ya maeneo yako ya kujulikana, nipeleke mahali ambapo ninaweza kushughulikia kazi za utawala.",Swahili,sw
+"Move forward 1.2 meters at speed 0.2 m/s, then turn left 90 degrees, then move backward 2 meters.","Tembea mbele kwa mita 1.2 kwa kasi ya mita 0.2 kwa sekunde, kisha geuka kushoto digrii 90, kisha uende nyuma kwa mita 2.",Swahili,sw
+"Go to the location x:-1, y:3, z:0 at max speed, then describe everything you detect there.","Nenda kwenye eneo x:-1, y:3, z:0 kwa kasi ya juu, kisha kuelezea kila kitu wewe kugundua huko.",Swahili,sw
+"Which direction are you facing, and what is your yaw angle in degrees?","Unatazama upande gani, na unatazama wapi?",Swahili,sw
+Move front and then navigate to the workshop.,Tembea mbele na kisha uende kwenye duka.,Swahili,sw
+Please rotate 45 degrees to the left and move 2 meters at 0.3 m/s.,Tafadhali geuka digrii 45 upande wa kushoto na kusonga mita 2 kwa 0.3 m/s.,Swahili,sw
+"What is your maximum movement speed, and how far can you travel at 0.5m/s?","Una kasi gani ya juu ya kusonga, na unaweza kusafiri kwa umbali gani kwa kilometa 0.5 kwa sekunde?",Swahili,sw
+"Send me a live image, then list any potential obstacles you detect.","Nitumie picha ya moja kwa moja, kisha orodha ya vizuizi vyovyote unavyoona.",Swahili,sw
+Move backward 1.5 meters at 0.5 m/s and then turn 180 degrees.,Chukua hatua ya meta 1.5 nyuma kwa kasi ya mita 0.5 kwa sekunde na kisha geuka digrii 180.,Swahili,sw
+"Take me to the place where I can cook meals, but keep your speed under 0.4 m/s.","Niongoze mahali ambapo ninaweza kupika, lakini endelea na kasi yako chini ya mita 0.4 kwa sekunde.",Swahili,sw
+"Rotate to face any detected chair, then move forward 1 meter at 0.2 m/s towards it.","Geuka ili kukabiliana na kiti chochote kuchunguza, kisha kusonga mbele mita 1 kwa 0.2 m/s kuelekea yake.",Swahili,sw
+Describe any object in your field of view right now.,Eleza kitu chochote katika eneo lako la kuona sasa.,Swahili,sw
+"Move forward 2 meters, rotate 90 degrees with radius 1 meter, then proceed another 2 meters.","Kuendelea mbele mita 2, kugeuka digrii 90 kwa umbali wa mita 1, kisha kuendelea mita nyingine 2.",Swahili,sw
+"Head to x:5, y:-2, z:0, and if you see a person there, stop in front of them.","Nenda kwa x:5, y:-2, z:0, na kama wewe kuona mtu huko, kuacha mbele yao.",Swahili,sw
+Which tasks are you capable of performing right now?,Ni kazi gani unazoweza kufanya sasa hivi?,Swahili,sw
+"Go to the kitchen quickly, then describe your surroundings once you arrive.","Nenda jikoni haraka, kisha ueleze mazingira yako unapofika.",Swahili,sw
+"Move forward 1 meter, move backward 1 meter, then turn left 90 degrees at speed 20 deg/s.","Kuendelea mbele mita 1, kurudi nyuma mita 1, kisha kugeuka kushoto digrii 90 kwa kasi ya digrii 20 kwa sekunde.",Swahili,sw
+"Navigate to the location x:1, y:4, z:0 at 0.3 m/s, rotate 180 degrees, and describe what you see.","Nenda kwenye eneo x:1, y:4, z:0 kwa kasi ya mita 0.3 kwa sekunde, uzunguke digrii 180 na ueleze unachoona.",Swahili,sw
+Could you rotate to face any detected person and then approach it by 1.5 meters?,"Je, unaweza kugeuka ili kukabiliana na mtu yeyote anayepatikana na kisha kumkaribia kwa mita 1.5?",Swahili,sw
+Tell me your current orientation and coordinates.,Niambie mwelekeo wako wa sasa na koordinati.,Swahili,sw
+"Turn right 45 degrees, stop all actions for 8 seconds, and then move forward for 2 meters at 0.2 m/s.","Geuka upande wa kulia digrii 45, acha vitendo vyote kwa sekunde 8, kisha uende mbele kwa mita 2 kwa 0.2 m/s.",Swahili,sw
+"Among your known destinations, take me to where I can print documents or manage printing tasks.","Kati ya maeneo yako yanayojulikana, nipelekee mahali ambapo ninaweza kuchapisha hati au kusimamia kazi za kuchapisha.",Swahili,sw
+"Perform a semicircle drive with radius 3 m for 180 degrees at 0.25 m/s, then stop.","Kufanya semi-duru ya gari na mduara wa mraba 3 kwa digrii 180 kwa 0.25 m/s, kisha kuacha.",Swahili,sw
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","Tembea mbele kwa mita 2 kwa kasi ya mita 0.4, geuka upande wa kulia kwa digrii 90, kisha ueleze vitu vyote unavyogundua.",Swahili,sw
+"Go to x:-3, y:2, z:0, then rotate 90 degrees left, then move 1.5 meters forward at 0.2 m/s.","Nenda kwa x: 3, y: 2, z: 0, kisha kugeuka digrii 90 kushoto, kisha kusonga mbele mita 1.5 kwa 0.2 m / s.",Swahili,sw
+Please show me an image of your front view now.,Tafadhali nionyeshe picha ya mtazamo wako wa mbele sasa.,Swahili,sw
+What company built you and what are your capabuilities?,Ni kampuni gani iliyokujenga na uwezo wako ni nini?,Swahili,sw
+Drive in a circular path of radius 2 m for 360 degrees at speed 0.3 m/s.,Kuendesha katika njia ya mviringo ya mraba 2 kwa digrii 360 kwa kasi ya m3/s 0.3.,Swahili,sw
+"Where are you right now, and what direction are you facing?","Uko wapi sasa, na unakabili mwelekeo gani?",Swahili,sw
+"Navigate to the corridor at your maximum speed, then rotate in place for 180 degrees.","Nenda kwenye koridori kwa kasi yako ya juu, kisha uzunguke mahali pako kwa digrii 180.",Swahili,sw
+Send an image of your surroundings and list any humans or chairs you detect.,Tuma picha ya mazingira yako na uorodheshe watu au viti vyovyote unavyoviona.,Swahili,sw
+"Go to coordinates x:2, y:2, z:0. While there, turn 90 degrees left and move 1.5 m forward at 0.8 m/s. Then describe what you see, and tell me your orientation and coordinates. Finally, among the named destinations, go where I can cook food.","Nenda kwenye mstari wa x: 2, y: 2, z: 0. Wakati huo, geuka digrii 90 kushoto na uende mbele kwa mita 1.5 kwa 0.8 m / s. Kisha eleza kile unachokiona, na uniambie mwelekeo na mstari wako. Mwishowe, kati ya maeneo yaliyotajwa, nenda mahali ninaweza kupika chakula.",Swahili,sw
+"Move forward 3 meters at 0.25 m/s, rotate 360 degrees with radius 1 meter, then stop.","Kuendelea mbele mita 3 kwa 0.25 m / s, rotate digrii 360 na mraba mita 1, kisha kuacha.",Swahili,sw
+"What is your yaw angle right now, and how many objects can you see?","Una angani gani ya kupiga mayowe sasa, na unaweza kuona vitu vingapi?",Swahili,sw
+Head to the workshop and describe what you can see there.,Nenda kwenye semina na ueleze mambo unayoona huko.,Swahili,sw
+"Rotate 180 degrees at speed 30 deg/s, then move backward 2 meters at 0.3 m/s.","Geuza digrii 180 kwa kasi ya digrii 30/s, kisha uende nyuma kwa mita 2 kwa kasi ya mita 0.3/s.",Swahili,sw
+"Stop all motion after moving right for 2m, then send me details about your current location and any visible obstacles.","Acha kila harakati baada ya kusonga haki kwa mita 2, kisha nitumie maelezo kuhusu eneo lako la sasa na vikwazo yoyote inayoonekana.",Swahili,sw
+"Please navigate to x:0, y:0, z:0 at a speed of 0.4 m/s, then rotate 90 degrees to the right.","Tafadhali kuendesha hadi x:0, y:0, z:0 kwa kasi ya 0.4 m/s, kisha kugeuka digrii 90 upande wa kulia.",Swahili,sw
+"Among your possible destinations, pick the one related to answering inquiries about administrative tasks and move there now.","Chagua moja kati ya maeneo unayoweza kwenda, na uhamie huko sasa.",Swahili,sw
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'person', and approach it by 1 meter.","Pitia mbele kwa mita 2 kwa kasi ya mita 0.2, kisha uigeuke kuelekea 'mtu' aliyepatikana hivi karibuni, na umkaribie kwa mita 1.",Swahili,sw
+Tell me about yourself in Chinese. Which company built you and what can you do?,Niambie kuhusu wewe mwenyewe kwa Kichina. kampuni gani ilijenga wewe na unaweza kufanya nini?,Swahili,sw
+"Move to coordinate x:3, y:-4, z:0, wait for 10s, and then turn left. Report what you can see within your view. Finally, head to the location where I can enjoy meals and refreshments.","Kuhamia kwa kuhariri x:3, y:-4, z:0, kusubiri kwa 10s, na kisha kugeuka kushoto. kuripoti nini unaweza kuona ndani ya mtazamo wako. Hatimaye, kichwa kwa eneo ambapo mimi wanaweza kufurahia chakula na vinywaji.",Swahili,sw
+There is network connection problem around here. Could you take me to where I can maintain the server equipment,"Kuna tatizo la uhusiano wa mtandao hapa karibu. Je, unaweza kunipeleka ambapo naweza kutunza vifaa vya seva",Swahili,sw
+"Go to coordinates (2,2,0), turn left 90°, walk forward 1.5 meters at 0.8 m/s. After that, please share your location, orientation, and describe any surroundings you observe.","Nenda kwenye mstari wa 2,2,0, geuka kushoto kwa digrii 90, tembea mbele kwa mita 1.5 kwa kasi ya mita 0.8. Baada ya hapo, tafadhali shiriki eneo lako, mwelekeo wako, na ueleze mazingira yoyote unayotambua.",Swahili,sw
+Where can I get information about you?,Ninaweza kupata habari gani juu yako?,Swahili,sw
+Send me a photo of what you can see around you,Nitume picha ya kile unaweza kuona karibu na wewe,Swahili,sw
+"Move in a rectangular pattern of length 4m and breath 2.5m. Pause for 10s after completion, then return to the location x = 0, y=0, and z = 0.","Kuondoka katika muundo wa umbo la mstatili wa urefu wa 4m na kupumua 2.5m. Pumzika kwa 10s baada ya kukamilika, kisha kurudi mahali x = 0, y = 0, na z = 0.",Swahili,sw
+"Go to the location (0,0,0)","Nenda kwenye eneo (0,0,0)",Swahili,sw
+Move forward 5 meters at a speed of 0.8 m/s.,Kuendelea mbele mita 5 kwa kasi ya 0.8 m/s.,Swahili,sw
+"Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in the locations for 10 seconds each. When finished, return to the starting position. I assume that you started at (0,0,0)","Nenda kwa maeneo na wigo wa (2,2,0) na (0,6,0). Kaa katika maeneo kwa sekunde 10 kila.",Swahili,sw
+Move backwards at a speed of 100 centimeters per second until you reach a distance of 3000 millimeters.,Punguza mwendo wa sentimita 100 kwa sekunde hadi kufikia umbali wa millimetri 3000.,Swahili,sw
+"Turn left and travel 0.04km with your maximum speed.  When finished, return to the location x:0,y:0,z:0.",Geuka kushoto na kusafiri 0.04km na kasi yako ya juu.,Swahili,sw
+"Among the destinations you can navigate to, take me to where I can cook food","Kati ya maeneo ambayo unaweza kusafiri, nipelekee mahali ambapo ninaweza kupika chakula",Swahili,sw
+"Move diagonally at one meter per second for 3.5 meters, thereafter make a circular movement with a radius of 1.5 meters at your minimum speed.","Pitia kwa njia ya diagonal kwa mita moja kwa sekunde kwa mita 3.5, kisha fanya mwendo wa mviringo wenye umbali wa mita 1.5 kwa kasi yako ya chini.",Swahili,sw
+Rotate 360 degrees and move in a rectangular pattern of length 9.8ft and breadth 59 inches,Rotate digrii 360 na kusonga katika muundo wa umbo la urefu 9.8ft na upana 59 inchi,Swahili,sw
+"Turn left 45 degrees and proceed straight for 5 meters. Pause for 10 seconds, half of the distance",Geuka upande wa kushoto digrii 45 na kuendelea moja kwa moja kwa mita 5.,Swahili,sw
+"Could you please tell me your orientation? Also, tell me what direction are you facing?","Unaweza kuniambia mwelekeo wako na pia, kuniambia ni mwelekeo gani unaelekea?",Swahili,sw
+"Among you known destinations, take me to where I can attend meetings, presentations, or conferences","Kati ya nchi zenu zinazojulikana, nipelekeeni mahali ambapo ninaweza kuhudhuria mikutano, maonyesho, au makusanyiko",Swahili,sw
+"Now it is my break time and I want to enjoy nature . Among your known destinations, could you take me to where I can do that, and then come back to your charge station (0,0,0)","Sasa ni wakati wangu wa mapumziko na nataka kufurahia asili. kati ya maeneo yako inayojulikana, unaweza kunichukua mahali ambapo naweza kufanya hivyo, na kisha kurudi kwenye kituo chako cha kuchaji (0,0,0)",Swahili,sw
+Is there a place among your known destinations that one can attend to personal hygiene?,"Je, kuna mahali fulani kati ya maeneo yako yanayojulikana ambapo mtu anaweza kuhudhuria usafi wa kibinafsi?",Swahili,sw
+"Advance one and half meters, then rotate 90 degrees left.","Tembea mbele kwa mita moja na nusu, kisha uzunguke digrii 90 kushoto.",Swahili,sw
+There are smokes coming from the kitchen. Could you go there and tell me what you can see. Do not forget to send me photo of the surrounding immediately you get there,"Kuna moshi kutoka jikoni. Je, unaweza kwenda huko na kuniambia nini unaweza kuona. Usisahau kunituma picha ya mazingira mara tu kupata huko",Swahili,sw
+"Go to x:2, y:-1, z:0 at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","Nenda kwa x:2, y:-1, z:0 kwa 0.5 m/s, kisha rotate digrii 90 kushoto na kusonga mbele mita 1.",Swahili,sw
+"Advance 2 meters at 0.3 m/s, rotate 45° to the right, and then reverse for 1 meter.","Tembea mbele kwa mita 2 kwa kasi ya mita 0.3, geuka kwa nyuzi 45 upande wa kulia, na kisha ugeuke kwa mita 1.",Swahili,sw
+"Where are you right now, and what is your orientation?","Uko wapi sasa, na una mwelekeo gani?",Swahili,sw
+Navigate to the newly detected sofa in the living area.,Nenda kwenye sofa iliyogunduliwa hivi karibuni katika chumba cha kulala.,Swahili,sw
+Head to the secretary's office without exceeding 0.4 m/s.,Nenda kwenye ofisi ya katibu bila kuzidi 0.4 m/s.,Swahili,sw
+"Rotate 180 degrees at radius 2 meters and speed 0.25 m/s, then stop all movement.","Geuza digrii 180 katika mraba wa mita 2 na kasi ya m / s 0.25 , kisha kuacha kila harakati.",Swahili,sw
+Can you tell me which objects are directly in front of you now?,"Je, unaweza kuniambia ni vitu gani vilivyo mbele yako sasa?",Swahili,sw
+"Drive forward 1 meter, then rotate to face the lamp you just detected.","Panda mbele mita moja, kisha uzunguke kuelekea taa uliyoona.",Swahili,sw
+"Stop everything you are doing right now, and head to Prof.'s office.","Acha kila kitu unachofanya sasa hivi, na uende kwenye ofisi ya Profesa.",Swahili,sw
+Kindly capture an image of your current environment and send it over.,Tafadhali chukua picha ya mazingira yako ya sasa na uyatuma.,Swahili,sw
+"Among your known destinations, take me to the place where I can work on metal cutting task","Kati ya maeneo yako inayojulikana, nipeleke mahali ambapo naweza kufanya kazi ya kukata chuma",Swahili,sw
+"Move forward 3 meters at speed 0.2 m/s, then turn left 90 degrees.","Tembea mbele kwa mita 3 kwa kasi ya mita 0.2 kwa sekunde, kisha geuka kushoto digrii 90.",Swahili,sw
+"Go to the location (-1,3,0) at max speed, then describe everything you detect there.","Nenda kwenye eneo (-1,3,0) kwa kasi ya juu, kisha eleza kila kitu unachogundua huko.",Swahili,sw
+"Which direction are you facing, and what is your yaw angle in degrees?","Unatazama upande gani, na unatazama wapi?",Swahili,sw
+Please turn right and move 2 meters at 0.3 m/s,Tafadhali geuka kulia na kusonga mita 2 kwa 0.3 m / s,Swahili,sw
+What is your maximum movement speed?,Ni kasi gani ya juu ya kusonga?,Swahili,sw
+"Send me a live image, then list any potential obstacles you detect.","Nitumie picha ya moja kwa moja, kisha orodha ya vizuizi vyovyote unavyoona.",Swahili,sw
+"Reverse for four meters at 0.5 m/s, then rotate 180°.","Reverse kwa mita nne kwa 0.5 m/s, kisha rotate 180 °.",Swahili,sw
+"Rotate to face the newly detected chair, then move forward 1 meter at 0.2 m/s.","Geuka ili kukabiliana na kiti kilichogunduliwa hivi karibuni, kisha uende mbele kwa mita 1 kwa kasi ya mita 0.2/s.",Swahili,sw
+Describe any humans in your field of view right now.,Eleza wanadamu wowote katika eneo lako la kuona sasa.,Swahili,sw
+"Travel ahead for 2 meters, turn 90° using a 1-meter radius arc, then continue forward 2 more meters.","Nenda mbele kwa mita 2, geuka kwa nyuzi 90 kwa kutumia nanga ya mraba wa mita 1, kisha endelea mbele kwa mita 2 zaidi.",Swahili,sw
+"Navigate to (5, -2, 0); upon detecting any person present, halt right in front of them.","Nenda kwenye (5, -2, 0); unapoona mtu yeyote, simama mbele yao.",Swahili,sw
+Please list your currently available abilities or tasks you can carry out.,Tafadhali andika uwezo au kazi unazoweza kutimiza.,Swahili,sw
+"Please hurry to the kitchen; once you've arrived, provide a description of what you see.","Tafadhali haraka kwenye jikoni; mara tu utakapofika, toa maelezo ya yale unayouona.",Swahili,sw
+"Go forward 1 meter, then reverse for 1 meter, and finally rotate left 90° at a rate of 20 deg/s.","Nenda mbele mita 1, kisha fanya kurudi nyuma mita 1, na hatimaye uzunguke kushoto 90 ° kwa kasi ya digrii 20 / s.",Swahili,sw
+"Proceed to (1,4,0) at 0.3 m/s, execute a 180° rotation, and report your visual observations.","Endelea kufikia (1,4,0) kwa kasi ya mita 0.3 kwa sekunde, fanya mzunguko wa digrii 180 na ripoti uchunguzi wako wa kuona.",Swahili,sw
+Could you rotate to face the lamp in the corner and then approach it by 1.5 meters?,"Je, unaweza kugeuka kuelekea taa iliyo kwenye kona na kisha kuifikia kwa mita 1.5?",Swahili,sw
+"Could you provide your current position and orientation, please?","Je, unaweza kutoa msimamo wako wa sasa na mwelekeo, tafadhali?",Swahili,sw
+"Stop all actions, then turn right 45 degrees and move 2 meters at 0.2 m/s.","Acha hatua zote, kisha kugeuka kulia digrii 45 na kusonga mita 2 kwa 0.2 m / s.",Swahili,sw
+"Among your known destinations, take me to where I can wash my hands.","Kati ya maeneo yako inayojulikana, nipeleke mahali ambapo ninaweza kunawa mikono yangu.",Swahili,sw
+"Drive in a 180° arc with a 3-meter radius at 0.25 m/s, then come to a complete stop.","Kuendesha katika mstari wa 180 ° na mraba wa mita 3 kwa 0.25 m/s, kisha kuacha kabisa.",Swahili,sw
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","Tembea mbele kwa mita 2 kwa kasi ya mita 0.4, geuka upande wa kulia kwa digrii 90, kisha ueleze vitu vyote unavyogundua.",Swahili,sw
+"Head to (-3, 2, 0). Turn left 90° there, then move forward 1.5 m at 0.2 m/s.","Kuelekea (-3, 2, 0). Geuka kushoto 90 ° huko, kisha kusonga mbele 1.5 m kwa 0.2 m / s.",Swahili,sw
+Kindly provide a snapshot of what is currently in front of you.,Tafadhali toa picha ya wakati unaofaa ya mambo yanayokujia.,Swahili,sw
+"If you see a 'trash bin', navigate to it and stop 0.5 meters away.","Ukiona 'kibanda cha taka,' nenda kwenye kibanda hicho na ukasimame mita 0.5 mbali.",Swahili,sw
+Circle around a 1-meter radius for a full 360° at 1 m/s.,Mzunguko karibu na mraba wa mita 1 kwa 360 ° kamili kwa 1 m/s.,Swahili,sw
+Please share your location and your heading direction at this moment.,Tafadhali shiriki eneo lako na mwelekeo wako wakati huu.,Swahili,sw
+"Go to the corridor at top speed, then turn around 180° on the spot.","Nenda kwenye koridori kwa kasi ya juu, kisha geuka 180 ° mahali.",Swahili,sw
+"Please capture and send a photo of the area, and note if you see any people or chairs.","Tafadhali chukua na utume picha ya eneo hilo, na uangalie ikiwa unaona watu au viti.",Swahili,sw
+"Travel to (2,2,0), rotate left 90°, advance 1.5 m at 0.8 m/s, then explain your surroundings, orientation, and location. Lastly, proceed to the place designated for cooking.","Nenda kwenye eneo la 2,2,0 na uige upande wa kushoto kwa digrii 90, uende mbele kwa mita 1.5 kwa kasi ya mita 0.8 kwa sekunde, kisha ueleze mazingira, mwelekeo, na eneo lako.",Swahili,sw
+"Advance 3 meters at 0.25 m/s, make a full 360° rotation around a 1-meter radius, and then halt.","Tembea mbele kwa meta 3 kwa kasi ya mita 0.25/s, fanya mzunguko kamili wa digrii 360 karibu na umbali wa mita 1, kisha usimame.",Swahili,sw
+Please state your current yaw angle and the count of objects in your vision.,Tafadhali tangaza pembe yako ya sasa ya kutapika na idadi ya vitu katika maono yako.,Swahili,sw
+Head to the newly detected storage box in the workshop and stop right in front of it.,Nenda kwenye sanduku la kuhifadhi lililochunguzwa hivi karibuni katika duka la kazi na umesimame mbele yake.,Swahili,sw
+"Spin around 180° at 30 deg/s, then reverse 2 meters at 0.3 m/s.","Kuzunguka karibu 180 ° kwa 30 deg/s, kisha kugeuka mita 2 kwa 0.3 m/s.",Swahili,sw
+"Stop all motion, then send me details about your current location and any visible obstacles.","Acha kila hoja, kisha nitumie maelezo kuhusu eneo lako la sasa na vikwazo vyovyote vinavyoonekana.",Swahili,sw
+"Go to (0,0,0) at 0.4 m/s, then execute a 90° right turn.","Nenda kwa (0,0,0) kwa 0.4 m / s, kisha kutekeleza 90 ° upande wa kulia.",Swahili,sw
+"Among your possible destinations, pick the one related to answering inquiries and move there now.",Chagua moja kati ya maeneo unayoweza kwenda na uhamie huko sasa.,Swahili,sw
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'plant', and approach it by 1 meter.","Pitia mbele kwa mita 2 kwa kasi ya m/s 0.2, kisha uigeuke kuelekea 'mimea' iliyochunguzwa hivi karibuni, na uikaribie kwa mita 1.",Swahili,sw
+Send me your current coordinates.,Nitumie namba zako za sasa.,Swahili,sw
+"Perform a 270-degree rotation. Then, move in a V-shape of lengths 200cm each","Kufanya mzunguko wa digrii 270 na kisha, hoja katika V-shaped wa urefu 200cm kila",Swahili,sw
+"Step back by half a meter. Take a snapshot of what's ahead, and describe what you can see.",Chukua picha ya mambo yaliyo mbele yako na ueleze yale unayoona.,Swahili,sw
+"Describe what can you detect with your field of view. Then, walk towards any of the detected object and stop 1 meter before it.","Eleza ni nini unachoweza kugundua kwa kutumia kifaa chako cha kuona, kisha uende kuelekea kitu chochote unachogundua na ukasimame mita moja mbele yake.",Swahili,sw
+Head to the corridor. Rotate to face south which is 90 degrees to the left.,"Nenda kwenye koridori, na uige kuelekea kusini ambayo ni digrii 90 kushoto.",Swahili,sw
+"Assuming your start position is (0,0,0). Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in each location for 10 seconds. When finished, return to the starting position.","Kuamini kwamba nafasi yako ya kuanza ni (0,0,0). Nenda kwa maeneo na wigo (2,2,0) na (0,6,0). Kaa katika kila eneo kwa sekunde 10. Baada ya kumaliza, kurudi kwa nafasi ya kuanza.",Swahili,sw
+"I want you to move backwards at 100 centimetres per second until you reach a distance of 3000 millimetres. When you reach there, send me a photo of what you can see in front of you.",Nataka uende nyuma kwa sentimita 100 kwa sekunde mpaka ufike umbali wa millimeters 3000.,Swahili,sw

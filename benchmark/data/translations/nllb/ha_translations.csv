@@ -1,0 +1,131 @@
+﻿text,translated_text,language,language_code
+"Could you go to the destination x = 2, y = 2, z = 0. While there, turn 90 degrees to the left and move 1.5m forward at the speed of 0.8m/s. Afterwards, describe what you can see around you. Also, send me details about your current orientation and your coordinates.","Za ka iya zuwa ga manufa x = 2, y = 2, z = 0. yayin da akwai, juya 90 digiri zuwa hagu da kuma matsawa 1.5m gaba a gudun 0.8m / s. Bayan haka, bayyana abin da za ka iya gani a kusa da ku. Har ila yau, aika mini daki-daki game da halin yanzu da manufa da kuma ka daidaitattun.",Hausa,ha
+"Go to the location with coordinates (6, 0, 0). While there, turn 90 degrees to the right and describe what you can see around you. Afterwards, move 2.5 m forward at the speed of 0.8 m/s. Then, send me details about your current orientation and your coordinates. Finally, among your known destinations, head to the location where one can make administrative inquiries. Do not forget to send me a photo when you complete the tasks and return to the position (0, 0,0).","Ka je wurin da ke da daidaitattun (6, 0, 0). Yayin da kake can, juya digiri 90 zuwa dama kuma ka bayyana abin da za ka iya gani a kusa da kai. Bayan haka, motsawa 2.5 m gaba da gudun 0.8 m / s. Sa'an nan kuma, aika mini da cikakkun bayanai game da yanayinku na yanzu da kuma daidaitattun ku. A ƙarshe, daga cikin wuraren da kuka sani, je wurin da za a iya yin bincike na gudanarwa. Kada ka manta ka aiko min da hoto lokacin da ka kammala ayyukan kuma ka koma matsayi (0, 0,0).",Hausa,ha
+"How long would it take you to travel between the locations (2, 2, 0) and (0, -6, 0) at the speed of 2.88km/hr?","Yaya tsawon lokacin da za ku yi tafiya tsakanin wurare (2, 2, 0) da (0, -6, 0) a gudun 2.88km/h?",Hausa,ha
+"Go to (2, -1, 0) at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","Ka tafi zuwa (2, -1, 0) a 0.5 m / s, sa'an nan kuma juya 90 digiri zuwa hagu da kuma matsa gaba 1 mita.",Hausa,ha
+"Move 2 meters forward at speed 0.3 m/s, turn right 45 degrees, then move 1 meter backward.","Ka matsa mita 2 gaba da gudun mita 0.3, ka juya dama digiri 45, sannan ka koma baya mita 1.",Hausa,ha
+"Where are you right now, and what is your orientation?","A ina kake yanzu, kuma wane irin hali kake da shi?",Hausa,ha
+Navigate to the newly detected chair close to you.,Ka je wurin da aka gano sabon kujera da ke kusa da kai.,Hausa,ha
+Head to the secretary's office without exceeding 0.4 m/s.,Ka tafi ofishin sakataren ba tare da wuce mita 0.4 a dakika ba.,Hausa,ha
+"Rotate 180 degrees at radius 0.5 meters and speed 0.25 m/s, then stop all movement.","Juya 180 digiri a radius na 0.5 mita da kuma gudun 0.25 m / s, sa'an nan kuma dakatar da dukan motsi.",Hausa,ha
+What objects do you see in front of you currently?,Waɗanne abubuwa kake gani a gabanka a yanzu?,Hausa,ha
+"Drive forward 1 meter, then rotate to face any detected with the highest probabilitiy.","Ka ci gaba da tafiya da mita daya, sannan ka juya ka fuskanci duk wanda aka gano da mafi girman yiwuwar.",Hausa,ha
+"Move back. Pause for 10s, then move in a sqaure pattern of length 3.5m.","Ka yi jinkiri na minti 10, sannan ka yi tafiya a cikin wani tsari na tsawon mita 3.5.",Hausa,ha
+Please take a picture of your surroundings and send it to me.,Don Allah ka ɗauki hoto na kewaye da kai ka aiko min da shi.,Hausa,ha
+"Among your known destinations, take me to the place where I can handle administrative tasks.","Daga cikin wuraren da ka sani, ka kai ni wurin da zan iya gudanar da ayyukan gwamnati.",Hausa,ha
+"Move forward 1.2 meters at speed 0.2 m/s, then turn left 90 degrees, then move backward 2 meters.","Ka ci gaba da tafiya da mita 1.2 a gudun mita 0.2, sannan ka juya hagu digiri 90, sannan ka koma baya da mita 2.",Hausa,ha
+"Go to the location x:-1, y:3, z:0 at max speed, then describe everything you detect there.","Ka je wurin x:-1, y:3, z:0 a matsakaicin gudun, sa'an nan kuma bayyana duk abin da ka gano a can.",Hausa,ha
+"Which direction are you facing, and what is your yaw angle in degrees?","A wace hanya ce kake fuskantar, kuma wane ne kusurwar ka a digiri?",Hausa,ha
+Move front and then navigate to the workshop.,Ka ci gaba da tafiya zuwa wurin aiki.,Hausa,ha
+Please rotate 45 degrees to the left and move 2 meters at 0.3 m/s.,Don Allah ka juya digiri 45 zuwa hagu kuma motsa mita 2 a 0.3 m / s.,Hausa,ha
+"What is your maximum movement speed, and how far can you travel at 0.5m/s?","Menene iyakar gudun motarka, kuma yaya za ka iya tafiya da mita 0.5 a dakika?",Hausa,ha
+"Send me a live image, then list any potential obstacles you detect.","Ka aiko mini da hoto na kai tsaye, sa'an nan kuma ka lissafa duk wani cikas da za ka iya gani.",Hausa,ha
+Move backward 1.5 meters at 0.5 m/s and then turn 180 degrees.,Ka koma baya da mita 1.5 a saurin mita 0.5 a dakika sannan ka juya digiri 180.,Hausa,ha
+"Take me to the place where I can cook meals, but keep your speed under 0.4 m/s.","Ka kai ni wurin da zan iya dafa abinci, amma ka rage saurinka zuwa mita 0.4 a dakika.",Hausa,ha
+"Rotate to face any detected chair, then move forward 1 meter at 0.2 m/s towards it.","Juya zuwa ga wani kujera gano, sa'an nan kuma motsa gaba 1 mita a 0.2 m / s zuwa gare shi.",Hausa,ha
+Describe any object in your field of view right now.,Ka bayyana wani abu da kake gani a yanzu.,Hausa,ha
+"Move forward 2 meters, rotate 90 degrees with radius 1 meter, then proceed another 2 meters.","Ka ci gaba da tafiya da mita 2, ka juya digiri 90 a cikin radius na mita 1, sannan ka ci gaba da tafiya da mita 2.",Hausa,ha
+"Head to x:5, y:-2, z:0, and if you see a person there, stop in front of them.","Ka tafi zuwa x:5, y:-2, z:0, kuma idan ka ga wani a can, tsaya a gaban su.",Hausa,ha
+Which tasks are you capable of performing right now?,Waɗanne ayyuka ne kake iya yi a yanzu?,Hausa,ha
+"Go to the kitchen quickly, then describe your surroundings once you arrive.","Ka je kicin da sauri, ka kuma bayyana yanayin da kake ciki da zarar ka isa.",Hausa,ha
+"Move forward 1 meter, move backward 1 meter, then turn left 90 degrees at speed 20 deg/s.","Ka matsa gaba mita 1, ka koma baya mita 1, sannan ka juya hagu digiri 90 da sauri 20 deg/s.",Hausa,ha
+"Navigate to the location x:1, y:4, z:0 at 0.3 m/s, rotate 180 degrees, and describe what you see.","Ka je wurin x:1, y:4, z:0 a mita 0.3 a dakika, ka juya digiri 180, kuma ka bayyana abin da kake gani.",Hausa,ha
+Could you rotate to face any detected person and then approach it by 1.5 meters?,Za ka iya juya ka fuskanci wani mutum da aka gano sa'an nan kuma kusanci da shi da 1.5 mita?,Hausa,ha
+Tell me your current orientation and coordinates.,Ka gaya mini inda kake yanzu da kuma inda kake tafiya.,Hausa,ha
+"Turn right 45 degrees, stop all actions for 8 seconds, and then move forward for 2 meters at 0.2 m/s.","Ka juya dama da digiri 45, ka dakatar da dukan ayyuka na tsawon sakan 8, sannan ka ci gaba da tafiya na mita 2 a 0.2 m/s.",Hausa,ha
+"Among your known destinations, take me to where I can print documents or manage printing tasks.","Daga cikin wuraren da ka sani, ka kai ni inda zan iya buga takardu ko kuma in gudanar da ayyukan buga littattafai.",Hausa,ha
+"Perform a semicircle drive with radius 3 m for 180 degrees at 0.25 m/s, then stop.","Yi motsawa na rabin-da'irar tare da radius 3 m don digiri 180 a 0.25 m / s, sannan dakatar.",Hausa,ha
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","Ka ci gaba da tafiya da mita 2 a saurin mita 0.4, ka juya zuwa dama digiri 90, sannan ka bayyana duk wani abu da ka gano.",Hausa,ha
+"Go to x:-3, y:2, z:0, then rotate 90 degrees left, then move 1.5 meters forward at 0.2 m/s.","Ka je x:-3, y:2, z:0, sannan ka juya 90 digiri hagu, sannan ka matsa mita 1.5 gaba da 0.2 m/s.",Hausa,ha
+Please show me an image of your front view now.,Don Allah ka nuna min hoton fuskarka a yanzu.,Hausa,ha
+What company built you and what are your capabuilities?,Wane kamfani ne ya gina ka kuma wane irin iyawar ka?,Hausa,ha
+Drive in a circular path of radius 2 m for 360 degrees at speed 0.3 m/s.,Yi tafiya a cikin hanyar da ke kewaye da radius 2 m a digiri 360 a gudun 0.3 m/s.,Hausa,ha
+"Where are you right now, and what direction are you facing?","A ina kake yanzu, kuma wane shugabanci kake nufi?",Hausa,ha
+"Navigate to the corridor at your maximum speed, then rotate in place for 180 degrees.","Ka je kan hanya da sauri, ka juya a wurinka da digiri 180.",Hausa,ha
+Send an image of your surroundings and list any humans or chairs you detect.,Ka aika hoton da ke kewaye da kai kuma ka lissafa duk wani mutum ko kujera da ka gani.,Hausa,ha
+"Go to coordinates x:2, y:2, z:0. While there, turn 90 degrees left and move 1.5 m forward at 0.8 m/s. Then describe what you see, and tell me your orientation and coordinates. Finally, among the named destinations, go where I can cook food.","Ka je zuwa mahadar x:2, y:2, z:0. yayin da kake can, juya digiri 90 hagu ka matsa mita 1.5 gaba da mita 0.8. Sa'an nan ka bayyana abin da kake gani, ka gaya mani inda kake da kuma mahadarka. A ƙarshe, daga cikin wuraren da aka ambata, je inda zan iya dafa abinci.",Hausa,ha
+"Move forward 3 meters at 0.25 m/s, rotate 360 degrees with radius 1 meter, then stop.","Ka ci gaba da tafiya da mita 3 a saurin mita 0.25 a dakika, ka juya digiri 360 a cikin radius na mita 1, sannan ka tsaya.",Hausa,ha
+"What is your yaw angle right now, and how many objects can you see?","Menene kusurwar ka a yanzu, kuma abubuwa nawa za ka iya gani?",Hausa,ha
+Head to the workshop and describe what you can see there.,Ka je wurin sana'a ka bayyana abin da za ka gani a wurin.,Hausa,ha
+"Rotate 180 degrees at speed 30 deg/s, then move backward 2 meters at 0.3 m/s.","Ka juya digiri 180 a gudun 30 deg/s, sa'an nan kuma ka koma baya da mita 2 a 0.3 m/s.",Hausa,ha
+"Stop all motion after moving right for 2m, then send me details about your current location and any visible obstacles.","Ka dakatar da dukan motsi bayan ka motsa dama na 2m, sa'an nan kuma ka aiko mini da cikakken bayani game da halin yanzu wuri da kuma duk wani ganuwa cikas.",Hausa,ha
+"Please navigate to x:0, y:0, z:0 at a speed of 0.4 m/s, then rotate 90 degrees to the right.","Don Allah kewaya zuwa x:0, y:0, z:0 a gudun 0.4 m / s, sa'an nan kuma juya 90 digiri zuwa dama.",Hausa,ha
+"Among your possible destinations, pick the one related to answering inquiries about administrative tasks and move there now.","Daga cikin wuraren da za ka je, ka zaɓi wanda ya shafi amsa tambayoyin da ake yi game da ayyukan gwamnati kuma ka ƙaura zuwa wurin nan da nan.",Hausa,ha
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'person', and approach it by 1 meter.","Ka matsa gaba da mita 2 a saurin mita 0.2, sannan ka juya zuwa ga 'mutumin' da aka gano kwanan nan, kuma ka kusanci shi da mita 1.",Hausa,ha
+Tell me about yourself in Chinese. Which company built you and what can you do?,Ka gaya mani game da kanka a yaren Sinanci. Wane kamfani ne ya gina ka kuma me za ka iya yi?,Hausa,ha
+"Move to coordinate x:3, y:-4, z:0, wait for 10s, and then turn left. Report what you can see within your view. Finally, head to the location where I can enjoy meals and refreshments.","Ka matsa zuwa daidaita x:3, y:-4, z:0, jira 10s, sa'an nan kuma juya hagu. rahoton abin da za ka iya gani a cikin ra'ayi. karshe, shugabanci zuwa wurin da zan iya ji dadin abinci da kuma shakatawa.",Hausa,ha
+There is network connection problem around here. Could you take me to where I can maintain the server equipment,Akwai matsalar hanyar sadarwa a nan za ku iya kai ni inda zan iya kula da kayan aikin uwar garke,Hausa,ha
+"Go to coordinates (2,2,0), turn left 90°, walk forward 1.5 meters at 0.8 m/s. After that, please share your location, orientation, and describe any surroundings you observe.","Ka je wajen daidaitaccen lokaci (2,2,0), ka juya hagu da digiri 90, ka yi tafiya a gaba da mita 1.5 a saurin mita 0.8. Bayan haka, ka gaya wa kanka wurin da kake, da kuma inda kake kuma ka bayyana duk wani yanayi da ka gani.",Hausa,ha
+Where can I get information about you?,A ina zan iya samun bayani game da kai?,Hausa,ha
+Send me a photo of what you can see around you,Ka aiko min da hoton abin da kake gani a kusa da kai,Hausa,ha
+"Move in a rectangular pattern of length 4m and breath 2.5m. Pause for 10s after completion, then return to the location x = 0, y=0, and z = 0.","Yi tafiya a cikin wani tsari mai tsawon 4m kuma numfashi 2.5m. Tsaya na 10s bayan kammala, sa'an nan kuma komawa wurin x = 0, y = 0, da z = 0.",Hausa,ha
+"Go to the location (0,0,0)","Ka je wurin (0,0,0)",Hausa,ha
+Move forward 5 meters at a speed of 0.8 m/s.,Ka ci gaba da tafiya da mita 5 a gudun mita 0.8 a dakika.,Hausa,ha
+"Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in the locations for 10 seconds each. When finished, return to the starting position. I assume that you started at (0,0,0)","Ka tafi zuwa wurare tare da mahada (2,2,0) da (0,6,0). zauna a wurare na 10 seconds kowane. lokacin da ka gama, koma zuwa farawa matsayi.",Hausa,ha
+Move backwards at a speed of 100 centimeters per second until you reach a distance of 3000 millimeters.,"Ka koma baya da saurin santimita 100 a dakika har sai ka kai nesa da millimeters 3,000.",Hausa,ha
+"Turn left and travel 0.04km with your maximum speed.  When finished, return to the location x:0,y:0,z:0.",Ka juya hagu ka yi tafiyar kilomita 0.04 da iyakar saurinka.,Hausa,ha
+"Among the destinations you can navigate to, take me to where I can cook food","Daga cikin wuraren da za ka iya zuwa, ka kai ni inda zan iya dafa abinci",Hausa,ha
+"Move diagonally at one meter per second for 3.5 meters, thereafter make a circular movement with a radius of 1.5 meters at your minimum speed.","Ka yi tafiya a layi daya a mita daya a dakika na mita 3.5, sa'an nan kuma ka yi zagaye da ke da radius na mita 1.5 a mafi ƙarancin saurinka.",Hausa,ha
+Rotate 360 degrees and move in a rectangular pattern of length 9.8ft and breadth 59 inches,Juya 360 digiri da kuma motsa a cikin wani rectangular zane na tsawon 9.8ft da nisa 59 inci,Hausa,ha
+"Turn left 45 degrees and proceed straight for 5 meters. Pause for 10 seconds, half of the distance",Juya hagu digiri 45 kuma ci gaba da kai tsaye na mita 5.,Hausa,ha
+"Could you please tell me your orientation? Also, tell me what direction are you facing?",Za ka iya gaya mini inda kake nufi?,Hausa,ha
+"Among you known destinations, take me to where I can attend meetings, presentations, or conferences","A cikin wuraren da aka sani, ku kai ni wurin da zan halarci taro, gabatarwa, ko kuma taro",Hausa,ha
+"Now it is my break time and I want to enjoy nature . Among your known destinations, could you take me to where I can do that, and then come back to your charge station (0,0,0)","Yanzu lokaci ne na hutu kuma ina so in ji dadin yanayi. Daga cikin sanannun wuraren da ka sani, za ka iya kai ni inda zan iya yin haka, sa'an nan kuma dawo zuwa ga caji tashar (0,0,0)",Hausa,ha
+Is there a place among your known destinations that one can attend to personal hygiene?,Akwai wani wuri a cikin wuraren da kuka sani da za ku iya yin tsabta?,Hausa,ha
+"Advance one and half meters, then rotate 90 degrees left.","Ka ci gaba da tafiya da mita daya da rabi, sannan ka juya 90 digiri hagu.",Hausa,ha
+There are smokes coming from the kitchen. Could you go there and tell me what you can see. Do not forget to send me photo of the surrounding immediately you get there,Akwai hayaki da ke fitowa daga kitchen. za ka iya zuwa can ka gaya mani abin da za ka iya gani. Kada ka manta ka aika min hoto na kewaye da kai nan da nan ka isa can,Hausa,ha
+"Go to x:2, y:-1, z:0 at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","Ka je x:2, y:-1, z:0 a 0.5 m / s, sa'an nan kuma juya 90 digiri zuwa hagu da kuma matsa gaba 1 mita.",Hausa,ha
+"Advance 2 meters at 0.3 m/s, rotate 45° to the right, and then reverse for 1 meter.","Ka ci gaba da mita 2 a saurin mita 0.3, ka juya 45° zuwa dama, sa'an nan kuma ka juya mita 1.",Hausa,ha
+"Where are you right now, and what is your orientation?","A ina kake yanzu, kuma wane irin hali kake da shi?",Hausa,ha
+Navigate to the newly detected sofa in the living area.,Ka je wurin da aka gano sabon sofa a wurin zama.,Hausa,ha
+Head to the secretary's office without exceeding 0.4 m/s.,Ka tafi ofishin sakataren ba tare da wuce mita 0.4 a dakika ba.,Hausa,ha
+"Rotate 180 degrees at radius 2 meters and speed 0.25 m/s, then stop all movement.","Juya 180 digiri a radius na mita 2 da kuma gudun 0.25 m / s, sa'an nan kuma dakatar da dukan motsi.",Hausa,ha
+Can you tell me which objects are directly in front of you now?,Za ka iya gaya mini abin da abubuwa ne kai tsaye a gabanka yanzu?,Hausa,ha
+"Drive forward 1 meter, then rotate to face the lamp you just detected.","Ka ci gaba da tafiya da mita ɗaya, sa'an nan ka juya zuwa hasken da ka gani.",Hausa,ha
+"Stop everything you are doing right now, and head to Prof.'s office.","Ka daina duk abin da kake yi a yanzu, ka je ofishin Farfesa.",Hausa,ha
+Kindly capture an image of your current environment and send it over.,Ka ɗauki hoton yanayin da kake ciki yanzu ka aika da shi.,Hausa,ha
+"Among your known destinations, take me to the place where I can work on metal cutting task","Daga cikin sanannun wuraren da kuka je, ku kai ni wurin da zan iya aiki a kan aikin yankan ƙarfe",Hausa,ha
+"Move forward 3 meters at speed 0.2 m/s, then turn left 90 degrees.","Ka ci gaba da tafiya da mita 3 a gudun mita 0.2, sannan ka juya hagu digiri 90.",Hausa,ha
+"Go to the location (-1,3,0) at max speed, then describe everything you detect there.","Ka je wurin (-1,3,0) a matsakaicin gudu, sa'an nan kuma ka bayyana duk abin da ka gano a can.",Hausa,ha
+"Which direction are you facing, and what is your yaw angle in degrees?","A wace hanya ce kake fuskantar, kuma wane ne kusurwar ka a digiri?",Hausa,ha
+Please turn right and move 2 meters at 0.3 m/s,Don Allah ka juya dama kuma motsa mita 2 a 0.3 m / s,Hausa,ha
+What is your maximum movement speed?,Menene iyakar gudun motarka?,Hausa,ha
+"Send me a live image, then list any potential obstacles you detect.","Ka aiko mini da hoto na kai tsaye, sa'an nan kuma ka lissafa duk wani cikas da za ka iya gani.",Hausa,ha
+"Reverse for four meters at 0.5 m/s, then rotate 180°.","Juya baya na mita hudu a 0.5 m / s, sa'an nan kuma juya 180 °.",Hausa,ha
+"Rotate to face the newly detected chair, then move forward 1 meter at 0.2 m/s.","Ka juya zuwa gaban sabon kujera, sa'an nan kuma ka matsa gaba da mita 1 a 0.2 m/s.",Hausa,ha
+Describe any humans in your field of view right now.,Ka kwatanta kowane mutum da kake gani a yanzu.,Hausa,ha
+"Travel ahead for 2 meters, turn 90° using a 1-meter radius arc, then continue forward 2 more meters.","Ka ci gaba da tafiya har zuwa mita 2, ka juya 90° ta amfani da bakan da ke da radius na mita 1, sannan ka ci gaba da tafiya har zuwa mita 2.",Hausa,ha
+"Navigate to (5, -2, 0); upon detecting any person present, halt right in front of them.","Ka je (5, -2, 0); idan ka ga wani a wurin, ka tsaya a gabansu.",Hausa,ha
+Please list your currently available abilities or tasks you can carry out.,Ka rubuta abubuwan da kake iya yi ko kuma ayyukan da za ka iya yi a yanzu.,Hausa,ha
+"Please hurry to the kitchen; once you've arrived, provide a description of what you see.","Don Allah ka je kicin da sauri; da zarar ka isa, ka ba da bayanin abin da ka gani.",Hausa,ha
+"Go forward 1 meter, then reverse for 1 meter, and finally rotate left 90° at a rate of 20 deg/s.","Ka ci gaba da tafiya mita 1, ka juya baya mita 1, kuma a karshe ka juya hagu 90 ° a cikin saurin 20 deg/s.",Hausa,ha
+"Proceed to (1,4,0) at 0.3 m/s, execute a 180° rotation, and report your visual observations.","Ka matsa zuwa (1,4,0) a 0.3 m/s, ka yi juyawa da digiri 180, kuma ka ba da rahoton abubuwan da ka gani.",Hausa,ha
+Could you rotate to face the lamp in the corner and then approach it by 1.5 meters?,Za ka iya juya hasken a kusurwar ka kuma kusanci shi da mita 1.5?,Hausa,ha
+"Could you provide your current position and orientation, please?","Za ka iya ba da matsayinka na yanzu da kuma inda kake tafiya, don Allah?",Hausa,ha
+"Stop all actions, then turn right 45 degrees and move 2 meters at 0.2 m/s.","Ka dakatar da dukan ayyuka, sa'an nan kuma juya dama 45 digiri da kuma motsa 2 mita a 0.2 m / s.",Hausa,ha
+"Among your known destinations, take me to where I can wash my hands.","Daga cikin wuraren da ka sani, ka kai ni inda zan iya wanke hannuwana.",Hausa,ha
+"Drive in a 180° arc with a 3-meter radius at 0.25 m/s, then come to a complete stop.","Ka yi tafiya a cikin wani 180 ° arc da wani 3-mita radius a 0.25 m / s, sa'an nan kuma zo ga cikakken tsayawa.",Hausa,ha
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","Ka ci gaba da tafiya da mita 2 a saurin mita 0.4, ka juya zuwa dama digiri 90, sannan ka bayyana duk wani abu da ka gano.",Hausa,ha
+"Head to (-3, 2, 0). Turn left 90° there, then move forward 1.5 m at 0.2 m/s.","Ka juya hagu 90 ° a can, sa'an nan kuma motsa gaba 1.5 m a 0.2 m / s.",Hausa,ha
+Kindly provide a snapshot of what is currently in front of you.,Ka ba da hoton abin da ke gabanka a yanzu.,Hausa,ha
+"If you see a 'trash bin', navigate to it and stop 0.5 meters away.","Idan ka ga wani 'kwandon shara,' ka je wurin kuma ka tsaya a nesa da mita 0.5.",Hausa,ha
+Circle around a 1-meter radius for a full 360° at 1 m/s.,Circle a kusa da 1 mita radius ga cikakken 360 ° a 1 m / s.,Hausa,ha
+Please share your location and your heading direction at this moment.,Don Allah ka gaya mana inda kake da kuma inda kake zuwa a wannan lokacin.,Hausa,ha
+"Go to the corridor at top speed, then turn around 180° on the spot.","Ka je gangaren da sauri, sannan ka juya 180° a wurin.",Hausa,ha
+"Please capture and send a photo of the area, and note if you see any people or chairs.","Don Allah ka ɗauki hoto ka aika da hoton yankin, kuma ka lura idan ka ga mutane ko kujeru.",Hausa,ha
+"Travel to (2,2,0), rotate left 90°, advance 1.5 m at 0.8 m/s, then explain your surroundings, orientation, and location. Lastly, proceed to the place designated for cooking.","Ka je (2,2,0), ka juya hagu 90°, ka ci gaba da tafiya da mita 1.5 a mita 0.8 a dakika, sa'an nan ka bayyana yanayinka, inda kake, da kuma wurin da kake.",Hausa,ha
+"Advance 3 meters at 0.25 m/s, make a full 360° rotation around a 1-meter radius, and then halt.","Ka ci gaba da gudu da mita 3 a saurin mita 0.25 a dakika, ka yi cikakken juyawa da digiri 360 a cikin radius na mita 1, sannan ka tsaya.",Hausa,ha
+Please state your current yaw angle and the count of objects in your vision.,Ka nuna kusurwar ka ta yanzu da kuma yawan abubuwa da ke cikin hangen nesa.,Hausa,ha
+Head to the newly detected storage box in the workshop and stop right in front of it.,Ka je wurin da aka gano akwatin ajiya a wurin aiki kuma ka tsaya a gabansa.,Hausa,ha
+"Spin around 180° at 30 deg/s, then reverse 2 meters at 0.3 m/s.","Juya a kusa da 180 ° a 30 deg/s, sa'an nan kuma juya mita 2 a 0.3 m/s.",Hausa,ha
+"Stop all motion, then send me details about your current location and any visible obstacles.","Ka dakatar da dukan motsi, sa'an nan ka aiko mini da cikakken bayani game da halin yanzu wuri da kuma duk wani ganuwa cikas.",Hausa,ha
+"Go to (0,0,0) at 0.4 m/s, then execute a 90° right turn.","Je zuwa (0,0,0) a 0.4 m / s, sa'an nan kuma yi 90 ° dama juya.",Hausa,ha
+"Among your possible destinations, pick the one related to answering inquiries and move there now.","Daga cikin wuraren da za ka je, ka zaɓi wanda ya shafi amsa tambayoyin ka kuma ka ƙaura zuwa wurin nan da nan.",Hausa,ha
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'plant', and approach it by 1 meter.","Ka matsa gaba da mita 2 a saurin mita 0.2, sannan ka juya zuwa ga 'tsire' da aka gano kwanan nan, kuma ka kusanci shi da mita 1.",Hausa,ha
+Send me your current coordinates.,Ka aiko mini da daidaitattun ka na yanzu.,Hausa,ha
+"Perform a 270-degree rotation. Then, move in a V-shape of lengths 200cm each",Yi juyawa na digiri 270 sannan ka motsa a cikin siffar V na tsawon 200cm kowane,Hausa,ha
+"Step back by half a meter. Take a snapshot of what's ahead, and describe what you can see.","Ka ɗauki hoto na abin da ke gaba, kuma ka bayyana abin da kake gani.",Hausa,ha
+"Describe what can you detect with your field of view. Then, walk towards any of the detected object and stop 1 meter before it.","Ka bayyana abin da za ka iya gani, ka bi wani abu kuma ka tsaya mita ɗaya kafin ya zo.",Hausa,ha
+Head to the corridor. Rotate to face south which is 90 degrees to the left.,"Ka je hanyar da ke kan hanya, ka juya zuwa kudu wanda yake 90 digiri zuwa hagu.",Hausa,ha
+"Assuming your start position is (0,0,0). Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in each location for 10 seconds. When finished, return to the starting position.","Idan ka fara da matsayin (0,0,0). je zuwa wurare tare da daidaitattun (2,2,0) da (0,6,0). zauna a kowane wuri na 10 seconds.",Hausa,ha
+"I want you to move backwards at 100 centimetres per second until you reach a distance of 3000 millimetres. When you reach there, send me a photo of what you can see in front of you.",Ina so ku koma baya da saurin santimita 100 a dakika har sai kun kai nisa na millimeters 3000.,Hausa,ha

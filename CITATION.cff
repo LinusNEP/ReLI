@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "ReLI"
+type: software
+version: 3.0.0
+license: MIT
+repository-code: "https://github.com/LinusNEP/ReLI"
+authors:
+  - family-names: Nwankwo
+    given-names: Linus
+preferred-citation:
+  type: article
+  title: "ReLI: Cross-Lingual Language-to-Action Grounding for Human-Robot Interaction"
+  authors:
+    - family-names: Nwankwo
+      given-names: Linus
+    - family-names: Ellensohn
+      given-names: Bjoern
+    - family-names: Özdenizci
+      given-names: Ozan
+    - family-names: Rueckert
+      given-names: Elmar
+  journal: "arXiv preprint arXiv:2505.01862"
+  year: 2025
+  doi: "10.48550/arXiv.2505.01862"

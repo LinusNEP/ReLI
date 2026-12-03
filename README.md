@@ -1,75 +1,145 @@
-# ReLI: A Language-Agnostic Approach to Human-Robot Interaction
+# ReLI: Cross-Lingual Language-to-Action Grounding for Human-Robot Interaction
 
-[![ReLI](https://img.shields.io/badge/ReLI%20-Website-lightblue?style=flat&logo=globe&logoColor=white)](https://sites.google.com/view/relimultlingual/overview)
-[![Paper](https://img.shields.io/badge/Paper-ArXiv-orange.svg)](https://arxiv.org/abs/2505.01862v3)
-[![ROS 1](https://img.shields.io/badge/ROS-Noetic-brightgreen.svg)](http://www.ros.org/)
-[![Python](https://img.shields.io/badge/Python-≥3.8-blue.svg)](https://www.python.org/)
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
-[![PyPI](https://img.shields.io/badge/PyPI-PIP-orange.svg)](https://pypi.org/)
-[![GitHub Stars](https://img.shields.io/github/stars/LinusNEP/ReLI?style=social)](https://linusnep.github.io/ReLI/stargazers)
-[![Last Commit](https://img.shields.io/github/last-commit/LinusNEP/ReLI.svg)](https://linusnep.github.io/ReLI/commits)
+[![PyPI](https://img.shields.io/pypi/v/reli.svg)](https://pypi.org/project/reli/)
+[![Python](https://img.shields.io/pypi/pyversions/reli.svg)](https://pypi.org/project/reli/)
+[![Docs](https://github.com/LinusNEP/ReLI/actions/workflows/docs.yml/badge.svg)](https://linusnep.github.io/ReLI/)
+[![CI](https://github.com/LinusNEP/ReLI/actions/workflows/ci.yml/badge.svg)](https://github.com/LinusNEP/ReLI/actions/workflows/ci.yml)
+[![arXiv](https://img.shields.io/badge/arXiv-2505.01862-b31b1b.svg)](https://arxiv.org/abs/2505.01862)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/LinusNEP/ReLI/blob/main/LICENSE)
 
-![https://github.com/LinusNEP/ReLI/blob/main/docs/reli.gif](https://github.com/LinusNEP/ReLI/blob/main/docs/reli.gif)
+![ReLI overview](https://raw.githubusercontent.com/LinusNEP/ReLI/main/docs/media/hero.webp)
 
-> **ReLI** (Regardless of the Language of task Instructions) is a multilingual framework that enables autonomous agents to converse naturally, semantically reason about their environment, and perform downstream tasks regardless of the task instruction's modality or linguistic origin.
+**Documentation: [linusnep.github.io/ReLI](https://linusnep.github.io/ReLI/)**
 
-## Key Features
+We present ReLI, a framework that enables human to instruct a mobile robot **in their own language**, written or spoken, and turns the instructions into safe robot actions. A ReLI robot can answer questions, navigates to named destinations and coordinates, finds and approaches objects it sees, draws shapes, and reports what is around it, etc., all in the user's language.
 
-- **Language-Agnostic Interaction**: Supports 140+ languages, including high-resource, low-resource, and vulnerable languages
-- **Multimodal Input**: Text and speech commands in any supported language
-- **Real-World Robotic Affordances**: Grounds linguistic commands into executable robot actions
-- **Advanced Perception**: Integrates CLIP, SAM, and MiDaS for robust visuo-lingual reasoning
-- **High Performance**: Achieves >90% accuracy in multilingual instruction parsing and task execution
-- **Safety-First**: User confirmation mechanism for critical actions
+This repository provides the guideline to re-implement the corresponding paper [*ReLI: Cross-Lingual Language-to-Action Grounding for Human-Robot Interaction*](https://arxiv.org/abs/2505.01862).
 
-## What ReLI Solves
+```text
+"Fahre zwei Meter vor und dreh dich nach rechts."   ->  MOVE 2 m, TURN right 90°
+"导航到厨房"                                          ->  GO_TO_DESTINATION kitchen
+"Abeg waka go meet the chair."                       ->  GO_TO_OBJECT "chair" (found with the camera)
+```
 
-Traditional human-robot interaction frameworks are constrained by:
--  Language-specific training (primarily high-resource languages)
--  Limited cross-lingual generalisation
--  Inability to handle diverse linguistic backgrounds
+See [Architecture](https://linusnep.github.io/ReLI/architecture.html).
 
-ReLI solves these challenges by:
--  Exploiting cross-lingual capabilities of foundation models
--  Supporting endangered languages, Creoles, and Vernaculars
--  Enabling natural free-form conversation in any language
+## Installation
 
-## Getting Started
-To reproduce the experiments and demos shown on the [project website](https://sites.google.com/view/relimultlingual/overview), we recommend following the installation instructions provided at [GETTING-STARTED.md](docs/GETTING-STARTED.md).
+ReLI requires Python ≥ 3.10; an NVIDIA GPU is recommended for perception.
 
-**Note: The codes will be made public soon after the peer review process is complete**
+**On the host.** We recommend a virtual environment:
+
+```bash
+python3 -m venv ~/reli_env && source ~/reli_env/bin/activate
+pip install "reli[web]"                 # core + browser interface
+```
+
+From source: `git clone https://github.com/LinusNEP/ReLI.git && pip install -e "ReLI[dev,web]"`.
+
+**With Docker.** The image includes the browser interface, perception, rosbridge and speech:
+
+```bash
+docker build -t reli .
+docker run --rm -it --gpus all -p 127.0.0.1:8080:8080 -e OPENAI_API_KEY \
+  -v "$PWD":/work reli web -c sim --host 0.0.0.0      # http://localhost:8080
+```
+
+or `docker compose up` (CPU) / `docker compose --profile gpu up reli-gpu`. See [Getting Started](https://linusnep.github.io/ReLI/getting_started.html) for details.
+
+| Extra        | Adds                                                                  |
+|--------------|-----------------------------------------------------------------------|
+| `web`        | Browser interface (FastAPI)                                           |
+| `vision`     | SAM 3, Grounding DINO, OWLv2, CLIP/SigLIP 2, depth models (PyTorch)   |
+| `yolo`       | YOLO-World via Ultralytics                                            |
+| `ros`        | ROS 1 / ROS 2 robots through rosbridge (`roslibpy`)                   |
+| `realsense`  | Intel RealSense cameras without ROS                                   |
+| `speech`     | Local speech recognition (faster-whisper)                             |
+| `anthropic`, `gemini` | Claude and Gemini providers                                  |
+| `embeddings` | Embedding-based consent classifier                                    |
+
+## Quick start (simulator, no robot needed)
+
+```bash
+export OPENAI_API_KEY=...               # or another provider, see below
+reli chat -c sim -v        # terminal
+reli web  -c sim           # browser: http://127.0.0.1:8080
+```
+
+Example instructions: *"go to the kitchen"*, *"draw a square with 1 m sides"*, *"was siehst du?"*, *"go to the chair"*, or *"où es-tu ?"*.
+
+Without an API key, `reli simulate` runs a plan through validation, safety checks and the simulator:
+
+```bash
+reli simulate -c sim '[{"action": "POLYGON", "sides": 4, "side_length": 1.5}]'
+```
+
+**Language models.** Any OpenAI-compatible server can be used:
+
+```yaml
+llm:
+  provider: openai_compatible           # Ollama, vLLM, llama.cpp, LM Studio, DeepSeek, Groq, ...
+  base_url: http://localhost:11434/v1
+  model: qwen3:14b
+```
+
+`provider: anthropic` (with `ANTHROPIC_API_KEY`) and `provider: gemini` (with `GEMINI_API_KEY`) are also supported. Capabilities differ between servers, so the client adapts at run time. Models that reject `temperature` simply run without it.
+
+**Webcam perception.** `pip install "reli[vision,web]"` and `reli web -c webcam_local` combine the simulated robot with a webcam, SAM 3, and monocular metric depth.
+
+## Real robots (ROS 1 and ROS 2)
+
+ReLI communicates with ROS Noetic and ROS 2 (Humble/Jazzy) robots through [rosbridge](https://github.com/RobotWebTools/rosbridge_suite), so it can run on a separate GPU machine without Python-version conflicts. For robots without rosbridge, we provide a container (`docker/rosbridge.Dockerfile`).
+
+```bash
+pip install -e ".[ros,vision,web]"
+reli web -c romr_ros1      # ROMR / ROS 1 + move_base (paper setup)
+reli web -c ros2_nav2      # ROS 2 + Nav2 template
+reli ros -c romr_ros1      # headless: instructions on /reli/input
+```
+
+Topics, frames, the navigation action, and camera extrinsics are all configured in YAML.
+See [Real-Robot Deployment](https://linusnep.github.io/ReLI/robots.html).
+
+## Configuration
+
+To print every option with its default:
+
+```bash
+reli config -c sim
+```
+
+Configurations can extend each other (`extends: sim`). Example prompts are in [`src/reli/resources/prompts.yaml`](https://github.com/LinusNEP/ReLI/blob/main/src/reli/resources/prompts.yaml) and can be overridden with `prompts_file:`.
+
+## Evaluation
+
+```bash
+reli eval -c sim paper --per-language 20   # IPA, TSR and ART on the bundled test instructions
+```
+
+The test instructions, translations and annotation guidelines are in [`benchmark/`](https://github.com/LinusNEP/ReLI/tree/main/benchmark). See [Evaluation](https://linusnep.github.io/ReLI/evaluation.html).
+
+## Development
+
+```bash
+pip install -e ".[dev]"
+pytest            # no network, GPU or ROS needed
+ruff check src tests && ruff format --check src tests
+pip install -e ".[docs]" && sphinx-build docs docs/_build/html
+```
+
+Pushing a version tag (`v*`) publishes the package to PyPI.
 
 ## Citation
-If you use ReLI in your research, consider citing our paper:
+
 ```bibtex
-@misc{nwankwo2025relilanguageagnosticapproachhumanrobot,
-      title={ReLI: A Language-Agnostic Approach to Human-Robot Interaction}, 
-      author={Linus Nwankwo and Bjoern Ellensohn and Ozan Özdenizci and Elmar Rueckert},
-      year={2025},
-      eprint={2505.01862},
-      archivePrefix={arXiv},
-      primaryClass={cs.RO},
-      url={https://arxiv.org/abs/2505.01862}, 
+@article{nwankwo2025reli,
+  title   = {ReLI: Cross-Lingual Language-to-Action Grounding for Human-Robot Interaction},
+  author  = {Nwankwo, Linus and Ellensohn, Bjoern and {\"O}zdenizci, Ozan and Rueckert, Elmar},
+  journal = {arXiv preprint arXiv:2505.01862},
+  year    = {2025}
 }
 ```
-## Contributing
-We welcome contributions! Please see our [Contributing Guidelines](https://...) for details.
-
-### Development Setup
-1.  Fork the repository
-2.  Create a feature branch: `git checkout -b feature/amazing-feature`
-3.  Commit changes: `git commit -m 'Add amazing feature'`
-4.  Push to branch: `git push origin feature/amazing-feature`
-5.  Open a Pull Request
 
 ## License
-This work is licensed under a [Creative Commons Attribution International 4.0 License](https://creativecommons.org/licenses/by/4.0/).
 
-## Acknowledgments
-This work was supported as part of the "MINEVIEW" project, funded by the Republic of Austria, Federal Ministry of Climate Action, Environment, Innovation and Technology.
-
-**Thanks to the repositories:**
-- [TCC](https://github.com/LinusNEP/TCC-IRoNL)
-- [ROMR](https://github.com/LinusNEP/ROMR.git)
-- [Unitree_ros](https://github.com/macc-n/ros_unitree.git)
-
+[MIT](https://github.com/LinusNEP/ReLI/blob/main/LICENSE)

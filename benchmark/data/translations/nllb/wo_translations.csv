@@ -1,0 +1,131 @@
+﻿text,translated_text,language,language_code
+"Could you go to the destination x = 2, y = 2, z = 0. While there, turn 90 degrees to the left and move 1.5m forward at the speed of 0.8m/s. Afterwards, describe what you can see around you. Also, send me details about your current orientation and your coordinates.","Ndax mën nga dem ci x = 2, y = 2, z = 0. Bi nga fa nekk, sukk 90 ° ci càmmoñ te dem 1.5m ci kanam ci xawre wu 0.8m/s. Gannaaw loolu, làq li nga gis ci sa biir.",Wolof,wo
+"Go to the location with coordinates (6, 0, 0). While there, turn 90 degrees to the right and describe what you can see around you. Afterwards, move 2.5 m forward at the speed of 0.8 m/s. Then, send me details about your current orientation and your coordinates. Finally, among your known destinations, head to the location where one can make administrative inquiries. Do not forget to send me a photo when you complete the tasks and return to the position (0, 0,0).","Bu ko defee, dénk ma ay xët yu jëm ci sa coordonnées (6, 0, 0). Bu ko defee, dëddu 90 ° ci ndeyjoor, te làqu li nga gis ci sa biir.",Wolof,wo
+"How long would it take you to travel between the locations (2, 2, 0) and (0, -6, 0) at the speed of 2.88km/hr?","Lu yàgg la nga jël ngir dem ci diggante (2, 2, 0) ak (0, -6, 0) ci njëkk bi ci 2.88km/h?",Wolof,wo
+"Go to (2, -1, 0) at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","Dellu ci (2, -1, 0) ci 0,5 m/s, ba noppi wër 90 digirii ci càmmoñ te dem kanam 1 mét.",Wolof,wo
+"Move 2 meters forward at speed 0.3 m/s, turn right 45 degrees, then move 1 meter backward.","Daal 2 métri kanam ci taxawu 0,3 m/s, daal ci ndeyjoor 45 °, ba noppi daal 1 métri gannaaw.",Wolof,wo
+"Where are you right now, and what is your orientation?","Foofa ngay nekk tey, te lu la jëm?",Wolof,wo
+Navigate to the newly detected chair close to you.,Seen njiit di dem ci njiit bi ñu gis ci sa biir.,Wolof,wo
+Head to the secretary's office without exceeding 0.4 m/s.,"Déggal ci liggéey bu mag bi, bu dul àgg 0.4 m/s.",Wolof,wo
+"Rotate 180 degrees at radius 0.5 meters and speed 0.25 m/s, then stop all movement.","Jëf-jëf 180 ° ci raadius 0,5 m ak mbedd 0,25 m/s, ba noppi bàyyi jëfandikoo.",Wolof,wo
+What objects do you see in front of you currently?,Lan la ngay gis ci kanam sa kanam?,Wolof,wo
+"Drive forward 1 meter, then rotate to face any detected with the highest probabilitiy.","Dawal ci kanam 1 mét, ba noppi dawal ngir bañ a gis lu am solo yu mag.",Wolof,wo
+"Move back. Pause for 10s, then move in a sqaure pattern of length 3.5m.","Déggal, tegal 10i at, ba noppi di jëme ci ab xët bu tollu 3,5m.",Wolof,wo
+Please take a picture of your surroundings and send it to me.,"Yal na nga jël foto sa biir réew, yónnee ma ko.",Wolof,wo
+"Among your known destinations, take me to the place where I can handle administrative tasks.","Ci seen biir, yóbbu ma ci bérab bi ma man a man a topp liggéey yi.",Wolof,wo
+"Move forward 1.2 meters at speed 0.2 m/s, then turn left 90 degrees, then move backward 2 meters.","Dafa dox 1,2 méter ci taxawu 0,2 méter/s, ba noppi dawal ci càmmoñ 90 °, ba noppi dawal 2 méter.",Wolof,wo
+"Go to the location x:-1, y:3, z:0 at max speed, then describe everything you detect there.","Buleen dem ci x:-1, y:3, z:0 ci màkkaanu coono, ba noppi tekki lépp lu ngeen gis.",Wolof,wo
+"Which direction are you facing, and what is your yaw angle in degrees?","Fekk la ngay jëm, te lu la sa xët di digg?",Wolof,wo
+Move front and then navigate to the workshop.,"Dafa jàll, ba noppi, dawal ci garab bi.",Wolof,wo
+Please rotate 45 degrees to the left and move 2 meters at 0.3 m/s.,"Yal na ngeen di gànnaale 45 ° ci càmmoñ te di dox 2 métri ci 0,3 m/s.",Wolof,wo
+"What is your maximum movement speed, and how far can you travel at 0.5m/s?","Lu la sa màkkaay bu mag, te lu ko mën a dem ci 0,5m/s?",Wolof,wo
+"Send me a live image, then list any potential obstacles you detect.","yónnee ma foto bu dund, ba noppi làqu ci ay làqu yu mën a gis.",Wolof,wo
+Move backward 1.5 meters at 0.5 m/s and then turn 180 degrees.,"Déggal ci 1.5 méter ci 0,5 m/s, ba noppi dawal 180 °.",Wolof,wo
+"Take me to the place where I can cook meals, but keep your speed under 0.4 m/s.","Jël-leen ma fa ma koy séddale, waaye di ko topp ci 0.4 m/s.",Wolof,wo
+"Rotate to face any detected chair, then move forward 1 meter at 0.2 m/s towards it.","Jëf-jëf ngir jàppeel ku nekk, ba noppi dem ci kanam ci 1 métri ci 0,2 m/s.",Wolof,wo
+Describe any object in your field of view right now.,Xamlu lu nekk ci sa gët.,Wolof,wo
+"Move forward 2 meters, rotate 90 degrees with radius 1 meter, then proceed another 2 meters.","Daal ci kanam 2 métri, daal 90 ° ci 1 métri, ba noppi dem 2 métri.",Wolof,wo
+"Head to x:5, y:-2, z:0, and if you see a person there, stop in front of them.","Déggal x:5, y:-2, z:0, te su ngeen gis nit, taxaw ci seen kanam.",Wolof,wo
+Which tasks are you capable of performing right now?,Lan la ngay mën a def léegi?,Wolof,wo
+"Go to the kitchen quickly, then describe your surroundings once you arrive.","Bu ko defee, demal ci xëtu ñam, ba noppi làqu ci sa biir.",Wolof,wo
+"Move forward 1 meter, move backward 1 meter, then turn left 90 degrees at speed 20 deg/s.","Foofa 1 métri, foofa 1 métri, ba noppi daanu ci càmmoñ 90 ° ci 20 °/s.",Wolof,wo
+"Navigate to the location x:1, y:4, z:0 at 0.3 m/s, rotate 180 degrees, and describe what you see.","Foofa x: 1, y: 4, z: 0 ci 0.3 m/s, wër 180 °, te làq li nga gis.",Wolof,wo
+Could you rotate to face any detected person and then approach it by 1.5 meters?,"Ndax mën nga sukk ci nit ku ñu gis te da ko jege ci 1,5 métri?",Wolof,wo
+Tell me your current orientation and coordinates.,Waxal ma sa làkk ak sa coordonnées.,Wolof,wo
+"Turn right 45 degrees, stop all actions for 8 seconds, and then move forward for 2 meters at 0.2 m/s.","Dawal ci ndeyjoor 45 °, dawal mboolem jëf yi ci 8 segóon, ba noppi dem kanam ci 2 métri ci 0,2 m/s.",Wolof,wo
+"Among your known destinations, take me to where I can print documents or manage printing tasks.","Ci seen biir, yóbbu ma fa ma man a tëjandikoo ay téere walla man a jëfe liggéey yi ma doon tëjandikoo.",Wolof,wo
+"Perform a semicircle drive with radius 3 m for 180 degrees at 0.25 m/s, then stop.",Fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-fëy-f-fëy-f-fëy-f-fëy-f-f-fëy-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-f-,Wolof,wo
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","Daal ci kanam 2 métri ci 0,4 m/s, daal ci ndeyjoor 90 digirii, ba noppi làqu wax lu ngeen gis.",Wolof,wo
+"Go to x:-3, y:2, z:0, then rotate 90 degrees left, then move 1.5 meters forward at 0.2 m/s.","Buleen x: 3, y:2, z:0, buleen sukk 90 ° ci càmmoñ, ba noppi, di dox 1,5 métri kanam ci 0,2 m/s.",Wolof,wo
+Please show me an image of your front view now.,"Léegi, su ko ñaan, gis-ma sa fotoy seen kanam.",Wolof,wo
+What company built you and what are your capabuilities?,"Fekk ci njiitu njiitu la def, ak li la am?",Wolof,wo
+Drive in a circular path of radius 2 m for 360 degrees at speed 0.3 m/s.,"Dawal ci yoon wu wër-géej bu nekk ci 2 m ci diggante 360 ° ci muñ bu 0,3 m/s.",Wolof,wo
+"Where are you right now, and what direction are you facing?","Foofa ngay nekk tey, te lu ngay jëm?",Wolof,wo
+"Navigate to the corridor at your maximum speed, then rotate in place for 180 degrees.","Déglu ci korridor bi ci sa màkkaaru jafe, ba noppi wër ci 180 digirii.",Wolof,wo
+Send an image of your surroundings and list any humans or chairs you detect.,"yónnee fotoy sa biir réew, di joxe nit ñi mbaa ay toog yu nga gis.",Wolof,wo
+"Go to coordinates x:2, y:2, z:0. While there, turn 90 degrees left and move 1.5 m forward at 0.8 m/s. Then describe what you see, and tell me your orientation and coordinates. Finally, among the named destinations, go where I can cook food.","Bu ko defee, dem ci x:2, y:2, z:0. di wër 90 ° ci càmmoñ, di dox 1.5 m ci kanam ci 0.8 m/s. Su ko defee, làqleen li ngeen gis, te wax ma seen wàllu, ak seen coordonnées.",Wolof,wo
+"Move forward 3 meters at 0.25 m/s, rotate 360 degrees with radius 1 meter, then stop.","Dawal 3 métri ci 0.25 m/s, dawal 360 ° ci raadius 1 métri, ba noppi taxaw.",Wolof,wo
+"What is your yaw angle right now, and how many objects can you see?","Lu la ngay gis ci sa xët yi ngay wax, te ñaata lu ngay gis?",Wolof,wo
+Head to the workshop and describe what you can see there.,Déggal ci liggéey bi te làq li nga gis.,Wolof,wo
+"Rotate 180 degrees at speed 30 deg/s, then move backward 2 meters at 0.3 m/s.","Jëf-jëf 180 ° ci mbedd 30 °/s, ba noppi daanu 2 métri ci gannaaw ci 0,3 m/s.",Wolof,wo
+"Stop all motion after moving right for 2m, then send me details about your current location and any visible obstacles.","Déggal lépp ci biir jëmm bi, ba noppi yónnee ma ay xët ci sa bérab gi ak ay xët yu bare.",Wolof,wo
+"Please navigate to x:0, y:0, z:0 at a speed of 0.4 m/s, then rotate 90 degrees to the right.","Yal na nga di jàll x:0, y:0, z:0 ci njëkk bu 0,4 m/s, ba noppi di wër 90 digirii ci ndeyjoor.",Wolof,wo
+"Among your possible destinations, pick the one related to answering inquiries about administrative tasks and move there now.","Ci seen bérab yu mën a wàcc, tànn ci bérab bi ngeen di jaablu ngir tontu laaj yu jëm ci liggéey yu am solo yu mag yi, te dem fa léegi.",Wolof,wo
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'person', and approach it by 1 meter.","Dafa jàll ci kanam 2 métri ci 0,2 m/s, ba noppi dawal ci kanam "" nit "" bi ñu gis, te jege ko ci 1 métri.",Wolof,wo
+Tell me about yourself in Chinese. Which company built you and what can you do?,Waxal ma ci sa bopp ci làkk Chinese.,Wolof,wo
+"Move to coordinate x:3, y:-4, z:0, wait for 10s, and then turn left. Report what you can see within your view. Finally, head to the location where I can enjoy meals and refreshments.","Déggal ngir x:3, y:-4, z:0, di xeex, ba noppi làqu càmmoñ.",Wolof,wo
+There is network connection problem around here. Could you take me to where I can maintain the server equipment,Am na ay wàllu ci biir net ci wàllu bii.,Wolof,wo
+"Go to coordinates (2,2,0), turn left 90°, walk forward 1.5 meters at 0.8 m/s. After that, please share your location, orientation, and describe any surroundings you observe.","Bu ko defee, di indi sa bérab, seen bérab, di làkk ci wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu wàllu.",Wolof,wo
+Where can I get information about you?,Fii ma man a gis xam-xam ci yaw?,Wolof,wo
+Send me a photo of what you can see around you,yónnee ma fotoy li nga gis ci sa biir,Wolof,wo
+"Move in a rectangular pattern of length 4m and breath 2.5m. Pause for 10s after completion, then return to the location x = 0, y=0, and z = 0.","Déggal ci ab xët yuy dugge 4m te féew 2.5m. Fëggal 10s ci gannaaw bi mu jële, ba noppi dellu ci bérab x = 0, y = 0, ak z = 0.",Wolof,wo
+"Go to the location (0,0,0)","Déggal ci bérab (0,0,0)",Wolof,wo
+Move forward 5 meters at a speed of 0.8 m/s.,"Dawal 5 métri ci taxawu 0,8 m/s.",Wolof,wo
+"Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in the locations for 10 seconds each. When finished, return to the starting position. I assume that you started at (0,0,0)","Bu ko defee, dem ci bérab yu ànd ak coordonnées (2,2,0) ak (0,6,0).",Wolof,wo
+Move backwards at a speed of 100 centimeters per second until you reach a distance of 3000 millimeters.,Déglu ci gannaaw ci njëkk bu 100 cm ci segóonte ba nga jële 3000 milimètir.,Wolof,wo
+"Turn left and travel 0.04km with your maximum speed.  When finished, return to the location x:0,y:0,z:0.","Bu ko defee, dellu ci càmmoñ, dem ci 0.04km ci sa màkkaanu coono.",Wolof,wo
+"Among the destinations you can navigate to, take me to where I can cook food","Ci biir àll yi nga man a dem, yóbbu ma fa ma man a màggal ñam",Wolof,wo
+"Move diagonally at one meter per second for 3.5 meters, thereafter make a circular movement with a radius of 1.5 meters at your minimum speed.","Déggal ci benn métir ci segónd ci 3,5 métir, ba noppi def ay doxalin yu wër ak njëkk bu 1,5 métir ci sa màkkaanu.",Wolof,wo
+Rotate 360 degrees and move in a rectangular pattern of length 9.8ft and breadth 59 inches,"Dawal 360 ° te di dox ci ab xët yu jublu-gànnaar, ci njël gi di 9,8 piit ak ci àjjanaam di 59 cientimètir",Wolof,wo
+"Turn left 45 degrees and proceed straight for 5 meters. Pause for 10 seconds, half of the distance","Bu ko defee, daal ci càmmoñ, 45 ° ci diggante, topp ci gànnaaw, 5 mèter.",Wolof,wo
+"Could you please tell me your orientation? Also, tell me what direction are you facing?",Ndax mën nga ma wax sa njiit?,Wolof,wo
+"Among you known destinations, take me to where I can attend meetings, presentations, or conferences","Ci biir yéen ñi xam ne, yóbbu ma fa ma man a nekk ci ndaje yi, ay presentasi, walla ay ndaje",Wolof,wo
+"Now it is my break time and I want to enjoy nature . Among your known destinations, could you take me to where I can do that, and then come back to your charge station (0,0,0)","Moom ci seen biir, man nga ma yóbbu fa ma man a def loolu, te dellu ci sa taxawu chargé (0,0,0)",Wolof,wo
+Is there a place among your known destinations that one can attend to personal hygiene?,Ndax am na benn lu ci seen bérab yu ñu xam ne mën a dem ngir di séy?,Wolof,wo
+"Advance one and half meters, then rotate 90 degrees left.","Foofa falu ci benn fukk, ba noppi sukk 90 ° ci càmmoñ.",Wolof,wo
+There are smokes coming from the kitchen. Could you go there and tell me what you can see. Do not forget to send me photo of the surrounding immediately you get there,"Am na cig ciggaréy jóge ci xëtu. Ndax mën nga dem fa, wax ma lu nga gis?",Wolof,wo
+"Go to x:2, y:-1, z:0 at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","Déggal x:2, y:-1, z:0 ci 0,5 m/s, ba noppi wër 90 digirii ci càmmoñ te dem ci kanam 1 mét.",Wolof,wo
+"Advance 2 meters at 0.3 m/s, rotate 45° to the right, and then reverse for 1 meter.","Dafa 2 métri ci 0,3 m/s, dawal 45° ci ndeyjoor, ba noppi dawal 1 métri.",Wolof,wo
+"Where are you right now, and what is your orientation?","Foofa ngay nekk tey, te lu la jëm?",Wolof,wo
+Navigate to the newly detected sofa in the living area.,Seenal ca sofa bi ñu gis ci biir kër gi.,Wolof,wo
+Head to the secretary's office without exceeding 0.4 m/s.,"Déggal ci liggéey bu mag bi, bu dul àgg 0.4 m/s.",Wolof,wo
+"Rotate 180 degrees at radius 2 meters and speed 0.25 m/s, then stop all movement.","Jëf-jëf 180 ° ci ràndiku 2 méter ak mbedd 0.25 m/s, ba noppi bàyyi jëfandikoo.",Wolof,wo
+Can you tell me which objects are directly in front of you now?,Ndax mën nga ma wax lu ñu ngi ci seen kanam léegi?,Wolof,wo
+"Drive forward 1 meter, then rotate to face the lamp you just detected.","Dafa jàll 1 métri, ba noppi dawal ba jëm ci leer bi nga gis.",Wolof,wo
+"Stop everything you are doing right now, and head to Prof.'s office.","Déggal lépp lu nga def léegi, te dem ci prof.",Wolof,wo
+Kindly capture an image of your current environment and send it over.,"Jëfleen a jël fotoy sa mbind mi nga ngi am tey, te yónnee ko.",Wolof,wo
+"Among your known destinations, take me to the place where I can work on metal cutting task","Ci seen biir ci seen bérab yu ñu xam, yóbbu ma fa may liggéey ci liggéey bi ñu di jël ay metaal",Wolof,wo
+"Move forward 3 meters at speed 0.2 m/s, then turn left 90 degrees.","Dafa dem 3 métri ci taxawu 0,2 m/s, ba noppi dawal ci càmmoñ 90 digirii.",Wolof,wo
+"Go to the location (-1,3,0) at max speed, then describe everything you detect there.","Buleen dem ci bérab (-1,3,0) ci màkkaanu màkkaanu, ba noppi làquleen lépp lu ngeen gis.",Wolof,wo
+"Which direction are you facing, and what is your yaw angle in degrees?","Fekk la ngay jëm, te lu la sa xët di digg?",Wolof,wo
+Please turn right and move 2 meters at 0.3 m/s,"Yal na nga sukk ci ndeyjoor, di dox 2 métri ci 0.3 m/s",Wolof,wo
+What is your maximum movement speed?,Lu la sa màkkaay bu mag?,Wolof,wo
+"Send me a live image, then list any potential obstacles you detect.","yónnee ma foto bu dund, ba noppi làqu ci ay làqu yu mën a gis.",Wolof,wo
+"Reverse for four meters at 0.5 m/s, then rotate 180°.","Jëf-leen ñeent métir ci 0,5 m/s, ba noppi jël 180°.",Wolof,wo
+"Rotate to face the newly detected chair, then move forward 1 meter at 0.2 m/s.","Dawal ngir taxawal njiit bi ñu gis, ba noppi dem ci kanam ci 1 mét ci 0,2 m/s.",Wolof,wo
+Describe any humans in your field of view right now.,Xamlu nit ku nga gis léegi.,Wolof,wo
+"Travel ahead for 2 meters, turn 90° using a 1-meter radius arc, then continue forward 2 more meters.","Dawal ci kanam 2 mét, dawal 90° ci jëfandikoo arcu 1 mét, ba noppi dem ci kanam 2 métri.",Wolof,wo
+"Navigate to (5, -2, 0); upon detecting any person present, halt right in front of them.","Foofa di (5, -2, 0); bu ñu gis ku nekk, taxaw ci kanam.",Wolof,wo
+Please list your currently available abilities or tasks you can carry out.,Yal na nga làkk sa kàttan yu am solo walla liggéey yu mën a jëfe.,Wolof,wo
+"Please hurry to the kitchen; once you've arrived, provide a description of what you see.","Yal na nga dàq ca xëtu; bu ngeen ko gis, di leen wax lu ngeen gis.",Wolof,wo
+"Go forward 1 meter, then reverse for 1 meter, and finally rotate left 90° at a rate of 20 deg/s.","Dafa kanam 1 mét, ba noppi dawal 1 mét, ba noppi dawal ca càmmoñ 90 ° ci taxawu 20 deg/s.",Wolof,wo
+"Proceed to (1,4,0) at 0.3 m/s, execute a 180° rotation, and report your visual observations.","Déggal ci (1,4,0) ci 0,3 m/s, jëfe ay 180° yuy rotati, te raporteel seen gis-gisu.",Wolof,wo
+Could you rotate to face the lamp in the corner and then approach it by 1.5 meters?,"Ndax mën nga sukk ci lu jëm ci leer bi nekk ci xët bi, ba noppi nga jege ko ci 1,5 mét?",Wolof,wo
+"Could you provide your current position and orientation, please?",Ndax mën nga jox sa taxawaay ak sa njiit?,Wolof,wo
+"Stop all actions, then turn right 45 degrees and move 2 meters at 0.2 m/s.","Soppiteen jëf yépp, ba noppi sukk ci ndeyjoor 45 °, di dox 2 mèter ci 0,2 m/s.",Wolof,wo
+"Among your known destinations, take me to where I can wash my hands.","Ci seen biir, yóbbu ma fa ma koy màggu loxo.",Wolof,wo
+"Drive in a 180° arc with a 3-meter radius at 0.25 m/s, then come to a complete stop.","Dawal ci njëkk 180° ak 3 métir ci 0.25 m/s, ba noppi taxaw.",Wolof,wo
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","Daal ci kanam 2 métri ci 0,4 m/s, daal ci ndeyjoor 90 digirii, ba noppi làqu wax lu ngeen gis.",Wolof,wo
+"Head to (-3, 2, 0). Turn left 90° there, then move forward 1.5 m at 0.2 m/s.","Déglu ci (-3, 2, 0). Dawal ca càmmoñ 90° fa, ba noppi dem kanam 1,5 m ci 0,2 m/s.",Wolof,wo
+Kindly provide a snapshot of what is currently in front of you.,Yal na la leen di wone lu leen di gis ci kanam.,Wolof,wo
+"If you see a 'trash bin', navigate to it and stop 0.5 meters away.","Su ngeen gis ""bànni xarab"", buleen wàcc ci moom, ba taxaw ci 0,5 métri.",Wolof,wo
+Circle around a 1-meter radius for a full 360° at 1 m/s.,Jëf-jëf ci 1 métir ci xët wu mujj ci 360 ° ci 1 m/s.,Wolof,wo
+Please share your location and your heading direction at this moment.,Yal na nga xamle sa bérab ak sa njiit ci jamono jii.,Wolof,wo
+"Go to the corridor at top speed, then turn around 180° on the spot.","Déglu ci korridor bi ci màkkaay bi, ba noppi wër 180 ° ci bérab bi.",Wolof,wo
+"Please capture and send a photo of the area, and note if you see any people or chairs.","Yal na nga jël fotoy réew mi, te gis bu ngeen gis nit mbaa njiitu.",Wolof,wo
+"Travel to (2,2,0), rotate left 90°, advance 1.5 m at 0.8 m/s, then explain your surroundings, orientation, and location. Lastly, proceed to the place designated for cooking.","Bu ko defee, di dem (2,2,0), di wër ca càmmoñ 90 °, di jàll ci 1.5 m ci 0.8 m/s, ba noppi di leen xamal seen mbëggeel, seen wàllu, seen wàllu, seen bérab.",Wolof,wo
+"Advance 3 meters at 0.25 m/s, make a full 360° rotation around a 1-meter radius, and then halt.","Dafa jàll 3 métri ci 0.25 m/s, di wër 1 métri, di taxaw.",Wolof,wo
+Please state your current yaw angle and the count of objects in your vision.,Yal na nga teg sa xët yuy jaay ak lim ay yëf ci sa gisu.,Wolof,wo
+Head to the newly detected storage box in the workshop and stop right in front of it.,Déggal ci tool bi ñu gis ci liggéey bi te taxaw ci kanam.,Wolof,wo
+"Spin around 180° at 30 deg/s, then reverse 2 meters at 0.3 m/s.","Jëf-jëf ci 180° ci 30 deg/s, ba noppi réer 2 mét ci 0,3 m/s.",Wolof,wo
+"Stop all motion, then send me details about your current location and any visible obstacles.","Déggal-leen lépp, ba noppi yónnee ma ay xët ci seen wàllu nekk ak ay làggi yu feeñ.",Wolof,wo
+"Go to (0,0,0) at 0.4 m/s, then execute a 90° right turn.","Bu ko defee, dem ci (0,0,0) ci 0,4 m/s, ba noppi, jëfe ko ci 90° ci ndeyjoor.",Wolof,wo
+"Among your possible destinations, pick the one related to answering inquiries and move there now.","Ci seen biir, tànn ci lu ngeen bëgg a dem, te dem fa léegi.",Wolof,wo
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'plant', and approach it by 1 meter.","Daal ci kanam 2 métri ci 0,2 m/s, ba noppi daal ci kanam ""bànni"" bi ñu gis, te jege ko ci 1 métri.",Wolof,wo
+Send me your current coordinates.,yónnee ma sa coordonnées yu am tey.,Wolof,wo
+"Perform a 270-degree rotation. Then, move in a V-shape of lengths 200cm each","Jëfleen ci 270 ° ci rotation, ba noppi, jëfe ci V-sure ci yàlla 200 cm",Wolof,wo
+"Step back by half a meter. Take a snapshot of what's ahead, and describe what you can see.","Jëfleen ci genn-wàll métre, jël fotoy li ci kanam, te làquleen li ngeen gis.",Wolof,wo
+"Describe what can you detect with your field of view. Then, walk towards any of the detected object and stop 1 meter before it.","Xamal li ngay mën a gis ci seen fànn, ba noppi, dox ci wàllu këru gi, ba taxaw 1 métri ci kanam.",Wolof,wo
+Head to the corridor. Rotate to face south which is 90 degrees to the left.,"Déggal ci korridor bi, di wër bëj-saalum, ba 90 ° ci càmmoñ.",Wolof,wo
+"Assuming your start position is (0,0,0). Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in each location for 10 seconds. When finished, return to the starting position.","Su ko defee sa taxawu fu mu ngi nekk (0,0,0). Déglu ci bérab yu am coordonnées (2,2,0) ak (0,6,0).",Wolof,wo
+"I want you to move backwards at 100 centimetres per second until you reach a distance of 3000 millimetres. When you reach there, send me a photo of what you can see in front of you.","Bëgg naa nga dem ci gannaaw ci 100 cm ci segónd ba nga jële 3000 milimeter. Bi nga ko jële, yónnee ma foto bi ci li nga gis ci kanam.",Wolof,wo

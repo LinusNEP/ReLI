@@ -1,0 +1,131 @@
+﻿text,translated_text,language,language_code
+"Could you go to the destination x = 2, y = 2, z = 0. While there, turn 90 degrees to the left and move 1.5m forward at the speed of 0.8m/s. Afterwards, describe what you can see around you. Also, send me details about your current orientation and your coordinates.","Voisitko mennä kohteeseen x = 2, y = 2, z = 0. Käänny siellä 90 astetta vasemmalle ja liiku 1,5 m eteenpäin nopeudella 0,8 m/s. Sen jälkeen kuvaile, mitä näet ympärilläsi. Lähetä myös tiedot nykyisestä suuntauksestasi ja koordinaateistasi.",Finnish,fi
+"Go to the location with coordinates (6, 0, 0). While there, turn 90 degrees to the right and describe what you can see around you. Afterwards, move 2.5 m forward at the speed of 0.8 m/s. Then, send me details about your current orientation and your coordinates. Finally, among your known destinations, head to the location where one can make administrative inquiries. Do not forget to send me a photo when you complete the tasks and return to the position (0, 0,0).","Mene sijaintiin, jonka koordinaatit ovat (6, 0, 0). Käänny siellä ollessasi 90 astetta oikealle ja kuvaile, mitä näet ympärilläsi. Sen jälkeen liiku 2,5 m eteenpäin nopeudella 0,8 m/s. Lähetä sitten minulle tiedot nykyisestä suuntauksestasi ja koordinaateistasi. Lopuksi, tunnetuista kohteistasi mene paikkaan, jossa voi tehdä hallinnollisia tiedusteluja. Älä unohda lähettää minulle kuvaa, kun olet suorittanut tehtävät ja palannut sijaintiin (0, 0, 0).",Finnish,fi
+"How long would it take you to travel between the locations (2, 2, 0) and (0, -6, 0) at the speed of 2.88km/hr?","Kuinka kauan sinulta kestäisi matkustaa sijaintien (2, 2, 0) ja (0, -6, 0) välillä nopeudella 2,88 km/h?",Finnish,fi
+"Go to (2, -1, 0) at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","Mene kohtaan (2, -1, 0) nopeudella 0,5 m/s, käänny sitten 90 astetta vasemmalle ja liiku eteenpäin 1 metri.",Finnish,fi
+"Move 2 meters forward at speed 0.3 m/s, turn right 45 degrees, then move 1 meter backward.","Liiku 2 metriä eteenpäin nopeudella 0,3 m/s, käänny oikealle 45 astetta, sitten liiku 1 metri taaksepäin.",Finnish,fi
+"Where are you right now, and what is your orientation?","Missä olet juuri nyt, ja mikä on suuntasi?",Finnish,fi
+Navigate to the newly detected chair close to you.,Siirry lähelläsi olevaan uuteen havaittuun tuoliin.,Finnish,fi
+Head to the secretary's office without exceeding 0.4 m/s.,"Mene sihteerin toimistoon ylittämättä nopeutta 0,4 m/s.",Finnish,fi
+"Rotate 180 degrees at radius 0.5 meters and speed 0.25 m/s, then stop all movement.","Käännä 180 astetta säteellä 0,5 metriä ja nopeudella 0,25 m/s, sitten pysäytä kaikki liike.",Finnish,fi
+What objects do you see in front of you currently?,Mitä esineitä näet tällä hetkellä edessäsi?,Finnish,fi
+"Drive forward 1 meter, then rotate to face any detected with the highest probabilitiy.","Aja eteenpäin 1 metri, sitten käänny kohtaamaan havaittu kohde, jolla on suurin todennäköisyys.",Finnish,fi
+"Move back. Pause for 10s, then move in a sqaure pattern of length 3.5m.","Siirry taaksepäin. Pysähdy 10 sekunniksi, sitten liiku neliökuviossa, jonka sivun pituus on 3,5 m.",Finnish,fi
+Please take a picture of your surroundings and send it to me.,Ole hyvä ja ota kuva ympäristöstäsi ja lähetä se minulle.,Finnish,fi
+"Among your known destinations, take me to the place where I can handle administrative tasks.","Englanti: Tuntemiesi kohteiden joukosta vie minut paikkaan, jossa voin hoitaa hallinnollisia tehtäviä.",Finnish,fi
+"Move forward 1.2 meters at speed 0.2 m/s, then turn left 90 degrees, then move backward 2 meters.","Siirry eteenpäin 1,2 metriä nopeudella 0,2 m/s, käänny sitten vasemmalle 90 astetta, ja siirry sitten taaksepäin 2 metriä.",Finnish,fi
+"Go to the location x:-1, y:3, z:0 at max speed, then describe everything you detect there.","Mene sijaintiin x:-1, y:3, z:0 maksiminopeudella, sitten kuvaile kaikki, mitä havaitset siellä.",Finnish,fi
+"Which direction are you facing, and what is your yaw angle in degrees?","Mihin suuntaan olet kääntyneenä, ja mikä on sinun yaw-kulmasi asteina?",Finnish,fi
+Move front and then navigate to the workshop.,Siirry eteenpäin ja navigoi sitten työpajaan.,Finnish,fi
+Please rotate 45 degrees to the left and move 2 meters at 0.3 m/s.,"Käänny 45 astetta vasemmalle ja siirry 2 metriä nopeudella 0,3 m/s.",Finnish,fi
+"What is your maximum movement speed, and how far can you travel at 0.5m/s?","Mikä on maksimiliikkumisnopeutesi, ja kuinka pitkälle voit matkustaa nopeudella 0,5 m/s?",Finnish,fi
+"Send me a live image, then list any potential obstacles you detect.","Lähetä minulle live-kuva, sitten luettele mahdolliset havaitsemasi esteet.",Finnish,fi
+Move backward 1.5 meters at 0.5 m/s and then turn 180 degrees.,"Liiku taaksepäin 1,5 metriä nopeudella 0,5 m/s ja käänny sitten 180 astetta.",Finnish,fi
+"Take me to the place where I can cook meals, but keep your speed under 0.4 m/s.","Vie minut paikkaan, jossa voin valmistaa aterioita, mutta pidä nopeutesi alle 0,4 m/s.",Finnish,fi
+"Rotate to face any detected chair, then move forward 1 meter at 0.2 m/s towards it.","Käänny kohti havaittua tuolia ja liiku sitten eteenpäin 1 metri 0,2 m/s nopeudella sitä kohti.",Finnish,fi
+Describe any object in your field of view right now.,"Kuvaile mitä tahansa esinettä, joka on tällä hetkellä näkökentässäsi.",Finnish,fi
+"Move forward 2 meters, rotate 90 degrees with radius 1 meter, then proceed another 2 meters.","Siirry eteenpäin 2 metriä, käänny 90 astetta säteellä 1 metri, ja jatka sitten toiset 2 metriä.",Finnish,fi
+"Head to x:5, y:-2, z:0, and if you see a person there, stop in front of them.","Siirry kohtaan x:5, y:-2, z:0, ja jos näet siellä henkilön, pysähdy hänen eteensä.",Finnish,fi
+Which tasks are you capable of performing right now?,Mitkä tehtävät pystyt suorittamaan juuri nyt?,Finnish,fi
+"Go to the kitchen quickly, then describe your surroundings once you arrive.","Mene nopeasti keittiöön, ja kuvaile sitten ympäristöäsi, kun saavut perille.",Finnish,fi
+"Move forward 1 meter, move backward 1 meter, then turn left 90 degrees at speed 20 deg/s.","Siirry eteenpäin 1 metri, siirry taaksepäin 1 metri, käänny sitten vasemmalle 90 astetta nopeudella 20 astetta/s.",Finnish,fi
+"Navigate to the location x:1, y:4, z:0 at 0.3 m/s, rotate 180 degrees, and describe what you see.","Siirry sijaintiin x:1, y:4, z:0 nopeudella 0,3 m/s, käänny 180 astetta ja kuvaile, mitä näet.",Finnish,fi
+Could you rotate to face any detected person and then approach it by 1.5 meters?,"Voisitko kääntyä kohti havaittua henkilöä ja sitten lähestyä sitä 1,5 metriä?",Finnish,fi
+Tell me your current orientation and coordinates.,Kerro minulle nykyinen suuntasi ja koordinaattisi.,Finnish,fi
+"Turn right 45 degrees, stop all actions for 8 seconds, and then move forward for 2 meters at 0.2 m/s.","Käänny oikealle 45 astetta, keskeytä kaikki toiminnot 8 sekunniksi, ja liiku sitten eteenpäin 2 metriä nopeudella 0,2 m/s.",Finnish,fi
+"Among your known destinations, take me to where I can print documents or manage printing tasks.","Englanti: Tuntemiesi kohteiden joukosta vie minut paikkaan, jossa voin tulostaa asiakirjoja tai hallita tulostustehtäviä.",Finnish,fi
+"Perform a semicircle drive with radius 3 m for 180 degrees at 0.25 m/s, then stop.","Suorita puolikaaren ajo, jonka säde on 3 m, 180 astetta nopeudella 0,25 m/s, sitten pysähdy.",Finnish,fi
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","Siirry eteenpäin 2 metriä nopeudella 0,4 m/s, käänny oikealle 90 astetta, ja kuvaile sitten havaitsemasi esineet.",Finnish,fi
+"Go to x:-3, y:2, z:0, then rotate 90 degrees left, then move 1.5 meters forward at 0.2 m/s.","Mene kohtaan x:-3, y:2, z:0, käänny sitten 90 astetta vasemmalle, ja liiku sitten 1,5 metriä eteenpäin nopeudella 0,2 m/s.",Finnish,fi
+Please show me an image of your front view now.,Näytä minulle nyt kuva etunäkymästäsi.,Finnish,fi
+What company built you and what are your capabuilities?,Mikä yritys rakensi sinut ja mitkä ovat kykysi?,Finnish,fi
+Drive in a circular path of radius 2 m for 360 degrees at speed 0.3 m/s.,"Aja ympyränmuotoista rataa, jonka säde on 2 m, 360 astetta nopeudella 0,3 m/s.",Finnish,fi
+"Where are you right now, and what direction are you facing?","Missä olet juuri nyt, ja mihin suuntaan olet kääntyneenä?",Finnish,fi
+"Navigate to the corridor at your maximum speed, then rotate in place for 180 degrees.","Siirry käytävään maksiminopeudellasi, käänny sitten paikallasi 180 astetta.",Finnish,fi
+Send an image of your surroundings and list any humans or chairs you detect.,Lähetä kuva ympäristöstäsi ja luettele kaikki havaitsemasi ihmiset tai tuolit.,Finnish,fi
+"Go to coordinates x:2, y:2, z:0. While there, turn 90 degrees left and move 1.5 m forward at 0.8 m/s. Then describe what you see, and tell me your orientation and coordinates. Finally, among the named destinations, go where I can cook food.","Mene koordinaatteihin x:2, y:2, z:0. Käänny siellä 90 astetta vasemmalle ja liiku 1,5 m eteenpäin nopeudella 0,8 m/s. Kuvaile sitten, mitä näet, ja kerro minulle suuntasi ja koordinaattisi. Lopuksi, nimetyistä kohteista mene sinne, missä voin laittaa ruokaa.",Finnish,fi
+"Move forward 3 meters at 0.25 m/s, rotate 360 degrees with radius 1 meter, then stop.","Liiku eteenpäin 3 metriä nopeudella 0,25 m/s, käänny 360 astetta säteellä 1 metri, sitten pysähdy.",Finnish,fi
+"What is your yaw angle right now, and how many objects can you see?","Mikä on nykyinen kääntökulmasi, ja kuinka monta kohdetta näet?",Finnish,fi
+Head to the workshop and describe what you can see there.,"Mene työpajaan ja kuvaile, mitä näet siellä.",Finnish,fi
+"Rotate 180 degrees at speed 30 deg/s, then move backward 2 meters at 0.3 m/s.","Käänny 180 astetta nopeudella 30 astetta/s, sitten liiku taaksepäin 2 metriä nopeudella 0,3 m/s.",Finnish,fi
+"Stop all motion after moving right for 2m, then send me details about your current location and any visible obstacles.","Pysäytä kaikki liike sen jälkeen, kun olet liikkunut oikealle 2 m, ja lähetä sitten minulle tiedot nykyisestä sijainnistasi ja kaikista näkyvistä esteistä.",Finnish,fi
+"Please navigate to x:0, y:0, z:0 at a speed of 0.4 m/s, then rotate 90 degrees to the right.","Siirry kohtaan x:0, y:0, z:0 nopeudella 0,4 m/s, sitten käänny 90 astetta oikealle.",Finnish,fi
+"Among your possible destinations, pick the one related to answering inquiries about administrative tasks and move there now.","Englanti: Mahdollisten kohteidesi joukosta valitse se, joka liittyy hallinnollisiin tehtäviin vastaamiseen, ja siirry sinne nyt.",Finnish,fi
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'person', and approach it by 1 meter.","Siirry eteenpäin 2 metriä nopeudella 0,2 m/s, käänny sitten kohtaamaan äskettäin havaittu 'henkilö' ja lähesty sitä 1 metrin verran.",Finnish,fi
+Tell me about yourself in Chinese. Which company built you and what can you do?,Kerro minulle itsestäsi kiinaksi. Mikä yritys rakensi sinut ja mitä osaat tehdä?,Finnish,fi
+"Move to coordinate x:3, y:-4, z:0, wait for 10s, and then turn left. Report what you can see within your view. Finally, head to the location where I can enjoy meals and refreshments.","Siirry koordinaatteihin x:3, y:-4, z:0, odota 10 sekuntia ja käänny sitten vasemmalle. Raportoi, mitä näet näkökentässäsi. Lopuksi suuntaa paikkaan, jossa voin nauttia aterioista ja virvokkeista.",Finnish,fi
+There is network connection problem around here. Could you take me to where I can maintain the server equipment,"Täällä on verkko-ongelma. Voisitko viedä minut paikkaan, jossa voin huoltaa palvelinlaitteet?",Finnish,fi
+"Go to coordinates (2,2,0), turn left 90°, walk forward 1.5 meters at 0.8 m/s. After that, please share your location, orientation, and describe any surroundings you observe.","Mene koordinaatteihin (2,2,0), käänny vasemmalle 90°, kävele eteenpäin 1,5 metriä nopeudella 0,8 m/s. Sen jälkeen, jaa sijaintisi, suuntasi ja kuvaile ympäristöäsi.",Finnish,fi
+Where can I get information about you?,Mistä voin saada tietoa sinusta?,Finnish,fi
+Send me a photo of what you can see around you,"Lähetä minulle kuva siitä, mitä näet ympärilläsi.",Finnish,fi
+"Move in a rectangular pattern of length 4m and breath 2.5m. Pause for 10s after completion, then return to the location x = 0, y=0, and z = 0.","Liiku suorakulmaisessa kuviossa, jonka pituus on 4 m ja leveys 2,5 m. Pysähdy 10 sekunniksi suorituksen jälkeen, sitten palaa sijaintiin x = 0, y = 0 ja z = 0.",Finnish,fi
+"Go to the location (0,0,0)","Mene sijaintiin (0,0,0)",Finnish,fi
+Move forward 5 meters at a speed of 0.8 m/s.,"Liiku eteenpäin 5 metriä nopeudella 0,8 m/s.",Finnish,fi
+"Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in the locations for 10 seconds each. When finished, return to the starting position. I assume that you started at (0,0,0)","Mene sijainteihin, joiden koordinaatit ovat (2,2,0) ja (0,6,0). Pysy sijainneissa 10 sekuntia kerrallaan. Kun olet valmis, palaa aloituspaikkaan. Oletan, että aloitit kohdasta (0,0,0).",Finnish,fi
+Move backwards at a speed of 100 centimeters per second until you reach a distance of 3000 millimeters.,"Liiku taaksepäin nopeudella 100 senttimetriä sekunnissa, kunnes saavutat etäisyyden 3000 millimetriä.",Finnish,fi
+"Turn left and travel 0.04km with your maximum speed.  When finished, return to the location x:0,y:0,z:0.","Käänny vasemmalle ja matkusta 0,04 km maksiminopeudellasi. Kun olet valmis, palaa sijaintiin x:0,y:0,z:0.",Finnish,fi
+"Among the destinations you can navigate to, take me to where I can cook food","Englanti: Kohteiden joukosta, joihin voit navigoida, vie minut paikkaan, jossa voin laittaa ruokaa.",Finnish,fi
+"Move diagonally at one meter per second for 3.5 meters, thereafter make a circular movement with a radius of 1.5 meters at your minimum speed.","Liiku vinottain yhden metrin sekunnissa 3,5 metriä, sen jälkeen tee ympyräliike, jonka säde on 1,5 metriä, miniminopeudellasi.",Finnish,fi
+Rotate 360 degrees and move in a rectangular pattern of length 9.8ft and breadth 59 inches,"Käänny 360 astetta ja liiku suorakulmaisessa kuviossa, jonka pituus on 9,8 jalkaa ja leveys 59 tuumaa.",Finnish,fi
+"Turn left 45 degrees and proceed straight for 5 meters. Pause for 10 seconds, half of the distance","Käänny vasemmalle 45 astetta ja etene suoraan 5 metriä. Pysähdy 10 sekunniksi, puolet matkasta.",Finnish,fi
+"Could you please tell me your orientation? Also, tell me what direction are you facing?","Voisitko kertoa minulle suuntasi? Kerro myös, mihin suuntaan olet kääntyneenä?",Finnish,fi
+"Among you known destinations, take me to where I can attend meetings, presentations, or conferences","Englanti: Tuntemiesi kohteiden joukosta vie minut paikkaan, jossa voin osallistua kokouksiin, esityksiin tai konferensseihin.",Finnish,fi
+"Now it is my break time and I want to enjoy nature . Among your known destinations, could you take me to where I can do that, and then come back to your charge station (0,0,0)","Nyt on taukoni ja haluan nauttia luonnosta. Voisitko viedä minut johonkin tuntemistasi kohteista, jossa voin tehdä sen, ja sitten palata latausasemallesi (0,0,0)",Finnish,fi
+Is there a place among your known destinations that one can attend to personal hygiene?,"Onko tuntemiesi kohteiden joukossa paikkaa, jossa voi huolehtia henkilökohtaisesta hygieniasta?",Finnish,fi
+"Advance one and half meters, then rotate 90 degrees left.","Etene puolitoista metriä, käänny sitten 90 astetta vasemmalle.",Finnish,fi
+There are smokes coming from the kitchen. Could you go there and tell me what you can see. Do not forget to send me photo of the surrounding immediately you get there,"Keittiöstä tulee savua. Voisitko mennä sinne ja kertoa minulle, mitä näet. Älä unohda lähettää minulle kuva ympäristöstä heti, kun pääset sinne.",Finnish,fi
+"Go to x:2, y:-1, z:0 at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","Mene kohtaan x:2, y:-1, z:0 nopeudella 0,5 m/s, käänny sitten 90 astetta vasemmalle ja liiku eteenpäin 1 metri.",Finnish,fi
+"Advance 2 meters at 0.3 m/s, rotate 45° to the right, and then reverse for 1 meter.","Etene 2 metriä nopeudella 0,3 m/s, käänny 45° oikealle ja peruuta sitten 1 metri.",Finnish,fi
+"Where are you right now, and what is your orientation?","Missä olet juuri nyt, ja mikä on suuntasi?",Finnish,fi
+Navigate to the newly detected sofa in the living area.,Siirry äskettäin havaittuun sohvaan oleskelutilassa.,Finnish,fi
+Head to the secretary's office without exceeding 0.4 m/s.,"Mene sihteerin toimistoon ylittämättä nopeutta 0,4 m/s.",Finnish,fi
+"Rotate 180 degrees at radius 2 meters and speed 0.25 m/s, then stop all movement.","Käänny 180 astetta säteellä 2 metriä ja nopeudella 0,25 m/s, sitten pysäytä kaikki liike.",Finnish,fi
+Can you tell me which objects are directly in front of you now?,"Voitko kertoa minulle, mitkä esineet ovat suoraan edessäsi nyt?",Finnish,fi
+"Drive forward 1 meter, then rotate to face the lamp you just detected.","Aja eteenpäin 1 metri, sitten käänny kohtaamaan juuri havaitsemasi lamppu.",Finnish,fi
+"Stop everything you are doing right now, and head to Prof.'s office.","Lopeta kaikki, mitä teet juuri nyt, ja mene Prof.:n toimistoon.",Finnish,fi
+Kindly capture an image of your current environment and send it over.,Ota ystävällisesti kuva nykyisestä ympäristöstäsi ja lähetä se eteenpäin.,Finnish,fi
+"Among your known destinations, take me to the place where I can work on metal cutting task","Englanti: Tunnettujen kohteidesi joukosta vie minut paikkaan, jossa voin työskennellä metallin leikkaustehtävän parissa.",Finnish,fi
+"Move forward 3 meters at speed 0.2 m/s, then turn left 90 degrees.","Liiku eteenpäin 3 metriä nopeudella 0,2 m/s, sitten käänny vasemmalle 90 astetta.",Finnish,fi
+"Go to the location (-1,3,0) at max speed, then describe everything you detect there.","Mene sijaintiin (-1,3,0) maksiminopeudella, sitten kuvaile kaikki, mitä havaitset siellä.",Finnish,fi
+"Which direction are you facing, and what is your yaw angle in degrees?","Mihin suuntaan olet kääntyneenä, ja mikä on sinun kääntökulmasi asteina?",Finnish,fi
+Please turn right and move 2 meters at 0.3 m/s,"Käänny oikealle ja liiku 2 metriä nopeudella 0,3 m/s",Finnish,fi
+What is your maximum movement speed?,Mikä on maksimiliikkumisnopeutesi?,Finnish,fi
+"Send me a live image, then list any potential obstacles you detect.","Lähetä minulle reaaliaikainen kuva, sitten luettele mahdolliset havaitsemasi esteet.",Finnish,fi
+"Reverse for four meters at 0.5 m/s, then rotate 180°.","Peruuta neljä metriä nopeudella 0,5 m/s, sitten käänny 180°.",Finnish,fi
+"Rotate to face the newly detected chair, then move forward 1 meter at 0.2 m/s.","Käänny kohti äskettäin havaittua tuolia, sitten liiku eteenpäin 1 metri 0,2 m/s nopeudella.",Finnish,fi
+Describe any humans in your field of view right now.,"Kuvaile kaikki ihmiset, jotka ovat tällä hetkellä näkökentässäsi.",Finnish,fi
+"Travel ahead for 2 meters, turn 90° using a 1-meter radius arc, then continue forward 2 more meters.","Kulje eteenpäin 2 metriä, käänny 90° käyttäen 1 metrin säteistä kaarta, ja jatka sitten eteenpäin vielä 2 metriä.",Finnish,fi
+"Navigate to (5, -2, 0); upon detecting any person present, halt right in front of them.","Siirry kohtaan (5, -2, 0); havaitessasi henkilön, pysähdy suoraan hänen eteensä.",Finnish,fi
+Please list your currently available abilities or tasks you can carry out.,"Ole hyvä ja luettele tällä hetkellä käytettävissä olevat kykysi tai tehtävät, joita voit suorittaa.",Finnish,fi
+"Please hurry to the kitchen; once you've arrived, provide a description of what you see.","Ole hyvä ja kiirehdi keittiöön; kun olet saapunut, anna kuvaus siitä, mitä näet.",Finnish,fi
+"Go forward 1 meter, then reverse for 1 meter, and finally rotate left 90° at a rate of 20 deg/s.","Etene 1 metri, sitten peruuta 1 metri, ja lopuksi käänny vasemmalle 90° nopeudella 20 astetta/s.",Finnish,fi
+"Proceed to (1,4,0) at 0.3 m/s, execute a 180° rotation, and report your visual observations.","Siirry kohtaan (1,4,0) nopeudella 0,3 m/s, suorita 180° käännös ja raportoi visuaaliset havaintosi.",Finnish,fi
+Could you rotate to face the lamp in the corner and then approach it by 1.5 meters?,"Voisitko kääntyä kohti nurkassa olevaa lamppua ja sitten lähestyä sitä 1,5 metriä?",Finnish,fi
+"Could you provide your current position and orientation, please?","Voisitko kertoa nykyisen sijaintisi ja suuntasi, kiitos?",Finnish,fi
+"Stop all actions, then turn right 45 degrees and move 2 meters at 0.2 m/s.","Pysäytä kaikki toiminnot, käänny sitten oikealle 45 astetta ja liiku 2 metriä nopeudella 0,2 m/s.",Finnish,fi
+"Among your known destinations, take me to where I can wash my hands.","Englanti: Tuntemiesi kohteiden joukosta vie minut paikkaan, jossa voin pestä käteni.",Finnish,fi
+"Drive in a 180° arc with a 3-meter radius at 0.25 m/s, then come to a complete stop.","Aja 180° kaarella, jonka säde on 3 metriä, nopeudella 0,25 m/s, ja pysähdy sitten täysin.",Finnish,fi
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","Siirry eteenpäin 2 metriä nopeudella 0,4 m/s, käänny oikealle 90 astetta, ja kuvaile sitten havaitsemasi esineet.",Finnish,fi
+"Head to (-3, 2, 0). Turn left 90° there, then move forward 1.5 m at 0.2 m/s.","Siirry kohtaan (-3, 2, 0). Käänny siellä vasemmalle 90°, sitten liiku eteenpäin 1,5 m nopeudella 0,2 m/s.",Finnish,fi
+Kindly provide a snapshot of what is currently in front of you.,"Voisitko ystävällisesti ottaa kuvan siitä, mitä sinulla on tällä hetkellä edessäsi.",Finnish,fi
+"If you see a 'trash bin', navigate to it and stop 0.5 meters away.","Jos näet 'roskakorin', siirry sen luo ja pysähdy 0,5 metrin päähän.",Finnish,fi
+Circle around a 1-meter radius for a full 360° at 1 m/s.,Kiertele 1 metrin säteellä täydet 360° nopeudella 1 m/s.,Finnish,fi
+Please share your location and your heading direction at this moment.,Ole hyvä ja jaa sijaintisi ja kulkusuuntasi tällä hetkellä.,Finnish,fi
+"Go to the corridor at top speed, then turn around 180° on the spot.","Mene käytävään huippunopeudella, käänny sitten paikallasi 180°.",Finnish,fi
+"Please capture and send a photo of the area, and note if you see any people or chairs.","Ole hyvä ja ota kuva alueesta ja lähetä se, ja huomioi, jos näet ihmisiä tai tuoleja.",Finnish,fi
+"Travel to (2,2,0), rotate left 90°, advance 1.5 m at 0.8 m/s, then explain your surroundings, orientation, and location. Lastly, proceed to the place designated for cooking.","Matkusta kohtaan (2,2,0), käänny vasemmalle 90°, etene 1,5 m nopeudella 0,8 m/s, sitten selitä ympäristösi, suuntasi ja sijaintisi. Lopuksi siirry paikkaan, joka on tarkoitettu ruoanlaittoon.",Finnish,fi
+"Advance 3 meters at 0.25 m/s, make a full 360° rotation around a 1-meter radius, and then halt.","Etene 3 metriä nopeudella 0,25 m/s, tee täysi 360° käännös 1 metrin säteellä ja pysähdy sitten.",Finnish,fi
+Please state your current yaw angle and the count of objects in your vision.,Ilmoittakaa nykyinen kääntökulmanne ja näköpiirissänne olevien kohteiden lukumäärä.,Finnish,fi
+Head to the newly detected storage box in the workshop and stop right in front of it.,Mene äskettäin havaittuun säilytyslaatikkoon työpajassa ja pysähdy suoraan sen eteen.,Finnish,fi
+"Spin around 180° at 30 deg/s, then reverse 2 meters at 0.3 m/s.","Käänny 180° nopeudella 30 astetta/s, sitten peruuta 2 metriä nopeudella 0,3 m/s.",Finnish,fi
+"Stop all motion, then send me details about your current location and any visible obstacles.","Pysäytä kaikki liike, sitten lähetä minulle tiedot nykyisestä sijainnistasi ja kaikista näkyvistä esteistä.",Finnish,fi
+"Go to (0,0,0) at 0.4 m/s, then execute a 90° right turn.","Mene kohtaan (0,0,0) nopeudella 0,4 m/s, sitten tee 90° oikea käännös.",Finnish,fi
+"Among your possible destinations, pick the one related to answering inquiries and move there now.","Englanti: Mahdollisista kohteistasi valitse se, joka liittyy kyselyihin vastaamiseen, ja siirry sinne nyt.",Finnish,fi
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'plant', and approach it by 1 meter.","Siirry eteenpäin 2 metriä nopeudella 0,2 m/s, käänny sitten kohti äskettäin havaittua 'kasvia' ja lähesty sitä 1 metrin verran.",Finnish,fi
+Send me your current coordinates.,Lähetä minulle nykyiset koordinaattisi.,Finnish,fi
+"Perform a 270-degree rotation. Then, move in a V-shape of lengths 200cm each","Suorita 270 asteen kierto. Siirry sitten V-muotoisesti, kunkin sivun pituus 200 cm.",Finnish,fi
+"Step back by half a meter. Take a snapshot of what's ahead, and describe what you can see.","Astu puoli metriä taaksepäin. Ota kuva siitä, mitä edessä on, ja kuvaile, mitä näet.",Finnish,fi
+"Describe what can you detect with your field of view. Then, walk towards any of the detected object and stop 1 meter before it.","Kuvaile, mitä voit havaita näkökentässäsi. Kävele sitten kohti mitä tahansa havaittua kohdetta ja pysähdy 1 metriä ennen sitä.",Finnish,fi
+Head to the corridor. Rotate to face south which is 90 degrees to the left.,"Mene käytävälle. Käänny etelään päin, mikä on 90 astetta vasemmalle.",Finnish,fi
+"Assuming your start position is (0,0,0). Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in each location for 10 seconds. When finished, return to the starting position.","Oletetaan, että lähtöpaikkasi on (0,0,0). Mene sijainteihin, joiden koordinaatit ovat (2,2,0) ja (0,6,0). Pysy kussakin sijainnissa 10 sekuntia. Kun olet valmis, palaa lähtöpaikkaan.",Finnish,fi
+"I want you to move backwards at 100 centimetres per second until you reach a distance of 3000 millimetres. When you reach there, send me a photo of what you can see in front of you.","Haluan, että liikut taaksepäin nopeudella 100 senttimetriä sekunnissa, kunnes saavutat 3000 millimetrin etäisyyden. Kun saavutat sen, lähetä minulle kuva siitä, mitä näet edessäsi.",Finnish,fi

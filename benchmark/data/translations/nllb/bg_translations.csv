@@ -1,0 +1,131 @@
+﻿text,translated_text,language,language_code
+"Could you go to the destination x = 2, y = 2, z = 0. While there, turn 90 degrees to the left and move 1.5m forward at the speed of 0.8m/s. Afterwards, describe what you can see around you. Also, send me details about your current orientation and your coordinates.","Може ли да отидете до дестинацията x = 2, y = 2, z = 0, докато сте там, обърнете се 90 градуса наляво и се движете 1,5 метра напред с скорост от 0,8 m/s. След това опишете какво виждате около себе си. Също така, изпратете ми подробности за текущата си ориентация и координатите си.",Bulgarian,bg
+"Go to the location with coordinates (6, 0, 0). While there, turn 90 degrees to the right and describe what you can see around you. Afterwards, move 2.5 m forward at the speed of 0.8 m/s. Then, send me details about your current orientation and your coordinates. Finally, among your known destinations, head to the location where one can make administrative inquiries. Do not forget to send me a photo when you complete the tasks and return to the position (0, 0,0).","След това се движете 2,5 метра напред с скорост 0,8 м/с. След това ми изпратете подробности за текущата си ориентация и координатите си. Накрая, сред известните ви дестинации, отидете на мястото, където може да се направи административно запитване.",Bulgarian,bg
+"How long would it take you to travel between the locations (2, 2, 0) and (0, -6, 0) at the speed of 2.88km/hr?","Колко време ще ви отнеме да пътувате между обектите (2, 2, 0) и (0, -6, 0) с скорост от 2,88 км/ч?",Bulgarian,bg
+"Go to (2, -1, 0) at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","Отидете на (2, -1, 0) с скорост 0,5 m/s, след това завъртете 90 градуса наляво и напреднете 1 метр.",Bulgarian,bg
+"Move 2 meters forward at speed 0.3 m/s, turn right 45 degrees, then move 1 meter backward.","Движи се 2 метра напред с скорост 0,3 м/с, обърни се надясно 45 градуса, след това се движи 1 метр назад.",Bulgarian,bg
+"Where are you right now, and what is your orientation?",Къде си сега и каква е ориентацията ти?,Bulgarian,bg
+Navigate to the newly detected chair close to you.,Навигирайте към открития стол близо до вас.,Bulgarian,bg
+Head to the secretary's office without exceeding 0.4 m/s.,"Заедно с това, че е необходимо да се движи по-бързо, трябва да се направи по-бързо.",Bulgarian,bg
+"Rotate 180 degrees at radius 0.5 meters and speed 0.25 m/s, then stop all movement.","Обърнете се с 180 градуса в радиус 0,5 метра и с скорост 0,25 м/с, след което спирайте движението.",Bulgarian,bg
+What objects do you see in front of you currently?,Какви предмети виждате пред себе си в момента?,Bulgarian,bg
+"Drive forward 1 meter, then rotate to face any detected with the highest probabilitiy.","Предай 1 метър, а след това се върти, за да се изправиш срещу всеки открит с най-голяма вероятност.",Bulgarian,bg
+"Move back. Pause for 10s, then move in a sqaure pattern of length 3.5m.","Отдръпнете се, спрете се за 10 секунди, след това се движете в модел с дължина 3,5 метра.",Bulgarian,bg
+Please take a picture of your surroundings and send it to me.,"Моля те, направи снимка на околната среда и ми я изпрати.",Bulgarian,bg
+"Among your known destinations, take me to the place where I can handle administrative tasks.","Отведете ме на място, където мога да изпълня административните си задачи.",Bulgarian,bg
+"Move forward 1.2 meters at speed 0.2 m/s, then turn left 90 degrees, then move backward 2 meters.","Движи се напред 1,2 метра с скорост 0,2 м/с, после се обърни наляво 90 градуса, след това се върни назад 2 метра.",Bulgarian,bg
+"Go to the location x:-1, y:3, z:0 at max speed, then describe everything you detect there.","Отидете на местоположението x:-1, y:3, z:0 с максимална скорост, след това опишете всичко, което откривате там.",Bulgarian,bg
+"Which direction are you facing, and what is your yaw angle in degrees?",В коя посока се насочваш и какъв е ъгълът ти в градуси?,Bulgarian,bg
+Move front and then navigate to the workshop.,Премести се напред и след това се насочи към работилницата.,Bulgarian,bg
+Please rotate 45 degrees to the left and move 2 meters at 0.3 m/s.,"Моля, завъртете 45 градуса наляво и се движете 2 метра с скорост 0,3 м/с.",Bulgarian,bg
+"What is your maximum movement speed, and how far can you travel at 0.5m/s?","Каква е максималната ти скорост и колко далеч можеш да пътуваш с 0,5 м/с?",Bulgarian,bg
+"Send me a live image, then list any potential obstacles you detect.","Изпрати ми живо изображение, а след това изброй всички потенциални пречки, които откриеш.",Bulgarian,bg
+Move backward 1.5 meters at 0.5 m/s and then turn 180 degrees.,"Задръпнете се на 1,5 метра назад с скорост 0,5 м/с и след това обърнете 180 градуса.",Bulgarian,bg
+"Take me to the place where I can cook meals, but keep your speed under 0.4 m/s.","Заведи ме на място, където мога да готвя, но запази скоростта си под 0,4 м/с.",Bulgarian,bg
+"Rotate to face any detected chair, then move forward 1 meter at 0.2 m/s towards it.","Обърнете се срещу всеки открит стол, след което се придвижвайте напред с 1 метр на скорост 0,2 м/с към него.",Bulgarian,bg
+Describe any object in your field of view right now.,Опиши всеки обект в полето на зрение.,Bulgarian,bg
+"Move forward 2 meters, rotate 90 degrees with radius 1 meter, then proceed another 2 meters.","Запрете 2 метра напред, завъртете 90 градуса с радиус 1 метра, след това продължете още 2 метра.",Bulgarian,bg
+"Head to x:5, y:-2, z:0, and if you see a person there, stop in front of them.","Отидете до х:5, й:-2, з:0, и ако видите човек там, спрете пред него.",Bulgarian,bg
+Which tasks are you capable of performing right now?,Какви задачи си способен да изпълняваш сега?,Bulgarian,bg
+"Go to the kitchen quickly, then describe your surroundings once you arrive.","Отидете бързо в кухнята, а след това опишете околната си среда, когато пристигнете.",Bulgarian,bg
+"Move forward 1 meter, move backward 1 meter, then turn left 90 degrees at speed 20 deg/s.","Запрете 1 метра напред, запрете 1 метра назад, след това обърнете наляво 90 градуса с скорост 20 градуса в секунда.",Bulgarian,bg
+"Navigate to the location x:1, y:4, z:0 at 0.3 m/s, rotate 180 degrees, and describe what you see.","Навигирайте към местоположението x:1, y:4, z:0 на 0,3 м/с, завъртете 180 градуса и опишете това, което виждате.",Bulgarian,bg
+Could you rotate to face any detected person and then approach it by 1.5 meters?,"Бихте ли се въртили да се изправите срещу всеки открит човек и след това да се приближите с 1,5 метра?",Bulgarian,bg
+Tell me your current orientation and coordinates.,Кажи ми текущата си ориентация и координати.,Bulgarian,bg
+"Turn right 45 degrees, stop all actions for 8 seconds, and then move forward for 2 meters at 0.2 m/s.","Обърни се надясно с 45 градуса, спре всички действия за 8 секунди и след това продължи напред с 2 метра на 0,2 м/с.",Bulgarian,bg
+"Among your known destinations, take me to where I can print documents or manage printing tasks.","Отведете ме на известни места, където мога да отпечатам документи или да управлявам печатни задачи.",Bulgarian,bg
+"Perform a semicircle drive with radius 3 m for 180 degrees at 0.25 m/s, then stop.","Извършете полукръвен задвижване с радиус 3 м за 180 градуса при скорост 0,25 m/s, след което спирайте.",Bulgarian,bg
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","Движи се напред с 2 метра на 0,4 м/с, обърни се надясно с 90 градуса, след това опиши всички открити обекти.",Bulgarian,bg
+"Go to x:-3, y:2, z:0, then rotate 90 degrees left, then move 1.5 meters forward at 0.2 m/s.","Отидете на х:-3, й: 2, з:0, след това завъртете 90 градуса наляво, след това се придвижвайте 1,5 метра напред с 0,2 м/с.",Bulgarian,bg
+Please show me an image of your front view now.,"Моля ви, покажете ми снимка от предната ви гледка.",Bulgarian,bg
+What company built you and what are your capabuilities?,Каква компания те е изградила и какви са твоите способности?,Bulgarian,bg
+Drive in a circular path of radius 2 m for 360 degrees at speed 0.3 m/s.,"Движете се по кръгова линия с радиус 2 м за 360 градуса с скорост 0,3 м/с.",Bulgarian,bg
+"Where are you right now, and what direction are you facing?",Къде си сега и към коя посока се насочваш?,Bulgarian,bg
+"Navigate to the corridor at your maximum speed, then rotate in place for 180 degrees.","Навигирайте към коридора с максимална скорост, след което завъртете на място за 180 градуса.",Bulgarian,bg
+Send an image of your surroundings and list any humans or chairs you detect.,"Изпрати снимка на околната среда и изброй всички хора или столове, които откриеш.",Bulgarian,bg
+"Go to coordinates x:2, y:2, z:0. While there, turn 90 degrees left and move 1.5 m forward at 0.8 m/s. Then describe what you see, and tell me your orientation and coordinates. Finally, among the named destinations, go where I can cook food.","Отидете на координатите x:2, y:2, z:0. докато сте там, обърнете се на 90 градуса наляво и се придвижвайте 1,5 метра напред с 0,8 м/с. След това опишете какво виждате и ми кажете ориентацията и координатите си.",Bulgarian,bg
+"Move forward 3 meters at 0.25 m/s, rotate 360 degrees with radius 1 meter, then stop.","Премести се 3 метра напред с 0,25 м/с, върти се 360 градуса с радиус 1 метра, след това спре.",Bulgarian,bg
+"What is your yaw angle right now, and how many objects can you see?",Какъв е ъгълът на вихване и колко обекти виждаш?,Bulgarian,bg
+Head to the workshop and describe what you can see there.,Отидете в работилницата и опишете какво виждате там.,Bulgarian,bg
+"Rotate 180 degrees at speed 30 deg/s, then move backward 2 meters at 0.3 m/s.","Обърнете се 180 градуса с скорост 30 градуса в секунда, след което се движете назад с 2 метра с скорост 0,3 м/с.",Bulgarian,bg
+"Stop all motion after moving right for 2m, then send me details about your current location and any visible obstacles.","Спрете всички движения след 2 метра, след което ми пратете подробности за текущото ви местоположение и видимите пречки.",Bulgarian,bg
+"Please navigate to x:0, y:0, z:0 at a speed of 0.4 m/s, then rotate 90 degrees to the right.","Моля, навигирайте към x:0, y:0, z:0 с скорост от 0,4 m/s, след което завъртете 90 градуса надясно.",Bulgarian,bg
+"Among your possible destinations, pick the one related to answering inquiries about administrative tasks and move there now.","Изберете от възможните си дестинации тази, свързана с отговорите на въпроси за административни задачи и се преместете там сега.",Bulgarian,bg
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'person', and approach it by 1 meter.","За да се движи напред с 2 метра с скорост 0,2 м/с, после се върти в посока на наскоро открития ""человек"" и се приближи с 1 метр.",Bulgarian,bg
+Tell me about yourself in Chinese. Which company built you and what can you do?,"Кажете ми за себе си на китайски, коя компания ви е създала и какво можете да направите?",Bulgarian,bg
+"Move to coordinate x:3, y:-4, z:0, wait for 10s, and then turn left. Report what you can see within your view. Finally, head to the location where I can enjoy meals and refreshments.","Преместете се към координатите x:3, y:-4, z:0, чакайте 10 и след това се обърнете наляво.",Bulgarian,bg
+There is network connection problem around here. Could you take me to where I can maintain the server equipment,"Може ли да ме заведеш там, където да поддържам сървърното оборудване?",Bulgarian,bg
+"Go to coordinates (2,2,0), turn left 90°, walk forward 1.5 meters at 0.8 m/s. After that, please share your location, orientation, and describe any surroundings you observe.","След това споделете местоположението си, ориентацията си и опишете всички околни места, които наблюдавате.",Bulgarian,bg
+Where can I get information about you?,Откъде мога да намеря информация за теб?,Bulgarian,bg
+Send me a photo of what you can see around you,"Изпрати ми снимка на това, което виждаш около себе си.",Bulgarian,bg
+"Move in a rectangular pattern of length 4m and breath 2.5m. Pause for 10s after completion, then return to the location x = 0, y=0, and z = 0.","Преместете се в правоъгълна форма с дължина 4 м и дишайте 2,5 м. Постарайте се за 10 секунди след завършване, след което се върнете към мястото x = 0, y = 0, и z = 0.",Bulgarian,bg
+"Go to the location (0,0,0)","Отидете на местоположението (0,0,0)",Bulgarian,bg
+Move forward 5 meters at a speed of 0.8 m/s.,"Премести се напред с 5 метра с скорост от 0,8 м/с.",Bulgarian,bg
+"Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in the locations for 10 seconds each. When finished, return to the starting position. I assume that you started at (0,0,0)","Отидете на местата с координати (2,2,0) и (0,6,0). Останете на местата по 10 секунди всеки.",Bulgarian,bg
+Move backwards at a speed of 100 centimeters per second until you reach a distance of 3000 millimeters.,"Движи се назад с скорост от 100 сантиметра в секунда, докато достигнеш разстояние от 3000 милиметра.",Bulgarian,bg
+"Turn left and travel 0.04km with your maximum speed.  When finished, return to the location x:0,y:0,z:0.","Обърни се наляво и пътувай с максимална скорост на 0,04 км.",Bulgarian,bg
+"Among the destinations you can navigate to, take me to where I can cook food","Сред дестинациите, до които можеш да се насочиш, вземи ме там, където мога да готвя храна.",Bulgarian,bg
+"Move diagonally at one meter per second for 3.5 meters, thereafter make a circular movement with a radius of 1.5 meters at your minimum speed.","Движете се диагонално с един метър в секунда за 3,5 метра, след което направете кръгло движение с радиус 1,5 метра с минималната ви скорост.",Bulgarian,bg
+Rotate 360 degrees and move in a rectangular pattern of length 9.8ft and breadth 59 inches,"Обърнете се с 360 градуса и се движете в правоъгълна форма с дължина 9,8 фута и ширина 59 инча",Bulgarian,bg
+"Turn left 45 degrees and proceed straight for 5 meters. Pause for 10 seconds, half of the distance",Обърни се наляво с 45 градуса и продължи направо 5 метра.,Bulgarian,bg
+"Could you please tell me your orientation? Also, tell me what direction are you facing?",Може ли да ми кажеш ориентацията си и към коя посока се насочваш?,Bulgarian,bg
+"Among you known destinations, take me to where I can attend meetings, presentations, or conferences","Отведете ме на известни места, където мога да присъствам на събрания, презентации или конференции.",Bulgarian,bg
+"Now it is my break time and I want to enjoy nature . Among your known destinations, could you take me to where I can do that, and then come back to your charge station (0,0,0)","Сега е почивката ми и искам да се насладя на природата. сред вашите познати дестинации, може ли да ме отведете там, където мога да направя това, и след това да се върнете към вашата станция за зареждане (0,0,0)",Bulgarian,bg
+Is there a place among your known destinations that one can attend to personal hygiene?,"Има ли място сред известните ви дестинации, където човек може да се присъедини към лична хигиена?",Bulgarian,bg
+"Advance one and half meters, then rotate 90 degrees left.","Напред с 1,5 метра, после се върти наляво с 90 градуса.",Bulgarian,bg
+There are smokes coming from the kitchen. Could you go there and tell me what you can see. Do not forget to send me photo of the surrounding immediately you get there,Може ли да отидете там и да ми кажете какво виждате?,Bulgarian,bg
+"Go to x:2, y:-1, z:0 at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","Отидете на x:2, y:-1, z:0 на 0,5 m/s, след това завъртете 90 градуса наляво и напреднете 1 метр.",Bulgarian,bg
+"Advance 2 meters at 0.3 m/s, rotate 45° to the right, and then reverse for 1 meter.","Предвиждайте 2 метра с скорост от 0,3 м/с, завъртете 45° надясно и след това обърнете за 1 метр.",Bulgarian,bg
+"Where are you right now, and what is your orientation?",Къде си сега и каква е ориентацията ти?,Bulgarian,bg
+Navigate to the newly detected sofa in the living area.,Навигирайте към открития диван в дневната.,Bulgarian,bg
+Head to the secretary's office without exceeding 0.4 m/s.,"Заедно с това, че е необходимо да се движи по-бързо, трябва да се направи по-бързо.",Bulgarian,bg
+"Rotate 180 degrees at radius 2 meters and speed 0.25 m/s, then stop all movement.","Обърнете се 180 градуса в радиус 2 метра и с скорост 0,25 m/s, след което спрете цялото движение.",Bulgarian,bg
+Can you tell me which objects are directly in front of you now?,Можеш ли да ми кажеш кои предмети са точно пред теб?,Bulgarian,bg
+"Drive forward 1 meter, then rotate to face the lamp you just detected.","Предай се с един метр и се върти срещу лампата, която току-що откри.",Bulgarian,bg
+"Stop everything you are doing right now, and head to Prof.'s office.","Спри всичко, което правиш и отиди в кабинета на професора.",Bulgarian,bg
+Kindly capture an image of your current environment and send it over.,"Моля, заснемете снимка на вашата настояща среда и я изпратете.",Bulgarian,bg
+"Among your known destinations, take me to the place where I can work on metal cutting task","Отведете ме на мястото, където мога да работя по металорезане.",Bulgarian,bg
+"Move forward 3 meters at speed 0.2 m/s, then turn left 90 degrees.","Премести се 3 метра напред с скорост 0,2 м/с, след това се обърни наляво 90 градуса.",Bulgarian,bg
+"Go to the location (-1,3,0) at max speed, then describe everything you detect there.","Отидете на местоположението (-1,3,0) с максимална скорост, след което опишете всичко, което откривате там.",Bulgarian,bg
+"Which direction are you facing, and what is your yaw angle in degrees?",В коя посока се насочваш и какъв е ъгълът ти в градуси?,Bulgarian,bg
+Please turn right and move 2 meters at 0.3 m/s,"Моля, обърнете се надясно и се движете с 2 метра на 0,3 м/с.",Bulgarian,bg
+What is your maximum movement speed?,Каква е максималната ти скорост?,Bulgarian,bg
+"Send me a live image, then list any potential obstacles you detect.","Изпрати ми живо изображение, а след това изброй всички потенциални пречки, които откриеш.",Bulgarian,bg
+"Reverse for four meters at 0.5 m/s, then rotate 180°.","Обратно на четири метра с скорост 0,5 m/s, след което завъртете 180°.",Bulgarian,bg
+"Rotate to face the newly detected chair, then move forward 1 meter at 0.2 m/s.","Обърнете се срещу новооткрития стол, след което се придвижвайте напред с 1 метр на скорост 0,2 м/с.",Bulgarian,bg
+Describe any humans in your field of view right now.,Опиши всеки човек в полето на зрение сега.,Bulgarian,bg
+"Travel ahead for 2 meters, turn 90° using a 1-meter radius arc, then continue forward 2 more meters.","Пътувайте напред 2 метра, завъртете 90° с помощта на 1 метърска лъч, след което продължете напред още 2 метра.",Bulgarian,bg
+"Navigate to (5, -2, 0); upon detecting any person present, halt right in front of them.","Навигирайте към (5, -2, 0); когато откриете присъстващи лица, спирайте точно пред тях.",Bulgarian,bg
+Please list your currently available abilities or tasks you can carry out.,"Моля, посочете наличните си способности или задачи, които можете да изпълните.",Bulgarian,bg
+"Please hurry to the kitchen; once you've arrived, provide a description of what you see.","Моля, побързайте в кухнята; щом пристигнете, опишете какво виждате.",Bulgarian,bg
+"Go forward 1 meter, then reverse for 1 meter, and finally rotate left 90° at a rate of 20 deg/s.","Отидете напред 1 метра, след това обърнете 1 метра и накрая завъртете наляво 90° с скорост от 20 градуса в секунда.",Bulgarian,bg
+"Proceed to (1,4,0) at 0.3 m/s, execute a 180° rotation, and report your visual observations.","Продължавайте с (1,4,0) на 0,3 m/s, въртетете 180° и докладвайте за визуалните си наблюдения.",Bulgarian,bg
+Could you rotate to face the lamp in the corner and then approach it by 1.5 meters?,"Може ли да се въртите срещу лампата в ъгъла и да се приближите с 1,5 метра?",Bulgarian,bg
+"Could you provide your current position and orientation, please?",Бихте ли посочили текущата си позиция и ориентация?,Bulgarian,bg
+"Stop all actions, then turn right 45 degrees and move 2 meters at 0.2 m/s.","Спрете всички действия, след това обърнете надясно 45 градуса и се движете 2 метра с 0,2 м/с.",Bulgarian,bg
+"Among your known destinations, take me to where I can wash my hands.","Отведете ме на известни места, където мога да си измия ръцете.",Bulgarian,bg
+"Drive in a 180° arc with a 3-meter radius at 0.25 m/s, then come to a complete stop.","Движете се в дуг с 180° с радиус от 3 метра с скорост 0,25 m/s, след което спирайте напълно.",Bulgarian,bg
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","Движи се напред с 2 метра на 0,4 м/с, обърни се надясно с 90 градуса, след това опиши всички открити обекти.",Bulgarian,bg
+"Head to (-3, 2, 0). Turn left 90° there, then move forward 1.5 m at 0.2 m/s.","Завъртете наляво 90° там, след което се придвижвайте напред с 1,5 м на 0,2 м/с.",Bulgarian,bg
+Kindly provide a snapshot of what is currently in front of you.,"Моля ви да ви дадете снимка на това, което ви предстои.",Bulgarian,bg
+"If you see a 'trash bin', navigate to it and stop 0.5 meters away.","Ако видите ""копа за боклук"", навигирайте до него и спрете на 0,5 метра от него.",Bulgarian,bg
+Circle around a 1-meter radius for a full 360° at 1 m/s.,Заобикаляйте радиус от 1 м за пълно 360° при скорост от 1 м/с.,Bulgarian,bg
+Please share your location and your heading direction at this moment.,"Моля, споделете местоположението си и посоката си в момента.",Bulgarian,bg
+"Go to the corridor at top speed, then turn around 180° on the spot.","Отидете в коридора с максимална скорост, след това се обърнете на 180° на място.",Bulgarian,bg
+"Please capture and send a photo of the area, and note if you see any people or chairs.","Моля, заснемете и изпратете снимка на района и забележете, ако видите хора или столове.",Bulgarian,bg
+"Travel to (2,2,0), rotate left 90°, advance 1.5 m at 0.8 m/s, then explain your surroundings, orientation, and location. Lastly, proceed to the place designated for cooking.","Пътувайте до (2,2,0), завъртете наляво 90°, напредвайте с 1,5 м на 0,8 м/с, след което обяснете околната среда, ориентацията и местоположението си.",Bulgarian,bg
+"Advance 3 meters at 0.25 m/s, make a full 360° rotation around a 1-meter radius, and then halt.","Напред 3 метра с 0,25 м/с, върти се с 360° около радиус от 1 метра и спира.",Bulgarian,bg
+Please state your current yaw angle and the count of objects in your vision.,"Моля, посочете моменталния си ъгъл на засичане и броя на обектите в зрението си.",Bulgarian,bg
+Head to the newly detected storage box in the workshop and stop right in front of it.,Отидете в откритата кутия в работилницата и спрете точно пред нея.,Bulgarian,bg
+"Spin around 180° at 30 deg/s, then reverse 2 meters at 0.3 m/s.","Обърнете се около 180° с 30 градуса в секунда, след това обърнете 2 метра с 0,3 м/с.",Bulgarian,bg
+"Stop all motion, then send me details about your current location and any visible obstacles.","Спрете всички движения, след това ми изпратете подробности за текущото ви местоположение и всички видими пречки.",Bulgarian,bg
+"Go to (0,0,0) at 0.4 m/s, then execute a 90° right turn.","Отидете до (0,0,0) на 0,4 m/s, след което направете 90° правен завой.",Bulgarian,bg
+"Among your possible destinations, pick the one related to answering inquiries and move there now.","Изберете от възможните си дестинации тази, която е свързана с отговорите на въпроси и се преместете там веднага.",Bulgarian,bg
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'plant', and approach it by 1 meter.","За да се движи напред с 2 метра с скорост 0,2 м/с, после се върти в посока на откритата скорост на ""засадка"" и се приближи с 1 метр.",Bulgarian,bg
+Send me your current coordinates.,Изпрати ми координатите си.,Bulgarian,bg
+"Perform a 270-degree rotation. Then, move in a V-shape of lengths 200cm each",Извърнете 270 градуса и после се движете във форма на В.,Bulgarian,bg
+"Step back by half a meter. Take a snapshot of what's ahead, and describe what you can see.","Отдръпни се на половин метър, направи снимка на това, което е пред теб и опиши какво виждаш.",Bulgarian,bg
+"Describe what can you detect with your field of view. Then, walk towards any of the detected object and stop 1 meter before it.","Опиши какво можеш да откриеш с полето си на зрение, след което върви към открития обект и спирай 1 метр пред него.",Bulgarian,bg
+Head to the corridor. Rotate to face south which is 90 degrees to the left.,"Вървете на юг, който е на 90 градуса наляво.",Bulgarian,bg
+"Assuming your start position is (0,0,0). Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in each location for 10 seconds. When finished, return to the starting position.","Ако началната позиция е (0,0,0), отидете на местата с координати (2,2,0) и (0,6,0). Останете на всяко място 10 секунди.",Bulgarian,bg
+"I want you to move backwards at 100 centimetres per second until you reach a distance of 3000 millimetres. When you reach there, send me a photo of what you can see in front of you.","Искам да се движите назад със скорост 100 сантиметра в секунда, докато достигнете разстояние от 3000 милиметра.",Bulgarian,bg

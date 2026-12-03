@@ -1,0 +1,131 @@
+﻿text,translated_text,language,language_code
+"Could you go to the destination x = 2, y = 2, z = 0. While there, turn 90 degrees to the left and move 1.5m forward at the speed of 0.8m/s. Afterwards, describe what you can see around you. Also, send me details about your current orientation and your coordinates.","Bạn có thể đi đến điểm đến x = 2, y = 2, z = 0. Trong khi đó, quay 90 độ về phía trái và di chuyển một mét về phía trước với tốc độ 0,8m / s. Sau đó, mô tả những gì bạn có thể thấy xung quanh bạn.",Vietnamese,vi
+"Go to the location with coordinates (6, 0, 0). While there, turn 90 degrees to the right and describe what you can see around you. Afterwards, move 2.5 m forward at the speed of 0.8 m/s. Then, send me details about your current orientation and your coordinates. Finally, among your known destinations, head to the location where one can make administrative inquiries. Do not forget to send me a photo when you complete the tasks and return to the position (0, 0,0).","Đi đến vị trí với các định vị (6, 0, 0). Trong khi đó, quay 90 độ về phía bên phải và mô tả những gì bạn có thể thấy xung quanh bạn. Sau đó, di chuyển 2,5 m về phía trước với tốc độ 0,8 m / s. Sau đó, gửi cho tôi chi tiết về định hướng hiện tại của bạn và các định vị của bạn. Cuối cùng, trong số các điểm đến được biết, hãy đi đến vị trí nơi có thể thực hiện các yêu cầu hành chính. Đừng quên gửi cho tôi một bức ảnh khi bạn hoàn thành các nhiệm vụ và quay lại vị trí (0, 0,0).",Vietnamese,vi
+"How long would it take you to travel between the locations (2, 2, 0) and (0, -6, 0) at the speed of 2.88km/hr?","Bạn cần bao lâu để đi giữa các vị trí (2, 2, 0) và (0, -6, 0) với tốc độ 2,88km/h?",Vietnamese,vi
+"Go to (2, -1, 0) at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","Đi đến (2, -1, 0) với tốc độ 0,5 m/s, sau đó quay 90 độ về phía trái và tiến về phía trước 1 mét.",Vietnamese,vi
+"Move 2 meters forward at speed 0.3 m/s, turn right 45 degrees, then move 1 meter backward.","Di chuyển 2 mét về phía trước với tốc độ 0,3 m/s, quay sang phải 45 độ, sau đó di chuyển 1 mét về phía sau.",Vietnamese,vi
+"Where are you right now, and what is your orientation?",Giờ anh đang ở đâu và định hướng của anh là gì?,Vietnamese,vi
+Navigate to the newly detected chair close to you.,Đi đến chiếc ghế gần bạn.,Vietnamese,vi
+Head to the secretary's office without exceeding 0.4 m/s.,"Đi đến văn phòng thư ký mà không quá 0,4 m/s.",Vietnamese,vi
+"Rotate 180 degrees at radius 0.5 meters and speed 0.25 m/s, then stop all movement.","Chuyển 180 độ ở bán kính 0,5 mét và tốc độ 0,25 m/s, sau đó dừng tất cả các chuyển động.",Vietnamese,vi
+What objects do you see in front of you currently?,Bạn đang nhìn thấy những vật gì trước mặt mình?,Vietnamese,vi
+"Drive forward 1 meter, then rotate to face any detected with the highest probabilitiy.","Đi về phía trước 1 mét, sau đó quay để đối mặt với bất kỳ phát hiện với khả năng cao nhất.",Vietnamese,vi
+"Move back. Pause for 10s, then move in a sqaure pattern of length 3.5m.","Lái lại, dừng lại 10 giây, rồi di chuyển theo một mô hình sqaure dài 3,5m.",Vietnamese,vi
+Please take a picture of your surroundings and send it to me.,Xin hãy chụp ảnh xung quanh và gửi cho tôi.,Vietnamese,vi
+"Among your known destinations, take me to the place where I can handle administrative tasks.","Trong số các điểm đến quen thuộc của anh, đưa tôi đến nơi tôi có thể xử lý các nhiệm vụ hành chính.",Vietnamese,vi
+"Move forward 1.2 meters at speed 0.2 m/s, then turn left 90 degrees, then move backward 2 meters.","Di chuyển về phía trước 1,2 mét với tốc độ 0,2 m/s, sau đó quay về phía trái 90 độ, sau đó di chuyển về phía sau 2 mét.",Vietnamese,vi
+"Go to the location x:-1, y:3, z:0 at max speed, then describe everything you detect there.","Đi đến vị trí x:-1, y:3, z:0 với tốc độ tối đa, sau đó mô tả mọi thứ bạn phát hiện ở đó.",Vietnamese,vi
+"Which direction are you facing, and what is your yaw angle in degrees?","Bạn đang hướng về hướng nào, và góc sợi của bạn là bao nhiêu?",Vietnamese,vi
+Move front and then navigate to the workshop.,Đi về phía trước và sau đó đi đến hội thảo.,Vietnamese,vi
+Please rotate 45 degrees to the left and move 2 meters at 0.3 m/s.,"Vui lòng quay 45 độ về phía trái và di chuyển 2 mét với tốc độ 0,3 m/s.",Vietnamese,vi
+"What is your maximum movement speed, and how far can you travel at 0.5m/s?","Tốc độ di chuyển tối đa của bạn là bao nhiêu, và bạn có thể đi xa đến đâu với tốc độ 0,5m/s?",Vietnamese,vi
+"Send me a live image, then list any potential obstacles you detect.","Hãy gửi cho tôi một bức ảnh trực tiếp, sau đó liệt kê bất kỳ trở ngại tiềm tàng nào mà bạn phát hiện ra.",Vietnamese,vi
+Move backward 1.5 meters at 0.5 m/s and then turn 180 degrees.,"Di chuyển ngược lại 1,5 mét với tốc độ 0,5 m/s và sau đó quay 180 độ.",Vietnamese,vi
+"Take me to the place where I can cook meals, but keep your speed under 0.4 m/s.","Hãy đưa tôi đến nơi tôi có thể nấu ăn, nhưng giữ tốc độ dưới 0,4 m/s.",Vietnamese,vi
+"Rotate to face any detected chair, then move forward 1 meter at 0.2 m/s towards it.","Chuyển hướng về bất kỳ chiếc ghế nào được phát hiện, sau đó di chuyển về phía trước 1 mét với tốc độ 0,2 m/s hướng về phía đó.",Vietnamese,vi
+Describe any object in your field of view right now.,Hãy mô tả bất kỳ vật thể nào trong tầm nhìn của bạn ngay bây giờ.,Vietnamese,vi
+"Move forward 2 meters, rotate 90 degrees with radius 1 meter, then proceed another 2 meters.","Di chuyển về phía trước 2 mét, quay 90 độ với bán kính 1 mét, sau đó tiếp tục 2 mét nữa.",Vietnamese,vi
+"Head to x:5, y:-2, z:0, and if you see a person there, stop in front of them.","Đi đến x:5, y:-2, z:0, và nếu bạn thấy một người ở đó, dừng lại trước mặt họ.",Vietnamese,vi
+Which tasks are you capable of performing right now?,Bạn có thể thực hiện những nhiệm vụ nào ngay bây giờ?,Vietnamese,vi
+"Go to the kitchen quickly, then describe your surroundings once you arrive.","Hãy nhanh chóng đến nhà bếp, sau đó mô tả môi trường xung quanh khi bạn đến.",Vietnamese,vi
+"Move forward 1 meter, move backward 1 meter, then turn left 90 degrees at speed 20 deg/s.","Di chuyển về phía trước 1 mét, di chuyển về phía sau 1 mét, sau đó quay về phía trái 90 độ với tốc độ 20 độ/s.",Vietnamese,vi
+"Navigate to the location x:1, y:4, z:0 at 0.3 m/s, rotate 180 degrees, and describe what you see.","Di chuyển đến vị trí x: 1, y: 4, z: 0 với tốc độ 0,3 m/s, xoay 180 độ, và mô tả những gì bạn thấy.",Vietnamese,vi
+Could you rotate to face any detected person and then approach it by 1.5 meters?,"Bạn có thể quay lại để đối diện với bất kỳ người nào được phát hiện và sau đó tiếp cận nó 1,5 mét?",Vietnamese,vi
+Tell me your current orientation and coordinates.,Cho tôi biết định hướng và định vị hiện tại của bạn.,Vietnamese,vi
+"Turn right 45 degrees, stop all actions for 8 seconds, and then move forward for 2 meters at 0.2 m/s.","Chuyển sang bên phải 45 độ, dừng tất cả các hành động trong 8 giây, và sau đó di chuyển về phía trước 2 mét với tốc độ 0,2 m / s.",Vietnamese,vi
+"Among your known destinations, take me to where I can print documents or manage printing tasks.","Trong số các điểm đến quen thuộc của bạn, đưa tôi đến nơi tôi có thể in các tài liệu hoặc quản lý các nhiệm vụ in.",Vietnamese,vi
+"Perform a semicircle drive with radius 3 m for 180 degrees at 0.25 m/s, then stop.","Thực hiện một ổ đĩa bán vòng với bán kính 3 m cho 180 độ ở tốc độ 0,25 m/s, sau đó dừng lại.",Vietnamese,vi
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","Di chuyển 2 mét về phía trước với tốc độ 0,4 m/s, quay sang bên phải 90 độ, sau đó mô tả bất kỳ vật thể nào bạn phát hiện.",Vietnamese,vi
+"Go to x:-3, y:2, z:0, then rotate 90 degrees left, then move 1.5 meters forward at 0.2 m/s.","Đi đến x:-3, y:2, z:0, sau đó quay 90 độ về phía trái, sau đó di chuyển 1,5 mét về phía trước với tốc độ 0,2 m/s.",Vietnamese,vi
+Please show me an image of your front view now.,Xin hãy cho tôi xem hình ảnh của mặt trước của bạn ngay bây giờ.,Vietnamese,vi
+What company built you and what are your capabuilities?,Công ty nào đã xây dựng ông và khả năng của ông là gì?,Vietnamese,vi
+Drive in a circular path of radius 2 m for 360 degrees at speed 0.3 m/s.,"Động hành trên một con đường tròn trong bán kính 2 m cho 360 độ với tốc độ 0,3 m/s.",Vietnamese,vi
+"Where are you right now, and what direction are you facing?",Giờ anh đang ở đâu và anh đang hướng về hướng nào?,Vietnamese,vi
+"Navigate to the corridor at your maximum speed, then rotate in place for 180 degrees.","Đi đến hành lang với tốc độ tối đa, sau đó quay lại 180 độ.",Vietnamese,vi
+Send an image of your surroundings and list any humans or chairs you detect.,Hãy gửi hình ảnh xung quanh và liệt kê bất kỳ người hoặc ghế nào bạn phát hiện ra.,Vietnamese,vi
+"Go to coordinates x:2, y:2, z:0. While there, turn 90 degrees left and move 1.5 m forward at 0.8 m/s. Then describe what you see, and tell me your orientation and coordinates. Finally, among the named destinations, go where I can cook food.","Đi đến các điều phối x:2, y:2, z:0. Trong khi đó, quay 90 độ trái và di chuyển 1,5 m về phía trước với tốc độ 0,8 m/s. Sau đó mô tả những gì bạn thấy, và cho tôi biết định hướng và điều phối của bạn. Cuối cùng, trong số các điểm đến được đặt tên, đi đến nơi tôi có thể nấu ăn.",Vietnamese,vi
+"Move forward 3 meters at 0.25 m/s, rotate 360 degrees with radius 1 meter, then stop.","Di chuyển về phía trước 3 mét với tốc độ 0,25 m/s, quay 360 độ với bán kính 1 mét, sau đó dừng lại.",Vietnamese,vi
+"What is your yaw angle right now, and how many objects can you see?","Khoảng độ nháy của bạn là gì ngay bây giờ, và bạn có thể thấy bao nhiêu vật thể?",Vietnamese,vi
+Head to the workshop and describe what you can see there.,Hãy đến hội thảo và mô tả những gì bạn có thể thấy ở đó.,Vietnamese,vi
+"Rotate 180 degrees at speed 30 deg/s, then move backward 2 meters at 0.3 m/s.","Chuyển 180 độ với tốc độ 30 độ/s, sau đó di chuyển ngược 2 mét với tốc độ 0,3 m/s.",Vietnamese,vi
+"Stop all motion after moving right for 2m, then send me details about your current location and any visible obstacles.","Ngừng chuyển động sau khi di chuyển thẳng 2m, sau đó gửi cho tôi thông tin về vị trí hiện tại của bạn và bất kỳ trở ngại có thể nhìn thấy.",Vietnamese,vi
+"Please navigate to x:0, y:0, z:0 at a speed of 0.4 m/s, then rotate 90 degrees to the right.","Vui lòng di chuyển đến x:0, y:0, z:0 với tốc độ 0,4 m/s, sau đó quay 90 độ về phía phải.",Vietnamese,vi
+"Among your possible destinations, pick the one related to answering inquiries about administrative tasks and move there now.","Trong số các điểm đến có thể của bạn, chọn một liên quan đến trả lời các câu hỏi về các nhiệm vụ hành chính và di chuyển đến đó ngay bây giờ.",Vietnamese,vi
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'person', and approach it by 1 meter.","Di chuyển 2 mét về phía trước với tốc độ 0,2 m/s, sau đó quay để đối mặt với người mới được phát hiện, và tiếp cận nó bằng 1 mét.",Vietnamese,vi
+Tell me about yourself in Chinese. Which company built you and what can you do?,Nói cho tôi nghe về bản thân bằng tiếng Trung Quốc. Công ty nào đã xây dựng bạn và bạn có thể làm gì?,Vietnamese,vi
+"Move to coordinate x:3, y:-4, z:0, wait for 10s, and then turn left. Report what you can see within your view. Finally, head to the location where I can enjoy meals and refreshments.","Di chuyển để phối hợp x:3, y:-4, z:0, chờ 10s, sau đó quay sang trái. báo cáo những gì bạn có thể thấy trong tầm nhìn của bạn. Cuối cùng, đi đến vị trí nơi tôi có thể thưởng thức bữa ăn và đồ uống.",Vietnamese,vi
+There is network connection problem around here. Could you take me to where I can maintain the server equipment,Có vấn đề kết nối mạng ở đây.,Vietnamese,vi
+"Go to coordinates (2,2,0), turn left 90°, walk forward 1.5 meters at 0.8 m/s. After that, please share your location, orientation, and describe any surroundings you observe.","Đi đến các tọa độ (2,2,0), quay trái 90 độ, đi về phía trước 1,5 mét với tốc độ 0,8 m/s. Sau đó, vui lòng chia sẻ vị trí, định hướng của bạn và mô tả bất kỳ khu vực nào bạn quan sát.",Vietnamese,vi
+Where can I get information about you?,Tôi có thể tìm thông tin về anh ở đâu?,Vietnamese,vi
+Send me a photo of what you can see around you,Hãy gửi cho tôi một bức ảnh về những gì bạn thấy xung quanh.,Vietnamese,vi
+"Move in a rectangular pattern of length 4m and breath 2.5m. Pause for 10s after completion, then return to the location x = 0, y=0, and z = 0.","Di chuyển theo một mô hình hình chữ nhật dài 4m và thở 2,5m. Hỗng lại 10s sau khi hoàn thành, sau đó quay lại vị trí x = 0, y = 0, và z = 0.",Vietnamese,vi
+"Go to the location (0,0,0)","Đi đến vị trí (0,0,0)",Vietnamese,vi
+Move forward 5 meters at a speed of 0.8 m/s.,"Di chuyển về phía trước 5 mét với tốc độ 0,8 m/s.",Vietnamese,vi
+"Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in the locations for 10 seconds each. When finished, return to the starting position. I assume that you started at (0,0,0)","Đi đến các vị trí có tọa độ (2,2,0) và (0,6,0). Hãy ở trong vị trí trong 10 giây mỗi vị trí. Khi hoàn thành, quay lại vị trí khởi đầu. Tôi giả định bạn bắt đầu ở (0,0,0)",Vietnamese,vi
+Move backwards at a speed of 100 centimeters per second until you reach a distance of 3000 millimeters.,Di chuyển ngược lại với tốc độ 100 cm/giây cho đến khi bạn đạt được khoảng cách 3000 mm.,Vietnamese,vi
+"Turn left and travel 0.04km with your maximum speed.  When finished, return to the location x:0,y:0,z:0.","Bật trái và đi 0,04km với tốc độ tối đa của bạn. Khi hoàn thành, quay lại vị trí x:0,y:0,z:0.",Vietnamese,vi
+"Among the destinations you can navigate to, take me to where I can cook food","Trong số những điểm đến mà bạn có thể đi, đưa tôi đến nơi tôi có thể nấu ăn",Vietnamese,vi
+"Move diagonally at one meter per second for 3.5 meters, thereafter make a circular movement with a radius of 1.5 meters at your minimum speed.","Di chuyển hình chéo với tốc độ 1 mét/giây trong 3,5 mét, sau đó thực hiện một chuyển động vòng tròn với bán kính 1,5 mét với tốc độ tối thiểu của bạn.",Vietnamese,vi
+Rotate 360 degrees and move in a rectangular pattern of length 9.8ft and breadth 59 inches,"Chuyển 360 độ và di chuyển theo một mô hình hình chữ nhật dài 9,8ft và chiều rộng 59 inch",Vietnamese,vi
+"Turn left 45 degrees and proceed straight for 5 meters. Pause for 10 seconds, half of the distance",Chuyển về bên trái 45 độ và tiếp tục thẳng trong 5 mét.,Vietnamese,vi
+"Could you please tell me your orientation? Also, tell me what direction are you facing?","Xin anh cho tôi biết hướng đi của anh, và hướng đi của anh là gì?",Vietnamese,vi
+"Among you known destinations, take me to where I can attend meetings, presentations, or conferences","Trong số các điểm đến nổi tiếng, hãy đưa tôi đến nơi tôi có thể tham dự các buổi họp, thuyết trình hoặc hội nghị",Vietnamese,vi
+"Now it is my break time and I want to enjoy nature . Among your known destinations, could you take me to where I can do that, and then come back to your charge station (0,0,0)","Bây giờ là thời gian nghỉ ngơi của tôi và tôi muốn tận hưởng thiên nhiên. trong số các điểm đến được biết đến của bạn, bạn có thể đưa tôi đến nơi tôi có thể làm điều đó, và sau đó quay lại trạm sạc của bạn (0,0,0)",Vietnamese,vi
+Is there a place among your known destinations that one can attend to personal hygiene?,Có một nơi nào trong số các điểm đến quen thuộc của bạn mà người ta có thể tham dự vệ sinh cá nhân không?,Vietnamese,vi
+"Advance one and half meters, then rotate 90 degrees left.","Đi trước một mét rưỡi, rồi quay 90 độ về trái.",Vietnamese,vi
+There are smokes coming from the kitchen. Could you go there and tell me what you can see. Do not forget to send me photo of the surrounding immediately you get there,Có khói đang xuất hiện từ bếp. Bạn có thể đi đó và nói cho tôi những gì bạn có thể thấy. Đừng quên gửi cho tôi một bức ảnh của xung quanh ngay khi bạn đến đó,Vietnamese,vi
+"Go to x:2, y:-1, z:0 at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","Đi đến x:2, y:-1, z:0 ở 0,5 m/s, sau đó quay 90 độ về phía trái và tiến về phía trước 1 mét.",Vietnamese,vi
+"Advance 2 meters at 0.3 m/s, rotate 45° to the right, and then reverse for 1 meter.","Tiến lên 2 mét với tốc độ 0,3 m/s, xoay 45° về phía phải, và sau đó quay ngược 1 mét.",Vietnamese,vi
+"Where are you right now, and what is your orientation?",Giờ anh đang ở đâu và định hướng của anh là gì?,Vietnamese,vi
+Navigate to the newly detected sofa in the living area.,Đi đến ghế sofa mới được phát hiện trong phòng khách.,Vietnamese,vi
+Head to the secretary's office without exceeding 0.4 m/s.,"Đi đến văn phòng thư ký mà không quá 0,4 m/s.",Vietnamese,vi
+"Rotate 180 degrees at radius 2 meters and speed 0.25 m/s, then stop all movement.","Chuyển 180 độ ở bán kính 2 mét và tốc độ 0,25 m/s, sau đó dừng tất cả các chuyển động.",Vietnamese,vi
+Can you tell me which objects are directly in front of you now?,Anh có thể cho tôi biết những vật nào đang đứng ngay trước mặt anh không?,Vietnamese,vi
+"Drive forward 1 meter, then rotate to face the lamp you just detected.","Đi trước 1 mét, rồi quay về phía đèn mà bạn vừa phát hiện.",Vietnamese,vi
+"Stop everything you are doing right now, and head to Prof.'s office.",Ngừng làm mọi việc ngay bây giờ và đi đến văn phòng giáo sư.,Vietnamese,vi
+Kindly capture an image of your current environment and send it over.,Xin hãy chụp ảnh môi trường hiện tại của bạn và gửi nó qua.,Vietnamese,vi
+"Among your known destinations, take me to the place where I can work on metal cutting task","Trong số các điểm đến quen thuộc của bạn, đưa tôi đến nơi tôi có thể làm việc trên việc cắt kim loại",Vietnamese,vi
+"Move forward 3 meters at speed 0.2 m/s, then turn left 90 degrees.","Di chuyển về phía trước 3 mét với tốc độ 0,2 m/s, sau đó quay về phía trái 90 độ.",Vietnamese,vi
+"Go to the location (-1,3,0) at max speed, then describe everything you detect there.","Đi đến vị trí (-1,3,0) với tốc độ tối đa, sau đó mô tả mọi thứ bạn phát hiện ở đó.",Vietnamese,vi
+"Which direction are you facing, and what is your yaw angle in degrees?","Bạn đang hướng về hướng nào, và góc sợi của bạn là bao nhiêu?",Vietnamese,vi
+Please turn right and move 2 meters at 0.3 m/s,"Xin hãy quay sang phải và di chuyển 2 mét với tốc độ 0,3 m/s",Vietnamese,vi
+What is your maximum movement speed?,Tốc độ di chuyển tối đa của bạn là bao nhiêu?,Vietnamese,vi
+"Send me a live image, then list any potential obstacles you detect.","Hãy gửi cho tôi một bức ảnh trực tiếp, sau đó liệt kê bất kỳ trở ngại tiềm tàng nào mà bạn phát hiện ra.",Vietnamese,vi
+"Reverse for four meters at 0.5 m/s, then rotate 180°.","Chuyển ngược 4 mét với tốc độ 0,5 m/s, sau đó quay 180°.",Vietnamese,vi
+"Rotate to face the newly detected chair, then move forward 1 meter at 0.2 m/s.","Chuyển hướng về ghế mới được phát hiện, sau đó di chuyển về phía trước 1 mét với tốc độ 0,2 m/s.",Vietnamese,vi
+Describe any humans in your field of view right now.,Hãy mô tả những người trong tầm nhìn của bạn ngay bây giờ.,Vietnamese,vi
+"Travel ahead for 2 meters, turn 90° using a 1-meter radius arc, then continue forward 2 more meters.","Đi về phía trước 2 mét, quay 90° bằng một vòng cung bán kính 1 mét, sau đó tiếp tục về phía trước thêm 2 mét.",Vietnamese,vi
+"Navigate to (5, -2, 0); upon detecting any person present, halt right in front of them.","Di chuyển đến (5, -2, 0); khi phát hiện bất kỳ người nào hiện diện, dừng ngay trước mặt họ.",Vietnamese,vi
+Please list your currently available abilities or tasks you can carry out.,Vui lòng liệt kê các khả năng hoặc nhiệm vụ hiện có mà bạn có thể thực hiện.,Vietnamese,vi
+"Please hurry to the kitchen; once you've arrived, provide a description of what you see.","Xin hãy vội vàng đến nhà bếp; khi bạn đến, hãy cho biết mô tả những gì bạn thấy.",Vietnamese,vi
+"Go forward 1 meter, then reverse for 1 meter, and finally rotate left 90° at a rate of 20 deg/s.","Đi về phía trước 1 mét, sau đó quay ngược 1 mét, và cuối cùng quay trái 90° với tốc độ 20 độ/s.",Vietnamese,vi
+"Proceed to (1,4,0) at 0.3 m/s, execute a 180° rotation, and report your visual observations.","Tiếp tục đến (1,4,0) với tốc độ 0,3 m/s, thực hiện một vòng quay 180 °, và báo cáo các quan sát trực quan của bạn.",Vietnamese,vi
+Could you rotate to face the lamp in the corner and then approach it by 1.5 meters?,"Bạn có thể quay về phía đèn ở góc và tiếp cận nó 1,5 mét không?",Vietnamese,vi
+"Could you provide your current position and orientation, please?",Ông có thể cho tôi vị trí và định hướng hiện tại của ông không?,Vietnamese,vi
+"Stop all actions, then turn right 45 degrees and move 2 meters at 0.2 m/s.","Ngừng tất cả các hành động, sau đó quay sang bên phải 45 độ và di chuyển 2 mét với tốc độ 0,2 m/s.",Vietnamese,vi
+"Among your known destinations, take me to where I can wash my hands.","Trong số những điểm đến quen thuộc của anh, đưa tôi đến nơi tôi có thể rửa tay.",Vietnamese,vi
+"Drive in a 180° arc with a 3-meter radius at 0.25 m/s, then come to a complete stop.","Conduct trong một vòng cung 180 ° với một bán kính 3 mét với tốc độ 0,25 m / s, sau đó dừng lại hoàn toàn.",Vietnamese,vi
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","Di chuyển 2 mét về phía trước với tốc độ 0,4 m/s, quay sang bên phải 90 độ, sau đó mô tả bất kỳ vật thể nào bạn phát hiện.",Vietnamese,vi
+"Head to (-3, 2, 0). Turn left 90° there, then move forward 1.5 m at 0.2 m/s.","Đầu vào (-3, 2, 0). Vũ hướng trái 90° ở đó, sau đó di chuyển về phía trước 1,5 m với tốc độ 0,2 m / s.",Vietnamese,vi
+Kindly provide a snapshot of what is currently in front of you.,Xin cho tôi một bức ảnh về những gì đang ở trước mặt bạn.,Vietnamese,vi
+"If you see a 'trash bin', navigate to it and stop 0.5 meters away.","Nếu bạn thấy một 'bể rác', di chuyển đến đó và dừng lại cách 0,5 mét.",Vietnamese,vi
+Circle around a 1-meter radius for a full 360° at 1 m/s.,Chuyện vòng quanh một bán kính 1 mét cho 360° đầy đủ với tốc độ 1 m/s.,Vietnamese,vi
+Please share your location and your heading direction at this moment.,Xin vui lòng chia sẻ vị trí và hướng đi của bạn tại thời điểm này.,Vietnamese,vi
+"Go to the corridor at top speed, then turn around 180° on the spot.","Đi đến hành lang với tốc độ cao nhất, sau đó quay 180 độ ngay tại chỗ.",Vietnamese,vi
+"Please capture and send a photo of the area, and note if you see any people or chairs.","Xin hãy chụp và gửi một bức ảnh của khu vực, và lưu ý nếu bạn thấy bất kỳ người hoặc ghế.",Vietnamese,vi
+"Travel to (2,2,0), rotate left 90°, advance 1.5 m at 0.8 m/s, then explain your surroundings, orientation, and location. Lastly, proceed to the place designated for cooking.","Đi đến (2,2,0), quay trái 90°, tiến 1,5 m với tốc độ 0,8 m/s, sau đó giải thích môi trường xung quanh, định hướng và vị trí của bạn.",Vietnamese,vi
+"Advance 3 meters at 0.25 m/s, make a full 360° rotation around a 1-meter radius, and then halt.","Tiến lên 3 mét với tốc độ 0,25 m/s, quay 360° xung quanh bán kính 1 mét, và dừng lại.",Vietnamese,vi
+Please state your current yaw angle and the count of objects in your vision.,Vui lòng cho biết góc sờ hiện tại của bạn và số lượng vật thể trong tầm nhìn của bạn.,Vietnamese,vi
+Head to the newly detected storage box in the workshop and stop right in front of it.,Hãy đến hộp lưu trữ mới được phát hiện trong hội thảo và dừng ngay trước đó.,Vietnamese,vi
+"Spin around 180° at 30 deg/s, then reverse 2 meters at 0.3 m/s.","Chuyển xung quanh 180° với tốc độ 30 độ/s, sau đó đảo ngược 2 mét với tốc độ 0,3 m/s.",Vietnamese,vi
+"Stop all motion, then send me details about your current location and any visible obstacles.","Ngừng chuyển động, sau đó gửi cho tôi thông tin về vị trí hiện tại của bạn và bất kỳ trở ngại có thể nhìn thấy.",Vietnamese,vi
+"Go to (0,0,0) at 0.4 m/s, then execute a 90° right turn.","Đi đến (0,0,0) với tốc độ 0,4 m/s, sau đó thực hiện một lượt 90 ° phải.",Vietnamese,vi
+"Among your possible destinations, pick the one related to answering inquiries and move there now.","Trong số các điểm đến có thể của bạn, chọn một liên quan đến trả lời các câu hỏi và di chuyển đến đó ngay bây giờ.",Vietnamese,vi
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'plant', and approach it by 1 meter.","Di chuyển 2 mét về phía trước với tốc độ 0,2 m/s, sau đó quay về phía 'công cỏ' mới phát hiện, và tiếp cận nó bằng 1 mét.",Vietnamese,vi
+Send me your current coordinates.,Gửi cho tôi các định vị hiện tại của bạn.,Vietnamese,vi
+"Perform a 270-degree rotation. Then, move in a V-shape of lengths 200cm each","Thực hiện một vòng quay 270 độ. sau đó, di chuyển trong hình V của chiều dài 200cm mỗi",Vietnamese,vi
+"Step back by half a meter. Take a snapshot of what's ahead, and describe what you can see.","Lại một nửa mét, chụp ảnh trước và mô tả những gì bạn thấy.",Vietnamese,vi
+"Describe what can you detect with your field of view. Then, walk towards any of the detected object and stop 1 meter before it.","Hãy mô tả những gì bạn có thể phát hiện bằng phương diện nhìn của mình, rồi đi về phía bất kỳ vật thể nào và dừng lại 1 mét trước đó.",Vietnamese,vi
+Head to the corridor. Rotate to face south which is 90 degrees to the left.,"Đi về hành lang, quay về phía nam, 90 độ về phía trái.",Vietnamese,vi
+"Assuming your start position is (0,0,0). Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in each location for 10 seconds. When finished, return to the starting position.","Giả sử vị trí khởi đầu của bạn là (0,0,0). Đi đến các vị trí có tọa độ (2,2,0) và (0,6,0).",Vietnamese,vi
+"I want you to move backwards at 100 centimetres per second until you reach a distance of 3000 millimetres. When you reach there, send me a photo of what you can see in front of you.","Tôi muốn bạn di chuyển ngược lại với tốc độ 100 cm/giây cho đến khi bạn đạt được khoảng cách 3000 mm. Khi bạn đạt đến đó, hãy gửi cho tôi một bức ảnh của những gì bạn có thể thấy trước mặt bạn.",Vietnamese,vi

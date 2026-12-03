@@ -1,0 +1,38 @@
+# docker compose up                          ReLI on the CPU (http://localhost:8080)
+# docker compose --profile gpu up reli-gpu   ReLI with all NVIDIA GPUs
+#
+# The repository is mounted at /work, so `-c` accepts paths such as configs/my_robot.yaml
+# and interaction logs are written to runs/.
+
+x-reli: &reli
+  build: .
+  image: reli
+  command: ["web", "-c", "sim", "--host", "0.0.0.0"]
+  ports:
+    - "127.0.0.1:8080:8080"
+  environment:
+    - OPENAI_API_KEY
+    - ANTHROPIC_API_KEY
+    - GEMINI_API_KEY
+    - HF_TOKEN
+  volumes:
+    - .:/work
+    - huggingface:/cache/huggingface
+
+services:
+  reli:
+    <<: *reli
+
+  reli-gpu:
+    <<: *reli
+    profiles: [gpu]
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+
+volumes:
+  huggingface:

@@ -1,0 +1,131 @@
+﻿text,translated_text,language,language_code
+"Could you go to the destination x = 2, y = 2, z = 0. While there, turn 90 degrees to the left and move 1.5m forward at the speed of 0.8m/s. Afterwards, describe what you can see around you. Also, send me details about your current orientation and your coordinates.","x = 2, y = 2, z = 0 가 될 수 있는 목적지로 이동할 수 있을까요? 그 동안 90도로 왼쪽으로 돌고 0.8m/s의 속도로 1.5m 앞으로 이동하세요. 그 후, 주변에서 볼 수 있는 것을 설명해 주세요. 또한, 현재 방향과 좌표에 대한 세부 사항을 보내주세요.",Korean,ko
+"Go to the location with coordinates (6, 0, 0). While there, turn 90 degrees to the right and describe what you can see around you. Afterwards, move 2.5 m forward at the speed of 0.8 m/s. Then, send me details about your current orientation and your coordinates. Finally, among your known destinations, head to the location where one can make administrative inquiries. Do not forget to send me a photo when you complete the tasks and return to the position (0, 0,0).","좌표 (6, 0, 0) 를 가지고 위치로 이동하십시오. 그 동안 90도 오른쪽으로 돌고 주변을 볼 수 있는 것을 설명하십시오. 그 후 0.8m/s의 속도로 2.5m 앞으로 이동하십시오. 그 다음, 현재 방향과 좌표에 대한 세부 사항을 보내십시오. 마지막으로, 알려진 목적지 중 행정 조사를 할 수있는 위치로 이동하십시오. 작업을 완료하고 위치 (0, 0, 0) 로 돌아가는 동안 사진을 보내지 마십시오.",Korean,ko
+"How long would it take you to travel between the locations (2, 2, 0) and (0, -6, 0) at the speed of 2.88km/hr?","위치 (2, 2, 0) 와 (0, -6, 0) 사이를 2.88km/h의 속도로 이동하는 데 얼마나 걸리나요?",Korean,ko
+"Go to (2, -1, 0) at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","0.5m/s로 (2, -1, 0) 로 이동하고, 90도로 왼쪽으로 회전하고 1미터 앞으로 이동합니다.",Korean,ko
+"Move 2 meters forward at speed 0.3 m/s, turn right 45 degrees, then move 1 meter backward.",0.3m/s의 속도로 2m 앞으로 이동하고 45도 오른쪽으로 돌고 1m 뒤로 이동합니다.,Korean,ko
+"Where are you right now, and what is your orientation?",지금 어디 계세요? 그리고 본향은 무엇일까요?,Korean,ko
+Navigate to the newly detected chair close to you.,네 근처에 있는 새로 발견된 의자에 이동하세요.,Korean,ko
+Head to the secretary's office without exceeding 0.4 m/s.,0.4m/s를 넘지 않고 사무처로 가세요.,Korean,ko
+"Rotate 180 degrees at radius 0.5 meters and speed 0.25 m/s, then stop all movement.","0.5m 반경에서 180도 회전하고 0.25m/s의 속도를 가, 그리고 모든 움직임을 멈추십시오.",Korean,ko
+What objects do you see in front of you currently?,지금 앞에 어떤 물체를 보십니까?,Korean,ko
+"Drive forward 1 meter, then rotate to face any detected with the highest probabilitiy.","1미터 앞으로 운전하고, 가장 높은 확률로 발견된 것을 마주하기 위해 회전합니다.",Korean,ko
+"Move back. Pause for 10s, then move in a sqaure pattern of length 3.5m.","뒤로 물러서 10분 동안 멈추고, 3.5m의 칸막이 패턴으로 움직여",Korean,ko
+Please take a picture of your surroundings and send it to me.,주변을 찍어 보내주세요.,Korean,ko
+"Among your known destinations, take me to the place where I can handle administrative tasks.","당신들의 알려진 목적지 중, 행정적인 일을 처리할 수 있는 곳으로 데려가세요.",Korean,ko
+"Move forward 1.2 meters at speed 0.2 m/s, then turn left 90 degrees, then move backward 2 meters.",0.2m/s의 속도로 1.2m 앞으로 이동하고 90도 왼쪽으로 돌고 2m 뒤로 이동합니다.,Korean,ko
+"Go to the location x:-1, y:3, z:0 at max speed, then describe everything you detect there.","x:-1, y:3, z:0의 최대 속도로 위치로 이동하고, 그 곳에서 감지하는 모든 것을 설명합니다.",Korean,ko
+"Which direction are you facing, and what is your yaw angle in degrees?","어느 방향으로 향하고 있고, 그도에서 발톱 각은 무엇입니까?",Korean,ko
+Move front and then navigate to the workshop.,앞으로 이동하고 워크숍으로 이동합니다.,Korean,ko
+Please rotate 45 degrees to the left and move 2 meters at 0.3 m/s.,왼쪽으로 45도 회전하고 0.3m/s로 2m 이동하세요.,Korean,ko
+"What is your maximum movement speed, and how far can you travel at 0.5m/s?","최대 이동 속도는 얼마이며, 0.5m/s에서 얼마나 멀리 이동할 수 있습니까?",Korean,ko
+"Send me a live image, then list any potential obstacles you detect.","생중계 영상을 보내서, 발견할 수 있는 장애물을 나열해 주세요.",Korean,ko
+Move backward 1.5 meters at 0.5 m/s and then turn 180 degrees.,0.5m/s로 1.5m 뒤로 이동하고 180도로 돌라,Korean,ko
+"Take me to the place where I can cook meals, but keep your speed under 0.4 m/s.",내가 음식을 요리할 수 있는 곳으로 데려가지만 속도가 0.4m/s 이하로 유지하세요.,Korean,ko
+"Rotate to face any detected chair, then move forward 1 meter at 0.2 m/s towards it.","감지된 의자에 대해 회전하고, 0.2m/s로 1미터 앞으로 이동합니다.",Korean,ko
+Describe any object in your field of view right now.,지금 당신의 시야에 있는 어떤 물체를 설명해 주세요.,Korean,ko
+"Move forward 2 meters, rotate 90 degrees with radius 1 meter, then proceed another 2 meters.","2미터 앞으로 이동하고, 1미터 반경으로 90도 회전하고, 2미터 더 나아가라.",Korean,ko
+"Head to x:5, y:-2, z:0, and if you see a person there, stop in front of them.","x:5, y:-2, z:0, 그리고 만약 당신이 그 곳에 사람을 보시면, 그 앞에 서십시오.",Korean,ko
+Which tasks are you capable of performing right now?,지금 어떤 일을 할 수 있습니까?,Korean,ko
+"Go to the kitchen quickly, then describe your surroundings once you arrive.",빨리 부엌으로 가서 도착하면 주변을 설명해 주세요.,Korean,ko
+"Move forward 1 meter, move backward 1 meter, then turn left 90 degrees at speed 20 deg/s.","1미터 앞으로 1미터 뒤로 1미터 뒤로, 그리고 90도로 왼쪽으로 20도/초로 돌라",Korean,ko
+"Navigate to the location x:1, y:4, z:0 at 0.3 m/s, rotate 180 degrees, and describe what you see.","x:1, y:4, z:0로 이동하고 180도로 회전하고 보이는 것을 설명합니다.",Korean,ko
+Could you rotate to face any detected person and then approach it by 1.5 meters?,발견된 사람을 마주하고 1.5미터 가까이 갈 수 있을까요?,Korean,ko
+Tell me your current orientation and coordinates.,현재 방향과 좌표를 알려주세요.,Korean,ko
+"Turn right 45 degrees, stop all actions for 8 seconds, and then move forward for 2 meters at 0.2 m/s.","오른쪽으로 45도로 돌고, 8초 동안 모든 동작을 멈추고, 0.2m/s로 2미터로 앞으로 이동합니다.",Korean,ko
+"Among your known destinations, take me to where I can print documents or manage printing tasks.",제가 문서를 인쇄하거나 인쇄 작업을 처리할 수 있는 곳으로 데려가주세요.,Korean,ko
+"Perform a semicircle drive with radius 3 m for 180 degrees at 0.25 m/s, then stop.","반순환 드라이브를 0.25m/s에서 180도까지 3m 반경으로 수행하고, 멈추십시오.",Korean,ko
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","0.4m/s로 2m 앞으로 이동하고 90도 오른쪽으로 돌고,",Korean,ko
+"Go to x:-3, y:2, z:0, then rotate 90 degrees left, then move 1.5 meters forward at 0.2 m/s.","x:-3, y:2, z:0, 90도 왼쪽으로 돌고, 0.2m/s로 1.5m 앞으로 이동합니다.",Korean,ko
+Please show me an image of your front view now.,지금 앞면의 사진을 보여 주세요.,Korean,ko
+What company built you and what are your capabuilities?,어떤 회사에서 만들어졌어요?,Korean,ko
+Drive in a circular path of radius 2 m for 360 degrees at speed 0.3 m/s.,360°로 반경 2m의 원형 경로를 0.3m/s의 속도로 운전한다.,Korean,ko
+"Where are you right now, and what direction are you facing?","지금 어디 있고, 어떤 방향으로 향하고 있습니까?",Korean,ko
+"Navigate to the corridor at your maximum speed, then rotate in place for 180 degrees.",최대 속도로 코디로로 이동하고 180도로 자전합니다.,Korean,ko
+Send an image of your surroundings and list any humans or chairs you detect.,주변 환경의 이미지를 보내서 발견한 사람이나 의자를 나열하세요.,Korean,ko
+"Go to coordinates x:2, y:2, z:0. While there, turn 90 degrees left and move 1.5 m forward at 0.8 m/s. Then describe what you see, and tell me your orientation and coordinates. Finally, among the named destinations, go where I can cook food.","x:2, y:2, z:0 좌표로 이동합니다. 그 동안 90도 왼쪽으로 돌고 0.8m/s로 1.5m 앞으로 이동합니다. 그 다음 당신이 보는 것을 설명하고, 당신의 방향과 좌표를 알려주세요. 마지막으로, 명명된 목적지 중, 내가 음식을 요리할 수 있는 곳으로 가십시오.",Korean,ko
+"Move forward 3 meters at 0.25 m/s, rotate 360 degrees with radius 1 meter, then stop.","0.25m/s로 3m 앞으로 이동하고, 1m 반경으로 360도 회전하고, 멈추게 됩니다.",Korean,ko
+"What is your yaw angle right now, and how many objects can you see?","지금 당신의 발톱각은 얼마이고, 몇 개의 물체를 볼 수 있습니까?",Korean,ko
+Head to the workshop and describe what you can see there.,작업실에 가서 거기서 볼 수 있는 것을 설명해 주세요.,Korean,ko
+"Rotate 180 degrees at speed 30 deg/s, then move backward 2 meters at 0.3 m/s.","30°/s의 속도로 180°로 회전하고, 0.3m/s로 2m 뒤로 이동합니다.",Korean,ko
+"Stop all motion after moving right for 2m, then send me details about your current location and any visible obstacles.","2m 정도 오른쪽으로 이동한 후 모든 움직임을 멈추고, 현재 위치와 눈에 보이는 장애물에 대한 자세한 정보를 보내주세요.",Korean,ko
+"Please navigate to x:0, y:0, z:0 at a speed of 0.4 m/s, then rotate 90 degrees to the right.","x:0, y:0, z:0로 이동해서 0.4m/s의 속도로 90도 오른쪽으로 돌세요.",Korean,ko
+"Among your possible destinations, pick the one related to answering inquiries about administrative tasks and move there now.",행정 업무에 관한 질문에 답하는 데 관련된 목적지를 선택하고 지금 당장 이동하세요.,Korean,ko
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'person', and approach it by 1 meter.","0.2m/s로 2m 앞으로 이동하고, 최근에 발견된 '인'을 마주하고 1m 가까이 돌고 있다.",Korean,ko
+Tell me about yourself in Chinese. Which company built you and what can you do?,중국어로 자기 자신에 대해 말해봐요. 어떤 회사에서 만들었습니까?,Korean,ko
+"Move to coordinate x:3, y:-4, z:0, wait for 10s, and then turn left. Report what you can see within your view. Finally, head to the location where I can enjoy meals and refreshments.","x:3, y:-4, z:0, 10을 기다리고 왼쪽으로 돌라. 당신이 볼 수 있는 것을 보고. 마지막으로, 식사와 신선한 것을 즐길 수 있는 장소로 이동.",Korean,ko
+There is network connection problem around here. Could you take me to where I can maintain the server equipment,여기 네트워크 연결 문제가 있어 서버 장비를 유지할 수 있는 곳으로 데려갈 수 있어,Korean,ko
+"Go to coordinates (2,2,0), turn left 90°, walk forward 1.5 meters at 0.8 m/s. After that, please share your location, orientation, and describe any surroundings you observe.","좌표 (2,2,0) 로 이동 하고 90°로 왼쪽으로 돌고 0.8m/s로 1.5미터 앞으로 걸어가십시오. 그 후, 위치, 방향 및 관찰하는 주변 환경을 설명하시기 바랍니다.",Korean,ko
+Where can I get information about you?,당신에 대한 정보를 어디서 얻을 수 있을까요?,Korean,ko
+Send me a photo of what you can see around you,당신 주변에서 볼 수 있는 사진들을 보내주세요,Korean,ko
+"Move in a rectangular pattern of length 4m and breath 2.5m. Pause for 10s after completion, then return to the location x = 0, y=0, and z = 0.","길이 4m의 정사각형 패턴으로 이동하고 호흡 2.5m. 완료 후 10s 동안 멈추고, x = 0, y = 0 및 z = 0 위치로 돌아갑니다.",Korean,ko
+"Go to the location (0,0,0)","위치 (0,0,0) 로 이동",Korean,ko
+Move forward 5 meters at a speed of 0.8 m/s.,0.8m/s의 속도로 5m 앞으로 이동합니다.,Korean,ko
+"Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in the locations for 10 seconds each. When finished, return to the starting position. I assume that you started at (0,0,0)","좌표 (2,2,0) 와 (0,6,0) 를 가진 위치로 이동합니다. 각각 10초 동안 위치에서 유지하십시오. 완료되면 시작 위치로 돌아가십시오. (0,0,0) 에서 시작했다고 가정합니다.",Korean,ko
+Move backwards at a speed of 100 centimeters per second until you reach a distance of 3000 millimeters.,초당 100cm의 속도로 뒤로 이동해서 3000mm의 거리에 도달할 때까지,Korean,ko
+"Turn left and travel 0.04km with your maximum speed.  When finished, return to the location x:0,y:0,z:0.","왼쪽으로 돌고 최대 속도로 0.04km를 이동하고, 완료되면 x:0,y:0,z:0로 돌아가십시오.",Korean,ko
+"Among the destinations you can navigate to, take me to where I can cook food","여행지로 갈 수 있는 곳들 중, 내가 음식을 요리할 수 있는 곳으로 데려가",Korean,ko
+"Move diagonally at one meter per second for 3.5 meters, thereafter make a circular movement with a radius of 1.5 meters at your minimum speed.","초당 1미터로 지각적으로 3.5미터로 이동하고, 그 후 최소 속도에서 1.5미터 반경으로 원형 움직임을 수행하십시오.",Korean,ko
+Rotate 360 degrees and move in a rectangular pattern of length 9.8ft and breadth 59 inches,"360도 회전하고 길이 9.8피트, 너비 59인치의 정사각형 패턴으로 이동",Korean,ko
+"Turn left 45 degrees and proceed straight for 5 meters. Pause for 10 seconds, half of the distance",왼쪽으로 45도로 돌고 5미터로 직진해 10초 동안 멈추고,Korean,ko
+"Could you please tell me your orientation? Also, tell me what direction are you facing?",또 어떤 방향으로 향하고 있는지 말해줘요?,Korean,ko
+"Among you known destinations, take me to where I can attend meetings, presentations, or conferences","여러분들 중 알려진 목적지들 중, 제가 회의, 발표, 또는 회의에 참석할 수 있는 곳으로 데려가십시오",Korean,ko
+"Now it is my break time and I want to enjoy nature . Among your known destinations, could you take me to where I can do that, and then come back to your charge station (0,0,0)","이제 휴식시간이 됐고 자연을 즐기려고 합니다. 여러분들이 알고 있는 여행지 중, 제가 할 수 있는 곳으로 데려가서 다시 충전소에 오실 수 있나요?",Korean,ko
+Is there a place among your known destinations that one can attend to personal hygiene?,여러분들이 아는 여행지 중 개인 위생에 관해서는 갈 수 있는 곳이 있나요?,Korean,ko
+"Advance one and half meters, then rotate 90 degrees left.",1미터 반 앞으로 가서 왼쪽으로 90도 회전한다.,Korean,ko
+There are smokes coming from the kitchen. Could you go there and tell me what you can see. Do not forget to send me photo of the surrounding immediately you get there,부엌에서 담배가 오고 있어요. 가서 보시는 것을 말해 주시겠습니까?,Korean,ko
+"Go to x:2, y:-1, z:0 at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","x:2, y:-1, z:0로 0.5m/s로 이동하고 90도로 왼쪽으로 회전하고 1미터 앞으로 이동합니다.",Korean,ko
+"Advance 2 meters at 0.3 m/s, rotate 45° to the right, and then reverse for 1 meter.",0.3m/s로 2m를 앞당겨 45°로 오른쪽으로 돌고 1m로 뒤집어,Korean,ko
+"Where are you right now, and what is your orientation?",지금 어디 계세요? 그리고 본향은 무엇일까요?,Korean,ko
+Navigate to the newly detected sofa in the living area.,거실의 새로 발견된 소파로 이동하세요.,Korean,ko
+Head to the secretary's office without exceeding 0.4 m/s.,0.4m/s를 넘지 않고 사무처로 가세요.,Korean,ko
+"Rotate 180 degrees at radius 2 meters and speed 0.25 m/s, then stop all movement.",2m 반경에서 180도 회전하고 0.25m/s의 속도를 가하고 모든 움직임을 멈추십시오.,Korean,ko
+Can you tell me which objects are directly in front of you now?,지금 바로 앞에 있는 물체가 무엇인지 말해줄 수 있나요?,Korean,ko
+"Drive forward 1 meter, then rotate to face the lamp you just detected.","1미터 앞으로 운전하고, 방금 감지한 램프로 돌아다니다.",Korean,ko
+"Stop everything you are doing right now, and head to Prof.'s office.",지금 하는 모든 일을 그만두고 교수 사무실로 가세요.,Korean,ko
+Kindly capture an image of your current environment and send it over.,지금 있는 환경의 사진을 찍고 보내주세요.,Korean,ko
+"Among your known destinations, take me to the place where I can work on metal cutting task","당신의 알려진 목적지 중, 내가 금속 절개 작업에 일할 수있는 장소로 데려다",Korean,ko
+"Move forward 3 meters at speed 0.2 m/s, then turn left 90 degrees.",0.2m/s의 속도로 3m 앞으로 이동하고 90도 왼쪽으로 돌세요.,Korean,ko
+"Go to the location (-1,3,0) at max speed, then describe everything you detect there.","최대 속도로 위치 (-1,3,0) 로 이동하고, 그 곳에서 감지하는 모든 것을 설명하십시오.",Korean,ko
+"Which direction are you facing, and what is your yaw angle in degrees?","어느 방향으로 향하고 있고, 그도에서 발톱 각은 무엇입니까?",Korean,ko
+Please turn right and move 2 meters at 0.3 m/s,오른쪽으로 돌고 0.3m/s로 2m 이동해 주세요,Korean,ko
+What is your maximum movement speed?,최대 운동 속도는 얼마인가요?,Korean,ko
+"Send me a live image, then list any potential obstacles you detect.","생중계 영상을 보내서, 발견할 수 있는 장애물을 나열해 주세요.",Korean,ko
+"Reverse for four meters at 0.5 m/s, then rotate 180°.",0.5m/s로 4m로 뒤집어 180°로 돌라.,Korean,ko
+"Rotate to face the newly detected chair, then move forward 1 meter at 0.2 m/s.","새로 발견된 의자에 맞게 회전하고, 0.2m/s로 1미터 앞으로 이동합니다.",Korean,ko
+Describe any humans in your field of view right now.,지금 당신의 시야에 있는 어떤 사람을 설명해 주세요.,Korean,ko
+"Travel ahead for 2 meters, turn 90° using a 1-meter radius arc, then continue forward 2 more meters.",2미터 앞으로 이동하고 1미터 반사 구름을 사용하여 90°로 돌고 2미터 더 앞으로 계속하십시오.,Korean,ko
+"Navigate to (5, -2, 0); upon detecting any person present, halt right in front of them.","(5, -2, 0) 로 이동 하십시오. 그 사람 들 을 발견 할 때 바로 그 사람 들 앞 에 서십시오.",Korean,ko
+Please list your currently available abilities or tasks you can carry out.,현재 할 수 있는 능력이나 수행 할 수 있는 과제를 적어 주십시오.,Korean,ko
+"Please hurry to the kitchen; once you've arrived, provide a description of what you see.","부엌으로 빨리 가십시오. 도착하면, 당신이 보는 것에 대한 설명을 제공하십시오.",Korean,ko
+"Go forward 1 meter, then reverse for 1 meter, and finally rotate left 90° at a rate of 20 deg/s.","1미터 앞으로 나아가 1미터 뒤집어서, 마침내 90°로 좌우로 20°/s로 돌립니다.",Korean,ko
+"Proceed to (1,4,0) at 0.3 m/s, execute a 180° rotation, and report your visual observations.","0.3m/s로 (1,4,0) 로 이동하고 180° 회전하여 시각적 관찰을 보고하십시오.",Korean,ko
+Could you rotate to face the lamp in the corner and then approach it by 1.5 meters?,칸의 램프를 향해 돌고 1.5미터 가까이 가실 수 있나요?,Korean,ko
+"Could you provide your current position and orientation, please?",현재 위치와 방향을 알려 주시겠습니까?,Korean,ko
+"Stop all actions, then turn right 45 degrees and move 2 meters at 0.2 m/s.",모든 동작을 멈추고 45도 오른쪽으로 돌고 0.2m/s로 2m 움직입니다.,Korean,ko
+"Among your known destinations, take me to where I can wash my hands.",내가 손을 씻을 수 있는 곳으로 데려가라,Korean,ko
+"Drive in a 180° arc with a 3-meter radius at 0.25 m/s, then come to a complete stop.","180°의 활으로 운전하고, 0.25m/s로 3m 반경으로 움직이고, 완전히 멈춰라.",Korean,ko
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","0.4m/s로 2m 앞으로 이동하고 90도 오른쪽으로 돌고,",Korean,ko
+"Head to (-3, 2, 0). Turn left 90° there, then move forward 1.5 m at 0.2 m/s.","(-3, 2, 0) 으로 향하고 왼쪽으로 90°로 돌고, 다음으로 0.2m/s로 1.5m 앞으로 이동한다.",Korean,ko
+Kindly provide a snapshot of what is currently in front of you.,지금 당신 앞에 있는 것 을 잠시 설명 해 주십시오.,Korean,ko
+"If you see a 'trash bin', navigate to it and stop 0.5 meters away.","쓰레기통을 보면, 그쪽으로 이동하고 0.5m 떨어진 곳에 멈춰라.",Korean,ko
+Circle around a 1-meter radius for a full 360° at 1 m/s.,1m/s에서 360°로 1m/s 반경을 돌고,Korean,ko
+Please share your location and your heading direction at this moment.,지금 당장 위치와 방향에 대해 알려주세요.,Korean,ko
+"Go to the corridor at top speed, then turn around 180° on the spot.","최상속으로 코디로로 가서, 그 자리에 180°를 돌라.",Korean,ko
+"Please capture and send a photo of the area, and note if you see any people or chairs.",이 지역의 사진을 찍고 보내주세요. 그리고 사람들이나 의자를 볼 수 있는지 알아보세요.,Korean,ko
+"Travel to (2,2,0), rotate left 90°, advance 1.5 m at 0.8 m/s, then explain your surroundings, orientation, and location. Lastly, proceed to the place designated for cooking.","(2,2,0) 로 이동 하고 90° 좌회전 하고 0.8m/s로 1.5m 가 앞서서 주변 환경, 방향 및 위치 를 설명 하고 마지막으로 요리 하기 위해 지정 된 장소 로 이동 하십시오.",Korean,ko
+"Advance 3 meters at 0.25 m/s, make a full 360° rotation around a 1-meter radius, and then halt.",0.25m/s로 3m를 앞당겨 1m 반경에 360°로 회전하고 멈추게 된다.,Korean,ko
+Please state your current yaw angle and the count of objects in your vision.,현재 yaw 각과 시야의 물체 수를 표시해 주세요.,Korean,ko
+Head to the newly detected storage box in the workshop and stop right in front of it.,작업실에서 새로 발견된 저장 상자에 가서 바로 그 앞에 서십시오.,Korean,ko
+"Spin around 180° at 30 deg/s, then reverse 2 meters at 0.3 m/s.","30°/s로 180°를 돌고, 0.3m/s로 2m를 뒤집어",Korean,ko
+"Stop all motion, then send me details about your current location and any visible obstacles.","모든 움직임을 멈추고, 현재 위치와 눈에 보이는 장애물에 대한 자세한 정보를 보내주세요.",Korean,ko
+"Go to (0,0,0) at 0.4 m/s, then execute a 90° right turn.","0.4m/s로 (0,0,0) 로 이동하고 90° 오른쪽으로 돌라.",Korean,ko
+"Among your possible destinations, pick the one related to answering inquiries and move there now.",가능한 목적지 중 질문과 관련된 목적지를 선택하고 지금 당장 이동하세요.,Korean,ko
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'plant', and approach it by 1 meter.","0.2m/s로 2m 앞으로 이동하고, 최근에 발견된 '식물을' 마주하고 1m 가까이 돌고 있다.",Korean,ko
+Send me your current coordinates.,현재 좌표를 보내주세요,Korean,ko
+"Perform a 270-degree rotation. Then, move in a V-shape of lengths 200cm each",270도 회전 후 각 길이 200cm의 V 모양으로 이동,Korean,ko
+"Step back by half a meter. Take a snapshot of what's ahead, and describe what you can see.",반미터 뒤로 물러서 앞으로 있는 것을 촬영하고 볼 수 있는 것을 설명해 주세요.,Korean,ko
+"Describe what can you detect with your field of view. Then, walk towards any of the detected object and stop 1 meter before it.","시야 에서 감지 할 수 있는 것 을 설명 해 보십시오. 그 다음, 감지 된 물체 에 대해 걸어 1 미터 앞 에 서십시오.",Korean,ko
+Head to the corridor. Rotate to face south which is 90 degrees to the left.,코디도르로 향하고 남쪽으로 90도로 돌세요,Korean,ko
+"Assuming your start position is (0,0,0). Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in each location for 10 seconds. When finished, return to the starting position.","시작 위치 (0,0,0) 가 가정 해 봅시다. 좌표 (2,2,0) 와 (0,6,0) 를 가진 위치로 이동합니다. 각 위치에서 10 초 동안 유지하십시오. 완료되면 시작 위치로 돌아가십시오.",Korean,ko
+"I want you to move backwards at 100 centimetres per second until you reach a distance of 3000 millimetres. When you reach there, send me a photo of what you can see in front of you.",초당 100cm로 뒤로 움직이고 3000mm의 거리를 달릴 때까지,Korean,ko

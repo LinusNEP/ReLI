@@ -1,0 +1,131 @@
+﻿text,translated_text,language,language_code
+"Could you go to the destination x = 2, y = 2, z = 0. While there, turn 90 degrees to the left and move 1.5m forward at the speed of 0.8m/s. Afterwards, describe what you can see around you. Also, send me details about your current orientation and your coordinates.","Můžete jít k cílové destinaci x = 2, y = 2, z = 0. Zatímco tam, otočte 90 stupňů vlevo a pohybovat se 1,5 m dopředu rychlostí 0,8 m/s. Potom, popíšejte, co můžete vidět kolem vás. Také mi pošlete podrobnosti o vaší současné orientaci a souřadnice.",Czech,cs
+"Go to the location with coordinates (6, 0, 0). While there, turn 90 degrees to the right and describe what you can see around you. Afterwards, move 2.5 m forward at the speed of 0.8 m/s. Then, send me details about your current orientation and your coordinates. Finally, among your known destinations, head to the location where one can make administrative inquiries. Do not forget to send me a photo when you complete the tasks and return to the position (0, 0,0).","Vyjděte na místo s souřadnicemi (6, 0, 0). Zatímco tam budete, otočte 90 stupňů doprava a popíšejte, co můžete vidět kolem sebe. Potom se pohybovat 2,5 m dopředu rychlostí 0,8 m/s. Pak mi pošlete podrobnosti o vaší současné orientaci a souřadnicích. Nakonec, mezi vaše známé destinace, se podívejte na místo, kde se může provést administrativní dotazy. Nezapomeňte mi poslat fotku, když dokončíte úkoly a vrátit se na polohu (0, 0,0).",Czech,cs
+"How long would it take you to travel between the locations (2, 2, 0) and (0, -6, 0) at the speed of 2.88km/hr?","Jak dlouho by vám trvalo cestovat mezi místy (2, 2, 0) a (0, -6, 0) rychlostí 2,88 km/h?",Czech,cs
+"Go to (2, -1, 0) at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","Půjdete na (2, -1, 0) při rychlosti 0,5 m/s, pak otočte 90 stupňů vlevo a postupujte 1 metr dopředu.",Czech,cs
+"Move 2 meters forward at speed 0.3 m/s, turn right 45 degrees, then move 1 meter backward.","Pohněte 2 metry vpřed rychlostí 0,3 m/s, otočte se vpravo 45 stupňů a pak 1 metr dozadu.",Czech,cs
+"Where are you right now, and what is your orientation?",Kde jste a jaká je vaše orientace?,Czech,cs
+Navigate to the newly detected chair close to you.,"Navážíte se k nově objevované židli, která je blízko vás.",Czech,cs
+Head to the secretary's office without exceeding 0.4 m/s.,"Nevystupujte do kanceláře sekretáře, aniž byste překročili 0,4 m/s.",Czech,cs
+"Rotate 180 degrees at radius 0.5 meters and speed 0.25 m/s, then stop all movement.","Otočte se 180 stupňů v poloměru 0,5 m a rychlostí 0,25 m/s, pak zastavte veškeré pohyby.",Czech,cs
+What objects do you see in front of you currently?,Jaké předměty vidíte před sebou?,Czech,cs
+"Drive forward 1 meter, then rotate to face any detected with the highest probabilitiy.","Pojedeme 1 metr dopředu, pak se otočíme, abychom se postavili na všechny s nejvyšší pravděpodobností.",Czech,cs
+"Move back. Pause for 10s, then move in a sqaure pattern of length 3.5m.","Zastavte se na 10 minut a pak se pohybujte v tvaru 3,5 m.",Czech,cs
+Please take a picture of your surroundings and send it to me.,"Prosím, vezměte si fotku okolí a pošlete mi ji.",Czech,cs
+"Among your known destinations, take me to the place where I can handle administrative tasks.","Mezi vaše známé destinace, vezměte mě na místo, kde mohu zvládnout administrativní úkoly.",Czech,cs
+"Move forward 1.2 meters at speed 0.2 m/s, then turn left 90 degrees, then move backward 2 meters.","Pohněte 1,2 metra dopředu rychlostí 0,2 m/s, pak se otočte doleva 90 stupňů, pak se posunete zpět 2 metry.",Czech,cs
+"Go to the location x:-1, y:3, z:0 at max speed, then describe everything you detect there.","Jděte na místo x:-1, y:3, z:0 s maximální rychlostí, a pak popíšejte vše, co tam detekujete.",Czech,cs
+"Which direction are you facing, and what is your yaw angle in degrees?",Který směr se směříte a jaký je váš úhel žvýkace v stupních?,Czech,cs
+Move front and then navigate to the workshop.,Přesun předem a pak se přejdi do dílny.,Czech,cs
+Please rotate 45 degrees to the left and move 2 meters at 0.3 m/s.,"Prosím otočte se 45 stupňů vlevo a posunete se 2 metry rychlostí 0,3 m/s.",Czech,cs
+"What is your maximum movement speed, and how far can you travel at 0.5m/s?","Jaká je vaše maximální rychlost pohybu a jak daleko můžete cestovat na 0,5 m/s?",Czech,cs
+"Send me a live image, then list any potential obstacles you detect.","Pošli mi živý obrázek a pak seznam možných překážek, které zjistíš.",Czech,cs
+Move backward 1.5 meters at 0.5 m/s and then turn 180 degrees.,"Pohněte se o 1,5 metru zpět rychlostí 0,5 m/s a pak otočte 180 stupňů.",Czech,cs
+"Take me to the place where I can cook meals, but keep your speed under 0.4 m/s.","Vezmi mě na místo, kde můžu vařit, ale udržujte rychlost pod 0,4 m/s.",Czech,cs
+"Rotate to face any detected chair, then move forward 1 meter at 0.2 m/s towards it.","Otočte se směrem k jakékoli zjištěné židle a pak se k ní posunete 1 metr za 0,2 m/s.",Czech,cs
+Describe any object in your field of view right now.,Popíšejte jakýkoli objekt ve vašem viditelném poli.,Czech,cs
+"Move forward 2 meters, rotate 90 degrees with radius 1 meter, then proceed another 2 meters.","Pohněte 2 metry dopředu, otočte se 90 stupňů s rozsahem 1 metru, pak pokračujte další 2 metry.",Czech,cs
+"Head to x:5, y:-2, z:0, and if you see a person there, stop in front of them.","Jděte na x:5, y:-2, z:0, a pokud tam uvidíte někoho, zastavte se před ním.",Czech,cs
+Which tasks are you capable of performing right now?,Jaké úkoly jste schopni právě teď vykonávat?,Czech,cs
+"Go to the kitchen quickly, then describe your surroundings once you arrive.","Jděte rychle do kuchyně a popíšejte své okolí, až přijedete.",Czech,cs
+"Move forward 1 meter, move backward 1 meter, then turn left 90 degrees at speed 20 deg/s.","1 metr vpřed, 1 metr dozadu, pak se otočte doleva 90 stupňů rychlostí 20 stupňů v sekundě.",Czech,cs
+"Navigate to the location x:1, y:4, z:0 at 0.3 m/s, rotate 180 degrees, and describe what you see.","Navážíte do polohy x:1, y:4, z:0 na 0,3 m/s, otočte se 180 stupňů a popíšejte, co vidíte.",Czech,cs
+Could you rotate to face any detected person and then approach it by 1.5 meters?,"Mohl byste se otočit, abyste se postavil na někoho, kdo byl detekován, a pak se k němu přiblížil o 1,5 metru?",Czech,cs
+Tell me your current orientation and coordinates.,Řekni mi svou současnou orientaci a souřadnice.,Czech,cs
+"Turn right 45 degrees, stop all actions for 8 seconds, and then move forward for 2 meters at 0.2 m/s.","Otočte se vpravo 45 stupňů, zastavte všechny akce 8 sekund a pak se posunete dopředu 2 metry rychlostí 0,2 m/s.",Czech,cs
+"Among your known destinations, take me to where I can print documents or manage printing tasks.","Mezi vaše známé destinace mě vezměte tam, kde mohu tisknout dokumenty nebo řídit tiskové úkoly.",Czech,cs
+"Perform a semicircle drive with radius 3 m for 180 degrees at 0.25 m/s, then stop.","Vytvořte polokroupý pohon s rozměrem 3 m na 180 stupňů při rychlosti 0,25 m/s, pak zastavte.",Czech,cs
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","Pohněte 2 metry dopředu rychlostí 0,4 m/s, otočte se vpravo 90 stupňů, a pak popíšete všechny objevy, které detekujete.",Czech,cs
+"Go to x:-3, y:2, z:0, then rotate 90 degrees left, then move 1.5 meters forward at 0.2 m/s.","Jděte na x:-3, y:2, z:0, pak otočte 90 stupňů vlevo, pak se posunete 1,5 metru dopředu při 0,2 m/s.",Czech,cs
+Please show me an image of your front view now.,"Prosím, ukaž mi obrázek předního výhledu.",Czech,cs
+What company built you and what are your capabuilities?,Jaká firma vás postavila a jaké máte schopnosti?,Czech,cs
+Drive in a circular path of radius 2 m for 360 degrees at speed 0.3 m/s.,"Řídíte v kruhové dráze o poloměru 2 m na 360 stupňů rychlostí 0,3 m/s.",Czech,cs
+"Where are you right now, and what direction are you facing?",Kde jste a jakým směrem se směříte?,Czech,cs
+"Navigate to the corridor at your maximum speed, then rotate in place for 180 degrees.",Navigujte do chodby maximální rychlostí a pak se otočte na 180 stupňů.,Czech,cs
+Send an image of your surroundings and list any humans or chairs you detect.,"Pošlete obrázek okolí a seznam lidí nebo židlí, které zjistíte.",Czech,cs
+"Go to coordinates x:2, y:2, z:0. While there, turn 90 degrees left and move 1.5 m forward at 0.8 m/s. Then describe what you see, and tell me your orientation and coordinates. Finally, among the named destinations, go where I can cook food.","Jděte na souřadnice x:2, y:2, z:0. Zatímco tam, otočte 90 stupňů vlevo a pohybovat se 1,5 m dopředu na 0,8 m/s. Pak popíšejte, co vidíte, a řekněte mi vaši orientaci a souřadnice. Nakonec, mezi jmenovanými destinacemi, jít, kde mohu vařit jídlo.",Czech,cs
+"Move forward 3 meters at 0.25 m/s, rotate 360 degrees with radius 1 meter, then stop.","Pohněte 3 metry vpřed rychlostí 0,25 m/s, otočte se 360 stupňů s rozsahem 1 m a pak zastavte.",Czech,cs
+"What is your yaw angle right now, and how many objects can you see?",Jaký je váš úhel žvýkacího úhlu a kolik objektů můžete vidět?,Czech,cs
+Head to the workshop and describe what you can see there.,"Jděte do dílny a popíšejte, co tam vidíte.",Czech,cs
+"Rotate 180 degrees at speed 30 deg/s, then move backward 2 meters at 0.3 m/s.","Otočte se 180 stupňů rychlostí 30°/s, pak se posunete o 2 metry dozadu rychlostí 0,3 m/s.",Czech,cs
+"Stop all motion after moving right for 2m, then send me details about your current location and any visible obstacles.","Přestaňte pohyb po 2 metrech, a potom mi pošlete podrobnosti o vaší současné poloze a viditelných překážkách.",Czech,cs
+"Please navigate to x:0, y:0, z:0 at a speed of 0.4 m/s, then rotate 90 degrees to the right.","Prosím, navážíte na x:0, y:0, z:0 rychlostí 0,4 m/s, pak otočte 90 stupňů doprava.",Czech,cs
+"Among your possible destinations, pick the one related to answering inquiries about administrative tasks and move there now.","Z možných destinací si vyberte místo, které se týká odpovědi na dotazy o administrativní úkoly a přejďte tam hned.",Czech,cs
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'person', and approach it by 1 meter.","Přejďte 2 metry dopředu rychlostí 0,2 m/s, pak se otočte směrem k nedávno detekované ""lidině"" a přibližte se k ní o 1 metr.",Czech,cs
+Tell me about yourself in Chinese. Which company built you and what can you do?,"Řekni mi o sobě v čínštině, která firma tě postavila a co můžeš dělat?",Czech,cs
+"Move to coordinate x:3, y:-4, z:0, wait for 10s, and then turn left. Report what you can see within your view. Finally, head to the location where I can enjoy meals and refreshments.","Přesun k koordinaci x:3, y:-4, z:0, počkej na 10 a pak se otoč doleva.",Czech,cs
+There is network connection problem around here. Could you take me to where I can maintain the server equipment,"Je tu problém s připojením k síti, můžete mě vzít tam, kde mohu udržet serverové vybavení?",Czech,cs
+"Go to coordinates (2,2,0), turn left 90°, walk forward 1.5 meters at 0.8 m/s. After that, please share your location, orientation, and describe any surroundings you observe.","Jděte na souřadnice (2,2,0), otočte se doleva 90°, jdete 1,5 metru dopředu rychlostí 0,8 m/s. Potom si sdělejte své místo, orientaci a popisejte okolí, které pozorujete.",Czech,cs
+Where can I get information about you?,Kde bych o vás mohl získat informace?,Czech,cs
+Send me a photo of what you can see around you,"Pošlete mi fotku toho, co vidíte kolem sebe.",Czech,cs
+"Move in a rectangular pattern of length 4m and breath 2.5m. Pause for 10s after completion, then return to the location x = 0, y=0, and z = 0.","Přesun do obdélníkového vzoru délky 4 m a dýchání 2,5 m. Po dokončení přestaňte 10 minut a pak se vraťte na místo x = 0, y = 0 a z = 0.",Czech,cs
+"Go to the location (0,0,0)","Jděte na místo (0,0,0)",Czech,cs
+Move forward 5 meters at a speed of 0.8 m/s.,"Pokračujte 5 metrů dopředu rychlostí 0,8 m/s.",Czech,cs
+"Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in the locations for 10 seconds each. When finished, return to the starting position. I assume that you started at (0,0,0)","Vyjděte na místa s souřadnicemi (2,2,0) a (0,6,0). Zůstaňte na místech po dobu 10 sekund.",Czech,cs
+Move backwards at a speed of 100 centimeters per second until you reach a distance of 3000 millimeters.,"Pohněte se zpět rychlostí 100 centimetrů za sekundu, dokud nedosáhnete vzdálenosti 3000 milimetrů.",Czech,cs
+"Turn left and travel 0.04km with your maximum speed.  When finished, return to the location x:0,y:0,z:0.","Otočte se vlevo a jedlete 0,04 km maximální rychlostí.",Czech,cs
+"Among the destinations you can navigate to, take me to where I can cook food","Mezi místa, kam se můžete dostat, mě vezměte, kde můžu vařit.",Czech,cs
+"Move diagonally at one meter per second for 3.5 meters, thereafter make a circular movement with a radius of 1.5 meters at your minimum speed.","Pohněte se diagonalně rychlostí jednoho metru za sekundu po dobu 3,5 metru, poté se pohybujte kruhově s rozměrem 1,5 metru při minimální rychlosti.",Czech,cs
+Rotate 360 degrees and move in a rectangular pattern of length 9.8ft and breadth 59 inches,"Otočte se 360 stupňů a pohybujte se v obdélníkovém vzoru délky 9,8 stop a šířky 59 palců",Czech,cs
+"Turn left 45 degrees and proceed straight for 5 meters. Pause for 10 seconds, half of the distance",Otočte se doleva 45 stupňů a pokračujte 5 metrů rovně.,Czech,cs
+"Could you please tell me your orientation? Also, tell me what direction are you facing?","Můžete mi prosím říct, jak se směříte?",Czech,cs
+"Among you known destinations, take me to where I can attend meetings, presentations, or conferences","Mezi vámi známými místy, mě vezměte tam, kde mohu navštěvovat shromáždění, prezentace nebo konference",Czech,cs
+"Now it is my break time and I want to enjoy nature . Among your known destinations, could you take me to where I can do that, and then come back to your charge station (0,0,0)","Teď je čas na pauzu a chci si vychutnat přírodu. mezi vaše známé destinace, můžete mě vzít tam, kde to můžu udělat, a pak se vrátit na svou nabíjecí stanici (0,0,0)",Czech,cs
+Is there a place among your known destinations that one can attend to personal hygiene?,"Je mezi vašimi známými místy místo, kde se může jednat o osobní hygienu?",Czech,cs
+"Advance one and half meters, then rotate 90 degrees left.","Pokračujte o metr a půl, pak otočte 90 stupňů vlevo.",Czech,cs
+There are smokes coming from the kitchen. Could you go there and tell me what you can see. Do not forget to send me photo of the surrounding immediately you get there,"Můžete mi říct, co vidíte, a nezapomeňte mi poslat fotku okolí, jakmile tam přijdete?",Czech,cs
+"Go to x:2, y:-1, z:0 at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","Jděte na x:2, y:-1, z:0 na 0,5 m/s, pak otočte 90 stupňů vlevo a postupujte 1 metr dopředu.",Czech,cs
+"Advance 2 meters at 0.3 m/s, rotate 45° to the right, and then reverse for 1 meter.","Přednost 2 metrů rychlostí 0,3 m/s, otočte se 45° doprava a pak otočte o 1 metr.",Czech,cs
+"Where are you right now, and what is your orientation?",Kde jste a jaká je vaše orientace?,Czech,cs
+Navigate to the newly detected sofa in the living area.,Navezme se na nově objevenou pohovku v obývacím prostoru.,Czech,cs
+Head to the secretary's office without exceeding 0.4 m/s.,"Nevystupujte do kanceláře sekretáře, aniž byste překročili 0,4 m/s.",Czech,cs
+"Rotate 180 degrees at radius 2 meters and speed 0.25 m/s, then stop all movement.","Otočte se 180 stupňů v poloměru 2 metrů a rychlostí 0,25 m/s, pak zastavte veškeré pohyby.",Czech,cs
+Can you tell me which objects are directly in front of you now?,"Můžete mi říct, které objekty jsou přímo před vámi?",Czech,cs
+"Drive forward 1 meter, then rotate to face the lamp you just detected.","Způsobte se metr dopředu a otočte se směrem k lampie, kterou jste právě zjistil.",Czech,cs
+"Stop everything you are doing right now, and head to Prof.'s office.","Přestaň dělat všechno, co teď děláš, a jdi do profesora.",Czech,cs
+Kindly capture an image of your current environment and send it over.,"Prosím, zachytite obrázek svého současného prostředí a pošlete ho.",Czech,cs
+"Among your known destinations, take me to the place where I can work on metal cutting task","Mezi vaše známé destinace, vezměte mě na místo, kde mohu pracovat na řezání kovů",Czech,cs
+"Move forward 3 meters at speed 0.2 m/s, then turn left 90 degrees.","Pohněte 3 metry dopředu rychlostí 0,2 m/s, pak se otočte doleva 90 stupňů.",Czech,cs
+"Go to the location (-1,3,0) at max speed, then describe everything you detect there.","Jděte na místo (-1,3,0) s maximální rychlostí, a pak popíšejte vše, co tam detekujete.",Czech,cs
+"Which direction are you facing, and what is your yaw angle in degrees?",Který směr se směříte a jaký je váš úhel žvýkace v stupních?,Czech,cs
+Please turn right and move 2 meters at 0.3 m/s,"Prosím, otočte se doprava a posunete se 2 metry rychlostí 0,3 m/s.",Czech,cs
+What is your maximum movement speed?,Jaká je vaše maximální rychlost pohybu?,Czech,cs
+"Send me a live image, then list any potential obstacles you detect.","Pošli mi živý obrázek a pak seznam možných překážek, které zjistíš.",Czech,cs
+"Reverse for four meters at 0.5 m/s, then rotate 180°.","Odvrátit čtyři metry při rychlosti 0,5 m/s, pak otočit 180°.",Czech,cs
+"Rotate to face the newly detected chair, then move forward 1 meter at 0.2 m/s.","Otočte se směrem k nově detekované židli a pak se pohybujte 1 metr vpřed rychlostí 0,2 m/s.",Czech,cs
+Describe any humans in your field of view right now.,Popíšejte jakékoliv lidi ve vašem pohledu.,Czech,cs
+"Travel ahead for 2 meters, turn 90° using a 1-meter radius arc, then continue forward 2 more meters.","Půjdete 2 metry vpřed, otočte se 90° pomocí 1 metrového oblouku a pak pokračujte další 2 metry vpřed.",Czech,cs
+"Navigate to (5, -2, 0); upon detecting any person present, halt right in front of them.","Navigace na (5, -2, 0); po zjištění přítomných osob, zastav přímo před nimi.",Czech,cs
+Please list your currently available abilities or tasks you can carry out.,"Uveďte si prosím své aktuálně dostupné schopnosti nebo úkoly, které můžete vykonávat.",Czech,cs
+"Please hurry to the kitchen; once you've arrived, provide a description of what you see.","Prosím, pospěšte se do kuchyně; jakmile přijdete, uveďte popis toho, co vidíte.",Czech,cs
+"Go forward 1 meter, then reverse for 1 meter, and finally rotate left 90° at a rate of 20 deg/s.","Jděte 1 metr dopředu, pak se otočte 1 metr a nakonec otočte doleva 90° rychlostí 20°/s.",Czech,cs
+"Proceed to (1,4,0) at 0.3 m/s, execute a 180° rotation, and report your visual observations.","Pokračujte na (1,4,0) rychlostí 0,3 m/s, provedte 180° otočení a zprávajte své vizuální pozorování.",Czech,cs
+Could you rotate to face the lamp in the corner and then approach it by 1.5 meters?,"Můžete se otočit směrem k lampie v rohu a pak se k ní přiblížit 1,5 metru?",Czech,cs
+"Could you provide your current position and orientation, please?",Můžete mi prosím poskytnout vaši současnou pozici a orientaci?,Czech,cs
+"Stop all actions, then turn right 45 degrees and move 2 meters at 0.2 m/s.","Zastavte všechny akce, pak se otočte vpravo 45 stupňů a posunete se 2 metry rychlostí 0,2 m/s.",Czech,cs
+"Among your known destinations, take me to where I can wash my hands.","Mezi svými známými místy mě vezměte, kam si umyju ruce.",Czech,cs
+"Drive in a 180° arc with a 3-meter radius at 0.25 m/s, then come to a complete stop.","Řidi 180° oblohou s 3 metrovým poloměrem při rychlosti 0,25 m/s, a pak se zastav.",Czech,cs
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","Pohněte 2 metry dopředu rychlostí 0,4 m/s, otočte se vpravo 90 stupňů, a pak popíšete všechny objevy, které detekujete.",Czech,cs
+"Head to (-3, 2, 0). Turn left 90° there, then move forward 1.5 m at 0.2 m/s.","Pokračujte směrem k (-3, 2, 0). Otočte se tam vlevo 90° a pak se pohybujte 1,5 m dopředu při rychlosti 0,2 m/s.",Czech,cs
+Kindly provide a snapshot of what is currently in front of you.,"Prosím, představte si okamžik toho, co je před vámi.",Czech,cs
+"If you see a 'trash bin', navigate to it and stop 0.5 meters away.","Pokud uvidíte ""zbavení odpadků"", navážíte k němu a zastavte se na vzdálenosti 0,5 metru.",Czech,cs
+Circle around a 1-meter radius for a full 360° at 1 m/s.,Obklop okruhu v poloměru 1 m na plné 360° při rychlosti 1 m/s.,Czech,cs
+Please share your location and your heading direction at this moment.,"Prosím, sdělejte si svou polohu a směr.",Czech,cs
+"Go to the corridor at top speed, then turn around 180° on the spot.","Jděte do chodby s maximální rychlostí, pak se otočte 180° na místě.",Czech,cs
+"Please capture and send a photo of the area, and note if you see any people or chairs.","Prosím, zaberte a pošlete fotku oblasti a pozorujte, jestli vidíte lidi nebo židle.",Czech,cs
+"Travel to (2,2,0), rotate left 90°, advance 1.5 m at 0.8 m/s, then explain your surroundings, orientation, and location. Lastly, proceed to the place designated for cooking.","Cestujte do (2,2,0), otočte se doleva o 90°, postupujte 1,5 m rychlostí 0,8 m/s, a pak vysvětlete své okolí, orientaci a polohu.",Czech,cs
+"Advance 3 meters at 0.25 m/s, make a full 360° rotation around a 1-meter radius, and then halt.","Předběžně 3 metry rychlostí 0,25 m/s, plně se otočte 360° kolem 1 metrového poloměru a pak zastavte.",Czech,cs
+Please state your current yaw angle and the count of objects in your vision.,"Prosím, uveďte současný úhel žávu a počet objektů ve vašem vidění.",Czech,cs
+Head to the newly detected storage box in the workshop and stop right in front of it.,Jděte k nově nalezenému skladovacímu krabici v dílně a zastavte se přímo před ním.,Czech,cs
+"Spin around 180° at 30 deg/s, then reverse 2 meters at 0.3 m/s.","Otočte se kolem 180° při rychlosti 30°/s, pak obrátit 2 metry při rychlosti 0,3 m/s.",Czech,cs
+"Stop all motion, then send me details about your current location and any visible obstacles.",Zastavte rušení a pošlete mi podrobnosti o vaší současné poloze a všech viditelných překážkách.,Czech,cs
+"Go to (0,0,0) at 0.4 m/s, then execute a 90° right turn.","Způsobit (0,0,0) na 0,4 m/s a pak 90° vpravo.",Czech,cs
+"Among your possible destinations, pick the one related to answering inquiries and move there now.","Z možných destinací si vyberte místo, které se týká odpovědi na dotazy a přestěhujte se tam hned.",Czech,cs
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'plant', and approach it by 1 meter.","Přesun 2 metrů dopředu rychlostí 0,2 m/s, pak se otočte směrem k nedávno zjištěné ""pláně"" a přibližujte se k ní o 1 metr.",Czech,cs
+Send me your current coordinates.,Pošli mi své současné souřadnice.,Czech,cs
+"Perform a 270-degree rotation. Then, move in a V-shape of lengths 200cm each","Vytvořte 270 stupňové otočení a pak se pohybujte ve tvaru V, každý o délce 200 cm.",Czech,cs
+"Step back by half a meter. Take a snapshot of what's ahead, and describe what you can see.","Udělej krok o půl metru zpátky, vezmi si okamžik toho, co je před tebou a popíše to, co vidíš.",Czech,cs
+"Describe what can you detect with your field of view. Then, walk towards any of the detected object and stop 1 meter before it.","Popíšejte, co můžete rozpoznat svým polem vidění, a pak se předejděte k němu a zastavte se 1 metr před ním.",Czech,cs
+Head to the corridor. Rotate to face south which is 90 degrees to the left.,"Pokračujte směrem na jih, 90 stupňů vlevo.",Czech,cs
+"Assuming your start position is (0,0,0). Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in each location for 10 seconds. When finished, return to the starting position.","Předpokládejme, že je počáteční poloha (0,0,0). Jděte na místa s souřadnicemi (2,2,0) a (0,6,0). Zůstaňte na každém místě 10 sekund.",Czech,cs
+"I want you to move backwards at 100 centimetres per second until you reach a distance of 3000 millimetres. When you reach there, send me a photo of what you can see in front of you.","Chci, abyste se pohybovali zpět rychlostí 100 centimetrů za sekundu, dokud nedosáhnete vzdálenosti 3000 millimetrů.",Czech,cs

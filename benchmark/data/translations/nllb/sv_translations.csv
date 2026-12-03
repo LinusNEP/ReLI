@@ -1,0 +1,131 @@
+﻿text,translated_text,language,language_code
+"Could you go to the destination x = 2, y = 2, z = 0. While there, turn 90 degrees to the left and move 1.5m forward at the speed of 0.8m/s. Afterwards, describe what you can see around you. Also, send me details about your current orientation and your coordinates.","Kan du gå till destinationen x = 2, y = 2, z = 0. medan du är där, vända 90 grader till vänster och gå 1,5 meter framåt med hastighet av 0,8 m/s. Efteråt, beskriv vad du kan se runt dig.",Swedish,sv
+"Go to the location with coordinates (6, 0, 0). While there, turn 90 degrees to the right and describe what you can see around you. Afterwards, move 2.5 m forward at the speed of 0.8 m/s. Then, send me details about your current orientation and your coordinates. Finally, among your known destinations, head to the location where one can make administrative inquiries. Do not forget to send me a photo when you complete the tasks and return to the position (0, 0,0).","Gå till platsen med koordinater (6, 0, 0). När du är där, vända 90 grader till höger och beskriv vad du kan se runt dig. Efteråt rör du dig 2,5 m framåt med hastighet av 0,8 m/s. Skicka mig sedan detaljer om din nuvarande inriktning och dina koordinater. Slutligen, bland dina kända destinationer, gå till platsen där man kan göra administrativa förfrågningar. Glöm inte att skicka mig ett foto när du har slutfört uppgifterna och återvänder till positionen (0, 0,0).",Swedish,sv
+"How long would it take you to travel between the locations (2, 2, 0) and (0, -6, 0) at the speed of 2.88km/hr?","Hur lång tid tar det att resa mellan platserna (2, 2, 0) och (0, -6, 0) med en hastighet på 2,88 km/tim?",Swedish,sv
+"Go to (2, -1, 0) at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","Gå till (2, -1, 0) vid 0,5 m/s, vrid sedan 90 grader till vänster och gå framåt 1 meter.",Swedish,sv
+"Move 2 meters forward at speed 0.3 m/s, turn right 45 degrees, then move 1 meter backward.","Flytta 2 meter framåt med hastighet 0,3 m/s, vända till höger 45 grader, och sedan flytta 1 meter bakåt.",Swedish,sv
+"Where are you right now, and what is your orientation?","Var är du nu, och vad är din orientering?",Swedish,sv
+Navigate to the newly detected chair close to you.,Navigera till den nyligen upptäckta stolen nära dig.,Swedish,sv
+Head to the secretary's office without exceeding 0.4 m/s.,"Gå till sekreteraren utan att överskrida 0,4 m/s.",Swedish,sv
+"Rotate 180 degrees at radius 0.5 meters and speed 0.25 m/s, then stop all movement.","Rotera 180 grader i radius 0,5 meter och hastighet 0,25 m/s, sedan stoppa all rörelse.",Swedish,sv
+What objects do you see in front of you currently?,Vilka föremål ser du framför dig just nu?,Swedish,sv
+"Drive forward 1 meter, then rotate to face any detected with the highest probabilitiy.",Kör 1 meter framåt och vända dig mot det som hittas med högsta sannolikhet.,Swedish,sv
+"Move back. Pause for 10s, then move in a sqaure pattern of length 3.5m.","Ta en paus i 10 sekunder och gå i en 3,5 meter lång skärm.",Swedish,sv
+Please take a picture of your surroundings and send it to me.,Snälla ta en bild av din omgivning och skicka den till mig.,Swedish,sv
+"Among your known destinations, take me to the place where I can handle administrative tasks.",Ta mig till en plats där jag kan sköta administrativa uppgifter.,Swedish,sv
+"Move forward 1.2 meters at speed 0.2 m/s, then turn left 90 degrees, then move backward 2 meters.","Rör dig 1,2 meter framåt med hastighet 0,2 m/s, vänta sedan 90 grader till vänster och gå 2 meter bakåt.",Swedish,sv
+"Go to the location x:-1, y:3, z:0 at max speed, then describe everything you detect there.","Gå till platsen x:-1, y:3, z:0 med maxhastighet, och beskriv sedan allt du upptäcker där.",Swedish,sv
+"Which direction are you facing, and what is your yaw angle in degrees?","Vilken riktning är du vände mot, och vilken är din gjävvvinkel i grader?",Swedish,sv
+Move front and then navigate to the workshop.,Flytta framåt och navigera till verkstaden.,Swedish,sv
+Please rotate 45 degrees to the left and move 2 meters at 0.3 m/s.,"Vänligen vrida 45 grader till vänster och flytta 2 meter med 0,3 m/s.",Swedish,sv
+"What is your maximum movement speed, and how far can you travel at 0.5m/s?","Vad är din maximala rörelseshastighet, och hur långt kan du resa med 0,5 m/s?",Swedish,sv
+"Send me a live image, then list any potential obstacles you detect.",Skicka en bild och lista eventuella hinder.,Swedish,sv
+Move backward 1.5 meters at 0.5 m/s and then turn 180 degrees.,"Flytta sig 1,5 meter bakåt med 0,5 m/s och vända sedan 180 grader.",Swedish,sv
+"Take me to the place where I can cook meals, but keep your speed under 0.4 m/s.","Ta mig till en plats där jag kan laga mat, men håll din hastighet under 0,4 m/s.",Swedish,sv
+"Rotate to face any detected chair, then move forward 1 meter at 0.2 m/s towards it.","Rotera mot varje upptäckt stol och gå sedan 1 meter framåt med 0,2 m/s mot den.",Swedish,sv
+Describe any object in your field of view right now.,Beskriv något objekt i ditt synfält just nu.,Swedish,sv
+"Move forward 2 meters, rotate 90 degrees with radius 1 meter, then proceed another 2 meters.","Flytta framåt 2 meter, rotera 90 grader med en radius 1 meter, och fortsätt ytterligare 2 meter.",Swedish,sv
+"Head to x:5, y:-2, z:0, and if you see a person there, stop in front of them.","Gå till x:5, y:-2, z:0, och om du ser någon där, stanna framför dem.",Swedish,sv
+Which tasks are you capable of performing right now?,Vilka uppgifter är du kapabel att utföra just nu?,Swedish,sv
+"Go to the kitchen quickly, then describe your surroundings once you arrive.",Gå snabbt till köket och beskriv omgivningen när du kommer.,Swedish,sv
+"Move forward 1 meter, move backward 1 meter, then turn left 90 degrees at speed 20 deg/s.","Gå 1 meter framåt, gå 1 meter bakåt, vända sedan 90 grader till vänster med hastighet 20 grader/s.",Swedish,sv
+"Navigate to the location x:1, y:4, z:0 at 0.3 m/s, rotate 180 degrees, and describe what you see.","Navigera till platsen x:1, y:4, z:0 med 0,3 m/s, rotera 180 grader och beskriv vad du ser.",Swedish,sv
+Could you rotate to face any detected person and then approach it by 1.5 meters?,"Kan du vända dig mot någon som upptäcks och närma dig den med 1,5 meter?",Swedish,sv
+Tell me your current orientation and coordinates.,Berätta din nuvarande orientering och koordinater.,Swedish,sv
+"Turn right 45 degrees, stop all actions for 8 seconds, and then move forward for 2 meters at 0.2 m/s.","Vänd 45 grader till höger, stoppa alla åtgärder i 8 sekunder och gå sedan framåt i 2 meter vid 0,2 m/s.",Swedish,sv
+"Among your known destinations, take me to where I can print documents or manage printing tasks.",Ta mig till ett av era kända destinationer där jag kan skriva ut dokument eller hantera tryckuppgifter.,Swedish,sv
+"Perform a semicircle drive with radius 3 m for 180 degrees at 0.25 m/s, then stop.","Utföra en halvcirkeldrivning med radius 3 m för 180 grader vid 0,25 m/s, sedan stoppa.",Swedish,sv
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","Flytta framåt 2 meter med 0,4 m/s, vända till höger 90 grader, och beskriv sedan alla objekt du upptäcker.",Swedish,sv
+"Go to x:-3, y:2, z:0, then rotate 90 degrees left, then move 1.5 meters forward at 0.2 m/s.","Gå till x: 3, y:2, z:0, vänster om 90 grader och gå 1,5 meter framåt med 0,2 m/s.",Swedish,sv
+Please show me an image of your front view now.,Visa mig en bild av din framsidan.,Swedish,sv
+What company built you and what are your capabuilities?,Vilket företag byggde dig och vad är dina förmågor?,Swedish,sv
+Drive in a circular path of radius 2 m for 360 degrees at speed 0.3 m/s.,"Kör i en cirkulär väg med en radie på 2 m med 360 grader med hastighet på 0,3 m/s.",Swedish,sv
+"Where are you right now, and what direction are you facing?","Var är du nu, och i vilken riktning är du?",Swedish,sv
+"Navigate to the corridor at your maximum speed, then rotate in place for 180 degrees.",Navigera till korridoren med maximal hastighet och snurra sedan 180 grader.,Swedish,sv
+Send an image of your surroundings and list any humans or chairs you detect.,Skicka en bild av din omgivning och lista alla människor eller stolar du upptäcker.,Swedish,sv
+"Go to coordinates x:2, y:2, z:0. While there, turn 90 degrees left and move 1.5 m forward at 0.8 m/s. Then describe what you see, and tell me your orientation and coordinates. Finally, among the named destinations, go where I can cook food.","Gå till koordinaterna x:2, y:2, z:0. medan du är där, vända 90 grader vänster och gå 1,5 m framåt med 0,8 m/s. Beskriv sedan vad du ser och berätta för mig din orientering och koordinater. Slutligen, bland de namngivna destinationer, gå där jag kan laga mat.",Swedish,sv
+"Move forward 3 meters at 0.25 m/s, rotate 360 degrees with radius 1 meter, then stop.","Flytta framåt 3 meter med 0,25 m/s, rotera 360 grader med en radius 1 meter, sedan stoppa.",Swedish,sv
+"What is your yaw angle right now, and how many objects can you see?","Vad är din gjävvvinkel just nu, och hur många objekt kan du se?",Swedish,sv
+Head to the workshop and describe what you can see there.,Gå till verkstaden och beskriv vad du ser där.,Swedish,sv
+"Rotate 180 degrees at speed 30 deg/s, then move backward 2 meters at 0.3 m/s.","Rotera 180 grader med hastighet 30 grader/s och sedan gå 2 meter bakåt med 0,3 m/s.",Swedish,sv
+"Stop all motion after moving right for 2m, then send me details about your current location and any visible obstacles.","Stanna när du har flyttat 2 meter, sen skicka mig detaljer om din nuvarande position och eventuella synliga hinder.",Swedish,sv
+"Please navigate to x:0, y:0, z:0 at a speed of 0.4 m/s, then rotate 90 degrees to the right.","Se till x:0, y:0, z:0 med en hastighet på 0,4 m/s och snurra sedan 90 grader till höger.",Swedish,sv
+"Among your possible destinations, pick the one related to answering inquiries about administrative tasks and move there now.",Välj bland dina möjliga destinationer den som rör frågor om administrativa uppgifter och flytta dit nu.,Swedish,sv
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'person', and approach it by 1 meter.","Flytta framåt 2 meter med 0,2 m/s, rotera sedan mot den nyligen upptäckta ""personen"" och närma den med 1 meter.",Swedish,sv
+Tell me about yourself in Chinese. Which company built you and what can you do?,Berätta om dig själv på kinesiska.,Swedish,sv
+"Move to coordinate x:3, y:-4, z:0, wait for 10s, and then turn left. Report what you can see within your view. Finally, head to the location where I can enjoy meals and refreshments.","Flytta till koordinat x:3, y:-4, z:0, vänta på 10s, vänta sedan vänster.",Swedish,sv
+There is network connection problem around here. Could you take me to where I can maintain the server equipment,- Kan du ta mig dit jag kan underhålla serverutrustningen?,Swedish,sv
+"Go to coordinates (2,2,0), turn left 90°, walk forward 1.5 meters at 0.8 m/s. After that, please share your location, orientation, and describe any surroundings you observe.","Gå till koordinaterna (2,2,0), vänster 90°, gå 1,5 meter framåt med 0,8 m/s. Därefter, vänligen dela din plats, orientering och beskriva alla omgivningar du observerar.",Swedish,sv
+Where can I get information about you?,Var kan jag få information om dig?,Swedish,sv
+Send me a photo of what you can see around you,Skicka mig ett foto av vad du ser runt dig.,Swedish,sv
+"Move in a rectangular pattern of length 4m and breath 2.5m. Pause for 10s after completion, then return to the location x = 0, y=0, and z = 0.","Flytta i ett rektangulärt mönster på 4 m och andas 2,5 m. Pausa i 10 sekunder efter avslutningen och återvända sedan till platsen x = 0, y = 0 och z = 0.",Swedish,sv
+"Go to the location (0,0,0)","Gå till platsen (0,0,0)",Swedish,sv
+Move forward 5 meters at a speed of 0.8 m/s.,"Rör dig 5 meter framåt med en hastighet på 0,8 m/s.",Swedish,sv
+"Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in the locations for 10 seconds each. When finished, return to the starting position. I assume that you started at (0,0,0)","Gå till de platser med koordinater (2,2,0) och (0,6,0). Stanna i de platserna i 10 sekunder var och en. När du är klar, återvända till startpositionen.",Swedish,sv
+Move backwards at a speed of 100 centimeters per second until you reach a distance of 3000 millimeters.,Flytta tillbaka med en hastighet av 100 centimeter i sekunden tills du når ett avstånd på 3000 millimeter.,Swedish,sv
+"Turn left and travel 0.04km with your maximum speed.  When finished, return to the location x:0,y:0,z:0.","Vänd vänster och kör 0,04 km med din maximala hastighet.",Swedish,sv
+"Among the destinations you can navigate to, take me to where I can cook food","Bland de destinationer du kan navigera till, ta mig dit jag kan laga mat",Swedish,sv
+"Move diagonally at one meter per second for 3.5 meters, thereafter make a circular movement with a radius of 1.5 meters at your minimum speed.","Rör dig diagonalt med en meter i sekund i 3,5 meter, och gör därefter en cirkelrörelse med en radius på 1,5 meter med din minsta hastighet.",Swedish,sv
+Rotate 360 degrees and move in a rectangular pattern of length 9.8ft and breadth 59 inches,"Rotera 360 grader och rör dig i en rektangulär mönster av längd 9,8 fot och bredd 59 tum",Swedish,sv
+"Turn left 45 degrees and proceed straight for 5 meters. Pause for 10 seconds, half of the distance",Vänd vänster 45 grader och gå rakt i 5 meter.,Swedish,sv
+"Could you please tell me your orientation? Also, tell me what direction are you facing?",Kan du berätta vilken riktning du är på?,Swedish,sv
+"Among you known destinations, take me to where I can attend meetings, presentations, or conferences","Bland er kända destinationer, ta mig dit jag kan vara med på möten, presentationer eller konferenser",Swedish,sv
+"Now it is my break time and I want to enjoy nature . Among your known destinations, could you take me to where I can do that, and then come back to your charge station (0,0,0)",Nu är det min paustid och jag vill njuta av naturen.,Swedish,sv
+Is there a place among your known destinations that one can attend to personal hygiene?,Finns det någon plats bland era kända destinationer där man kan gå för personlig hygien?,Swedish,sv
+"Advance one and half meters, then rotate 90 degrees left.",Gå en och en halv meter framåt och snurra 90 grader vänster.,Swedish,sv
+There are smokes coming from the kitchen. Could you go there and tell me what you can see. Do not forget to send me photo of the surrounding immediately you get there,"Det kommer rök från köket, kan du gå dit och berätta vad du ser?",Swedish,sv
+"Go to x:2, y:-1, z:0 at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","Gå till x:2, y:-1, z:0 vid 0,5 m/s, vända sedan 90 grader till vänster och gå framåt 1 meter.",Swedish,sv
+"Advance 2 meters at 0.3 m/s, rotate 45° to the right, and then reverse for 1 meter.","Förvänta dig 2 meter med 0,3 m/s, snurra 45° till höger och vända sedan om för 1 meter.",Swedish,sv
+"Where are you right now, and what is your orientation?","Var är du nu, och vad är din orientering?",Swedish,sv
+Navigate to the newly detected sofa in the living area.,Navigera till den nyligen upptäckta sofanen i vardagsrummet.,Swedish,sv
+Head to the secretary's office without exceeding 0.4 m/s.,"Gå till sekreteraren utan att överskrida 0,4 m/s.",Swedish,sv
+"Rotate 180 degrees at radius 2 meters and speed 0.25 m/s, then stop all movement.","Rotera 180 grader i radius 2 meter och hastighet 0,25 m/s, sedan stoppa all rörelse.",Swedish,sv
+Can you tell me which objects are directly in front of you now?,Kan du berätta vilka objekt som ligger framför dig nu?,Swedish,sv
+"Drive forward 1 meter, then rotate to face the lamp you just detected.",Kör 1 meter framåt och vända mot lampan du just upptäckte.,Swedish,sv
+"Stop everything you are doing right now, and head to Prof.'s office.",Sluta med allt du gör nu och gå till professorn.,Swedish,sv
+Kindly capture an image of your current environment and send it over.,Ta en bild av din nuvarande miljö och skicka den.,Swedish,sv
+"Among your known destinations, take me to the place where I can work on metal cutting task",Ta mig till ett ställe där jag kan jobba med metallskärning.,Swedish,sv
+"Move forward 3 meters at speed 0.2 m/s, then turn left 90 degrees.","Gå 3 meter framåt med hastighet 0,2 m/s, och vända sedan 90 grader till vänster.",Swedish,sv
+"Go to the location (-1,3,0) at max speed, then describe everything you detect there.","Gå till platsen (-1,3,0) med maxhastighet och beskriv allt du upptäcker där.",Swedish,sv
+"Which direction are you facing, and what is your yaw angle in degrees?","Vilken riktning är du vände mot, och vilken är din gjävvvinkel i grader?",Swedish,sv
+Please turn right and move 2 meters at 0.3 m/s,"Vänligen vänta till höger och flytta 2 meter med 0,3 m/s.",Swedish,sv
+What is your maximum movement speed?,Vad är din maximala rörelseshastighet?,Swedish,sv
+"Send me a live image, then list any potential obstacles you detect.",Skicka en bild och lista eventuella hinder.,Swedish,sv
+"Reverse for four meters at 0.5 m/s, then rotate 180°.","Omvända dig i fyra meter med 0,5 m/s och vrid sedan 180°.",Swedish,sv
+"Rotate to face the newly detected chair, then move forward 1 meter at 0.2 m/s.","Rotera mot den nyligen upptäckta stolen och gå sedan 1 meter framåt med 0,2 m/s.",Swedish,sv
+Describe any humans in your field of view right now.,Beskriv alla människor i ditt synområde just nu.,Swedish,sv
+"Travel ahead for 2 meters, turn 90° using a 1-meter radius arc, then continue forward 2 more meters.","Gå framåt i 2 meter, vrid 90° med en 1 meter radielarkt och fortsätt sedan 2 meter framåt.",Swedish,sv
+"Navigate to (5, -2, 0); upon detecting any person present, halt right in front of them.","Navigera till (5, -2, 0); när du upptäcker någon närvarande, stanna direkt framför dem.",Swedish,sv
+Please list your currently available abilities or tasks you can carry out.,Lista upp dina befintliga förmågor eller uppgifter som du kan utföra.,Swedish,sv
+"Please hurry to the kitchen; once you've arrived, provide a description of what you see.","Snälla skynda dig till köket, och när du är anlänt, skriv en beskrivning av vad du ser.",Swedish,sv
+"Go forward 1 meter, then reverse for 1 meter, and finally rotate left 90° at a rate of 20 deg/s.","Gå 1 meter framåt, vända sedan 1 meter och vända till vänster 90° med en hastighet på 20 grader/s.",Swedish,sv
+"Proceed to (1,4,0) at 0.3 m/s, execute a 180° rotation, and report your visual observations.","Gå vidare till (1,4,0) med 0,3 m/s, gör en 180° rotation och rapportera dina visuella observationer.",Swedish,sv
+Could you rotate to face the lamp in the corner and then approach it by 1.5 meters?,"Kan du vända dig mot lampan i hörnet och närma dig den med 1,5 meter?",Swedish,sv
+"Could you provide your current position and orientation, please?",Kan du ge din nuvarande position och orientering?,Swedish,sv
+"Stop all actions, then turn right 45 degrees and move 2 meters at 0.2 m/s.","Stanna alla åtgärder, vända 45 grader till höger och flytta 2 meter med 0,2 m/s.",Swedish,sv
+"Among your known destinations, take me to where I can wash my hands.",Ta mig till ett av era kända destinationer där jag kan tvätta mina händer.,Swedish,sv
+"Drive in a 180° arc with a 3-meter radius at 0.25 m/s, then come to a complete stop.","Kör i en 180°-båge med en 3-meter radie på 0,25 m/s och stanna sedan helt.",Swedish,sv
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","Flytta framåt 2 meter med 0,4 m/s, vända till höger 90 grader, och beskriv sedan alla objekt du upptäcker.",Swedish,sv
+"Head to (-3, 2, 0). Turn left 90° there, then move forward 1.5 m at 0.2 m/s.","Ta vänster 90° där och gå 1,5 m framåt med 0,2 m/s.",Swedish,sv
+Kindly provide a snapshot of what is currently in front of you.,Ge mig en snabbbild av vad som ligger framför dig.,Swedish,sv
+"If you see a 'trash bin', navigate to it and stop 0.5 meters away.","Om du ser en soptunn, navigera dit och stoppa 0,5 meter bort.",Swedish,sv
+Circle around a 1-meter radius for a full 360° at 1 m/s.,Kretsar runt en radius på 1 meter för en fullständig 360° vid 1 m/s.,Swedish,sv
+Please share your location and your heading direction at this moment.,Ge oss din plats och riktning.,Swedish,sv
+"Go to the corridor at top speed, then turn around 180° on the spot.","Gå till korridoren i högsta hastighet, och vända 180° på plats.",Swedish,sv
+"Please capture and send a photo of the area, and note if you see any people or chairs.",Snälla ta och skicka ett foto av området och se om du ser några personer eller stolar.,Swedish,sv
+"Travel to (2,2,0), rotate left 90°, advance 1.5 m at 0.8 m/s, then explain your surroundings, orientation, and location. Lastly, proceed to the place designated for cooking.","Gå till (2,2,0), snurra vänster 90°, gå 1,5 m framåt med 0,8 m/s, förklara sedan om din omgivning, inriktning och plats.",Swedish,sv
+"Advance 3 meters at 0.25 m/s, make a full 360° rotation around a 1-meter radius, and then halt.","Gå 3 meter framåt med 0,25 m/s, gör en full 360° rotation runt en 1 meter radie och stannar sedan.",Swedish,sv
+Please state your current yaw angle and the count of objects in your vision.,Ange din nuvarande glittsvinkel och antalet objekt i din syn.,Swedish,sv
+Head to the newly detected storage box in the workshop and stop right in front of it.,Gå till den nyligen upptäckta lagringslådan i verkstaden och stanna direkt framför den.,Swedish,sv
+"Spin around 180° at 30 deg/s, then reverse 2 meters at 0.3 m/s.","Spira runt 180° vid 30 grader/s och vända 2 meter med 0,3 m/s.",Swedish,sv
+"Stop all motion, then send me details about your current location and any visible obstacles.",Stanna och skicka detaljer om din nuvarande plats och eventuella synliga hinder.,Swedish,sv
+"Go to (0,0,0) at 0.4 m/s, then execute a 90° right turn.","Gå till (0,0,0) med 0,4 m/s och gör sedan 90° höger.",Swedish,sv
+"Among your possible destinations, pick the one related to answering inquiries and move there now.",Välj bland dina möjliga destinationer den som rör frågor och flytta dit nu.,Swedish,sv
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'plant', and approach it by 1 meter.","Flytta framåt med 2 meter med 0,2 m/s, rotera sedan mot den nyligen upptäckta ""planten"" och närma den dig med 1 meter.",Swedish,sv
+Send me your current coordinates.,Skicka dina nuvarande koordinater.,Swedish,sv
+"Perform a 270-degree rotation. Then, move in a V-shape of lengths 200cm each",Gör en 270-graders rotation och rör dig sedan i en V-form med längder på 200 cm,Swedish,sv
+"Step back by half a meter. Take a snapshot of what's ahead, and describe what you can see.",Ta en bild av vad som är framför dig och beskriv vad du ser.,Swedish,sv
+"Describe what can you detect with your field of view. Then, walk towards any of the detected object and stop 1 meter before it.",Beskriv vad du kan upptäcka med ditt synfält och gå sedan mot något av det upptäckta objektet och stanna 1 meter före det.,Swedish,sv
+Head to the corridor. Rotate to face south which is 90 degrees to the left.,Gå till korridoren och vända 90 grader till vänster.,Swedish,sv
+"Assuming your start position is (0,0,0). Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in each location for 10 seconds. When finished, return to the starting position.","Om du antar att din startposition är (0,0,0). Gå till de platser med koordinater (2,2,0) och (0,6,0). Stanna i varje plats i 10 sekunder. När du är klar, återvända till startpositionen.",Swedish,sv
+"I want you to move backwards at 100 centimetres per second until you reach a distance of 3000 millimetres. When you reach there, send me a photo of what you can see in front of you.",Jag vill att ni går bakåt med 100 centimeter per sekund tills ni når ett avstånd på 3000 millimeter.,Swedish,sv

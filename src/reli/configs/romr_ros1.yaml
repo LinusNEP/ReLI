@@ -1,0 +1,41 @@
+# ROMR (ROS-based open-source mobile robot) on ROS 1 Noetic, as in the paper's real-world experiments. ReLI connects through rosbridge, so it can run on a separate machine (e.g. a GPU workstation) with any Python >= 3.10.
+#
+# On the robot:  roslaunch rosbridge_server rosbridge_websocket.launch
+#                + your usual bringup, AMCL and move_base
+# Here:          reli ros -c romr_ros1   (instructions on /reli/input)
+#           or   reli web -c romr_ros1   (browser interface)
+
+extends: sim.yaml                # same building and destinations as the simulation
+
+robot:
+  description: >-
+    You are ROMR, a ROS-based open-source differential-drive robot designed and built by
+    the Chair of Cyber-Physical Systems, Montanuniversität Leoben, Austria. Your design is
+    described in the paper "ROMR: A ROS-based open-source mobile robot"; a video is at
+    https://osf.io/ku8ag and the software at https://github.com/LinusNEP/ROS-Mobile-Robot.
+  backend: rosbridge
+  rosbridge:
+    host: 192.168.1.10           # robot IP
+    port: 9090
+    ros_version: 1
+    base_frame: base_link
+    topics:
+      cmd_vel: /cmd_vel
+      odom: /odom
+      pose: /amcl_pose
+      color: /rgb/image/compressed
+      depth: /depth/image
+      camera_info: /rgb/camera_info
+
+camera:
+  source: robot                  # images come from the robot's topics
+  extrinsics: {x: 0.20, y: 0.0, z: 0.35, pitch_deg: 0.0}   # measure on your robot
+
+perception:
+  detector: sam3                 # sam3 | grounding_dino | owlv2 | yolo_world
+  device: auto
+  verifier:
+    model: null                  # e.g. google/siglip2-base-patch16-224 (paper: CLIP)
+
+consent:
+  policy: multi_step             # ask before executing multi-step motion plans

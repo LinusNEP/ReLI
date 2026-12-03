@@ -1,0 +1,131 @@
+﻿text,translated_text,language,language_code
+"Could you go to the destination x = 2, y = 2, z = 0. While there, turn 90 degrees to the left and move 1.5m forward at the speed of 0.8m/s. Afterwards, describe what you can see around you. Also, send me details about your current orientation and your coordinates.","คุณช่วยไปที่จุดหมาย x = 2, y = 2, z = 0 ได้ไหม ขณะที่อยู่ที่นั่น ให้หมุนไปทางซ้าย 90 องศาและเคลื่อนที่ไปข้างหน้า 1.5 เมตรด้วยความเร็ว 0.8 เมตร/วินาที หลังจากนั้น อธิบายสิ่งที่คุณสามารถมองเห็นรอบตัวคุณ นอกจากนี้ ส่งรายละเอียดเกี่ยวกับการหันหน้าในปัจจุบันของคุณและพิกัดของคุณมาให้ฉันด้วย",Thai,th
+"Go to the location with coordinates (6, 0, 0). While there, turn 90 degrees to the right and describe what you can see around you. Afterwards, move 2.5 m forward at the speed of 0.8 m/s. Then, send me details about your current orientation and your coordinates. Finally, among your known destinations, head to the location where one can make administrative inquiries. Do not forget to send me a photo when you complete the tasks and return to the position (0, 0,0).","ไปยังตำแหน่งที่มีพิกัด (6, 0, 0) ขณะที่อยู่ที่นั่น ให้หมุน 90 องศาไปทางขวาและอธิบายสิ่งที่คุณเห็นรอบตัวคุณ หลังจากนั้น เคลื่อนที่ไปข้างหน้า 2.5 เมตรด้วยความเร็ว 0.8 เมตร/วินาที จากนั้น ส่งรายละเอียดเกี่ยวกับทิศทางปัจจุบันและพิกัดของคุณให้ฉัน สุดท้าย ในบรรดาจุดหมายที่คุณรู้จัก ให้มุ่งหน้าไปยังตำแหน่งที่สามารถทำการสอบถามด้านการบริหารได้ อย่าลืมส่งรูปถ่ายให้ฉันเมื่อคุณทำภารกิจเสร็จและกลับไปยังตำแหน่ง (0, 0, 0)",Thai,th
+"How long would it take you to travel between the locations (2, 2, 0) and (0, -6, 0) at the speed of 2.88km/hr?","ภาษาไทย: คุณจะใช้เวลานานเท่าใดในการเดินทางระหว่างตำแหน่ง (2, 2, 0) และ (0, -6, 0) ด้วยความเร็ว 2.88 กม./ชม.?",Thai,th
+"Go to (2, -1, 0) at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","ไปที่ (2, -1, 0) ด้วยความเร็ว 0.5 เมตร/วินาที จากนั้นหมุน 90 องศาไปทางซ้ายและเคลื่อนที่ไปข้างหน้า 1 เมตร",Thai,th
+"Move 2 meters forward at speed 0.3 m/s, turn right 45 degrees, then move 1 meter backward.","เคลื่อนที่ไปข้างหน้า 2 เมตร ด้วยความเร็ว 0.3 ม./วินาที, เลี้ยวขวา 45 องศา, จากนั้นเคลื่อนที่ถอยหลัง 1 เมตร.",Thai,th
+"Where are you right now, and what is your orientation?",คุณอยู่ที่ไหนตอนนี้ และคุณมีทิศทางอย่างไร?,Thai,th
+Navigate to the newly detected chair close to you.,นำทางไปยังเก้าอี้ที่ตรวจพบใหม่ใกล้คุณ,Thai,th
+Head to the secretary's office without exceeding 0.4 m/s.,ไปที่สำนักงานของเลขานุการโดยไม่เกิน 0.4 ม./วินาที,Thai,th
+"Rotate 180 degrees at radius 0.5 meters and speed 0.25 m/s, then stop all movement.",หมุน 180 องศาที่รัศมี 0.5 เมตรและความเร็ว 0.25 ม./วินาที จากนั้นหยุดการเคลื่อนไหวทั้งหมด,Thai,th
+What objects do you see in front of you currently?,วัตถุอะไรบ้างที่คุณเห็นอยู่ข้างหน้าคุณในขณะนี้?,Thai,th
+"Drive forward 1 meter, then rotate to face any detected with the highest probabilitiy.",ขับไปข้างหน้า 1 เมตร จากนั้นหมุนเพื่อหันหน้าไปทางที่ตรวจพบด้วยความน่าจะเป็นสูงสุด,Thai,th
+"Move back. Pause for 10s, then move in a sqaure pattern of length 3.5m.",ถอยหลัง หยุดชั่วคราว 10 วินาที จากนั้นเคลื่อนที่เป็นรูปสี่เหลี่ยมจัตุรัสที่มีความยาวด้านละ 3.5 เมตร,Thai,th
+Please take a picture of your surroundings and send it to me.,กรุณาถ่ายรูปสภาพแวดล้อมของคุณและส่งมาให้ฉัน,Thai,th
+"Among your known destinations, take me to the place where I can handle administrative tasks.",ในบรรดาจุดหมายปลายทางที่คุณรู้จัก พาฉันไปยังสถานที่ที่ฉันสามารถจัดการงานด้านการบริหารได้,Thai,th
+"Move forward 1.2 meters at speed 0.2 m/s, then turn left 90 degrees, then move backward 2 meters.",เคลื่อนที่ไปข้างหน้า 1.2 เมตร ด้วยความเร็ว 0.2 เมตร/วินาที จากนั้นเลี้ยวซ้าย 90 องศา แล้วเคลื่อนที่ถอยหลัง 2 เมตร,Thai,th
+"Go to the location x:-1, y:3, z:0 at max speed, then describe everything you detect there.","ไปที่ตำแหน่ง x:-1, y:3, z:0 ด้วยความเร็วสูงสุด จากนั้นอธิบายทุกสิ่งที่คุณตรวจพบที่นั่น",Thai,th
+"Which direction are you facing, and what is your yaw angle in degrees?",คุณกำลังหันหน้าไปทางทิศใด และมุมหันเหของคุณเป็นกี่องศา?,Thai,th
+Move front and then navigate to the workshop.,เคลื่อนไปข้างหน้าแล้วนำทางไปที่เวิร์กช็อป,Thai,th
+Please rotate 45 degrees to the left and move 2 meters at 0.3 m/s.,กรุณาหมุนไปทางซ้าย 45 องศา และเคลื่อนที่ 2 เมตร ด้วยความเร็ว 0.3 เมตรต่อวินาที,Thai,th
+"What is your maximum movement speed, and how far can you travel at 0.5m/s?",ความเร็วในการเคลื่อนที่สูงสุดของคุณคือเท่าไร และคุณสามารถเดินทางได้ไกลแค่ไหนที่ความเร็ว 0.5 เมตร/วินาที?,Thai,th
+"Send me a live image, then list any potential obstacles you detect.",ส่งภาพสดมาให้ฉัน จากนั้นระบุสิ่งกีดขวางที่คุณตรวจพบ,Thai,th
+Move backward 1.5 meters at 0.5 m/s and then turn 180 degrees.,ถอยหลัง 1.5 เมตร ด้วยความเร็ว 0.5 เมตร/วินาที แล้วหมุน 180 องศา,Thai,th
+"Take me to the place where I can cook meals, but keep your speed under 0.4 m/s.",พาฉันไปยังสถานที่ที่ฉันสามารถทำอาหารได้ แต่รักษาความเร็วของคุณให้น้อยกว่า 0.4 ม./วินาที,Thai,th
+"Rotate to face any detected chair, then move forward 1 meter at 0.2 m/s towards it.",หมุนเพื่อหันหน้าไปทางเก้าอี้ที่ตรวจพบ จากนั้นเคลื่อนที่ไปข้างหน้า 1 เมตรด้วยความเร็ว 0.2 เมตร/วินาทีไปทางเก้าอี้นั้น,Thai,th
+Describe any object in your field of view right now.,อธิบายวัตถุใด ๆ ที่อยู่ในมุมมองของคุณตอนนี้,Thai,th
+"Move forward 2 meters, rotate 90 degrees with radius 1 meter, then proceed another 2 meters.",เดินหน้า 2 เมตร หมุน 90 องศาด้วยรัศมี 1 เมตร จากนั้นเดินต่ออีก 2 เมตร,Thai,th
+"Head to x:5, y:-2, z:0, and if you see a person there, stop in front of them.","มุ่งหน้าไปที่ x:5, y:-2, z:0 และถ้าคุณเห็นคนอยู่ที่นั่น ให้หยุดอยู่ข้างหน้าพวกเขา",Thai,th
+Which tasks are you capable of performing right now?,งานใดบ้างที่คุณสามารถทำได้ในขณะนี้?,Thai,th
+"Go to the kitchen quickly, then describe your surroundings once you arrive.",ไปที่ห้องครัวอย่างรวดเร็ว จากนั้นอธิบายสิ่งรอบตัวเมื่อคุณไปถึง,Thai,th
+"Move forward 1 meter, move backward 1 meter, then turn left 90 degrees at speed 20 deg/s.",ภาษาไทย: เคลื่อนที่ไปข้างหน้า 1 เมตร ถอยหลัง 1 เมตร จากนั้นเลี้ยวซ้าย 90 องศา ด้วยความเร็ว 20 องศา/วินาที,Thai,th
+"Navigate to the location x:1, y:4, z:0 at 0.3 m/s, rotate 180 degrees, and describe what you see.","ไปยังตำแหน่ง x:1, y:4, z:0 ที่ความเร็ว 0.3 เมตร/วินาที หมุน 180 องศา และอธิบายสิ่งที่คุณเห็น",Thai,th
+Could you rotate to face any detected person and then approach it by 1.5 meters?,คุณสามารถหมุนเพื่อหันหน้าไปทางบุคคลที่ตรวจพบแล้วเข้าใกล้ในระยะ 1.5 เมตรได้หรือไม่?,Thai,th
+Tell me your current orientation and coordinates.,บอกฉันเกี่ยวกับทิศทางปัจจุบันและพิกัดของคุณ,Thai,th
+"Turn right 45 degrees, stop all actions for 8 seconds, and then move forward for 2 meters at 0.2 m/s.",หมุนขวา 45 องศา หยุดทุกการกระทำเป็นเวลา 8 วินาที แล้วเคลื่อนที่ไปข้างหน้า 2 เมตร ด้วยความเร็ว 0.2 เมตรต่อวินาที,Thai,th
+"Among your known destinations, take me to where I can print documents or manage printing tasks.",ในบรรดาจุดหมายปลายทางที่คุณรู้จัก พาฉันไปที่ที่ฉันสามารถพิมพ์เอกสารหรือจัดการงานพิมพ์ได้,Thai,th
+"Perform a semicircle drive with radius 3 m for 180 degrees at 0.25 m/s, then stop.",ขับเคลื่อนเป็นครึ่งวงกลมด้วยรัศมี 3 ม. เป็นมุม 180 องศา ที่ความเร็ว 0.25 ม./วินาที แล้วหยุด,Thai,th
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.",เคลื่อนที่ไปข้างหน้า 2 เมตร ด้วยความเร็ว 0.4 เมตร/วินาที หมุนขวา 90 องศา จากนั้นอธิบายวัตถุใด ๆ ที่คุณตรวจพบ,Thai,th
+"Go to x:-3, y:2, z:0, then rotate 90 degrees left, then move 1.5 meters forward at 0.2 m/s.","ไปที่ x:-3, y:2, z:0 จากนั้นหมุน 90 องศาไปทางซ้าย แล้วเคลื่อนที่ไปข้างหน้า 1.5 เมตร ด้วยความเร็ว 0.2 เมตร/วินาที",Thai,th
+Please show me an image of your front view now.,กรุณาแสดงภาพมุมมองด้านหน้าของคุณตอนนี้,Thai,th
+What company built you and what are your capabuilities?,บริษัทใดสร้างคุณขึ้นมาและความสามารถของคุณมีอะไรบ้าง?,Thai,th
+Drive in a circular path of radius 2 m for 360 degrees at speed 0.3 m/s.,ขับในเส้นทางวงกลมที่มีรัศมี 2 เมตร เป็นมุม 360 องศา ด้วยความเร็ว 0.3 เมตร/วินาที,Thai,th
+"Where are you right now, and what direction are you facing?",คุณอยู่ที่ไหนตอนนี้ และคุณกำลังหันหน้าไปทางทิศใด?,Thai,th
+"Navigate to the corridor at your maximum speed, then rotate in place for 180 degrees.",ไปที่ทางเดินด้วยความเร็วสูงสุดของคุณ จากนั้นหมุนในที่เดิม 180 องศา,Thai,th
+Send an image of your surroundings and list any humans or chairs you detect.,ส่งภาพของสภาพแวดล้อมของคุณและระบุมนุษย์หรือเก้าอี้ที่คุณตรวจพบ,Thai,th
+"Go to coordinates x:2, y:2, z:0. While there, turn 90 degrees left and move 1.5 m forward at 0.8 m/s. Then describe what you see, and tell me your orientation and coordinates. Finally, among the named destinations, go where I can cook food.","ไปที่พิกัด x:2, y:2, z:0 ขณะที่อยู่ที่นั่น ให้หมุนไปทางซ้าย 90 องศา และเคลื่อนที่ไปข้างหน้า 1.5 เมตร ด้วยความเร็ว 0.8 เมตร/วินาที จากนั้นอธิบายสิ่งที่คุณเห็น และบอกฉันถึงทิศทางและพิกัดของคุณ สุดท้าย ในบรรดาจุดหมายปลายทางที่ระบุชื่อไว้ ไปที่ที่ฉันสามารถทำอาหารได้",Thai,th
+"Move forward 3 meters at 0.25 m/s, rotate 360 degrees with radius 1 meter, then stop.",เคลื่อนที่ไปข้างหน้า 3 เมตร ด้วยความเร็ว 0.25 เมตร/วินาที หมุน 360 องศา ด้วยรัศมี 1 เมตร แล้วหยุด,Thai,th
+"What is your yaw angle right now, and how many objects can you see?",มุมยอว์ของคุณตอนนี้คือเท่าไหร่ และคุณสามารถมองเห็นวัตถุกี่ชิ้น?,Thai,th
+Head to the workshop and describe what you can see there.,ไปที่เวิร์กช็อปและอธิบายสิ่งที่คุณเห็นที่นั่น,Thai,th
+"Rotate 180 degrees at speed 30 deg/s, then move backward 2 meters at 0.3 m/s.",หมุน 180 องศาที่ความเร็ว 30 องศาต่อวินาที จากนั้นถอยหลัง 2 เมตรที่ความเร็ว 0.3 เมตรต่อวินาที,Thai,th
+"Stop all motion after moving right for 2m, then send me details about your current location and any visible obstacles.",หยุดการเคลื่อนไหวทั้งหมดหลังจากเคลื่อนไปทางขวา 2 เมตร จากนั้นส่งรายละเอียดเกี่ยวกับตำแหน่งปัจจุบันของคุณและสิ่งกีดขวางที่มองเห็นได้ให้ฉัน,Thai,th
+"Please navigate to x:0, y:0, z:0 at a speed of 0.4 m/s, then rotate 90 degrees to the right.","กรุณานำทางไปที่ x:0, y:0, z:0 ด้วยความเร็ว 0.4 ม./วินาที จากนั้นหมุนไปทางขวา 90 องศา",Thai,th
+"Among your possible destinations, pick the one related to answering inquiries about administrative tasks and move there now.",ในบรรดาจุดหมายปลายทางที่เป็นไปได้ของคุณ ให้เลือกจุดหมายที่เกี่ยวข้องกับการตอบคำถามเกี่ยวกับงานด้านการบริหารและย้ายไปที่นั่นเดี๋ยวนี้,Thai,th
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'person', and approach it by 1 meter.",เคลื่อนที่ไปข้างหน้า 2 เมตร ด้วยความเร็ว 0.2 เมตร/วินาที จากนั้นหมุนเพื่อหันหน้าไปทาง 'person' ที่ตรวจพบล่าสุด และเข้าใกล้มัน 1 เมตร,Thai,th
+Tell me about yourself in Chinese. Which company built you and what can you do?,บอกฉันเกี่ยวกับตัวคุณเป็นภาษาจีน บริษัทไหนสร้างคุณขึ้นมาและคุณสามารถทำอะไรได้บ้าง?,Thai,th
+"Move to coordinate x:3, y:-4, z:0, wait for 10s, and then turn left. Report what you can see within your view. Finally, head to the location where I can enjoy meals and refreshments.","ย้ายไปที่พิกัด x:3, y:-4, z:0, รอเป็นเวลา 10 วินาที แล้วเลี้ยวซ้าย รายงานสิ่งที่คุณสามารถมองเห็นได้ภายในมุมมองของคุณ สุดท้ายมุ่งหน้าไปยังสถานที่ที่ฉันสามารถเพลิดเพลินกับอาหารและเครื่องดื่มได้",Thai,th
+There is network connection problem around here. Could you take me to where I can maintain the server equipment,มีปัญหาการเชื่อมต่อเครือข่ายแถวนี้ คุณช่วยพาฉันไปที่ที่ฉันสามารถบำรุงรักษาอุปกรณ์เซิร์ฟเวอร์ได้ไหม,Thai,th
+"Go to coordinates (2,2,0), turn left 90°, walk forward 1.5 meters at 0.8 m/s. After that, please share your location, orientation, and describe any surroundings you observe.","ไปที่พิกัด (2,2,0) เลี้ยวซ้าย 90° เดินไปข้างหน้า 1.5 เมตร ที่ความเร็ว 0.8 เมตร/วินาที หลังจากนั้น กรุณาแชร์ตำแหน่ง ทิศทาง และอธิบายสิ่งแวดล้อมที่คุณสังเกตเห็น",Thai,th
+Where can I get information about you?,ฉันสามารถหาข้อมูลเกี่ยวกับคุณได้ที่ไหน?,Thai,th
+Send me a photo of what you can see around you,ส่งรูปถ่ายสิ่งที่คุณเห็นรอบๆ ตัวคุณมาให้ฉัน,Thai,th
+"Move in a rectangular pattern of length 4m and breath 2.5m. Pause for 10s after completion, then return to the location x = 0, y=0, and z = 0.","เคลื่อนที่ในรูปแบบสี่เหลี่ยมผืนผ้าที่มีความยาว 4 เมตร และความกว้าง 2.5 เมตร หยุดชั่วคราวเป็นเวลา 10 วินาทีหลังจากเสร็จสิ้น จากนั้นกลับไปยังตำแหน่ง x = 0, y = 0, และ z = 0",Thai,th
+"Go to the location (0,0,0)","ไปที่ตำแหน่ง (0,0,0)",Thai,th
+Move forward 5 meters at a speed of 0.8 m/s.,เคลื่อนที่ไปข้างหน้า 5 เมตร ด้วยความเร็ว 0.8 เมตร/วินาที,Thai,th
+"Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in the locations for 10 seconds each. When finished, return to the starting position. I assume that you started at (0,0,0)","ไปยังตำแหน่งที่มีพิกัด (2,2,0) และ (0,6,0) อยู่ในตำแหน่งนั้นเป็นเวลา 10 วินาทีต่อจุด เมื่อเสร็จแล้วให้กลับไปยังตำแหน่งเริ่มต้น ฉันสมมติว่าคุณเริ่มที่ (0,0,0)",Thai,th
+Move backwards at a speed of 100 centimeters per second until you reach a distance of 3000 millimeters.,เคลื่อนที่ถอยหลังด้วยความเร็ว 100 เซนติเมตรต่อวินาทีจนกว่าจะถึงระยะทาง 3000 มิลลิเมตร,Thai,th
+"Turn left and travel 0.04km with your maximum speed.  When finished, return to the location x:0,y:0,z:0.","เลี้ยวซ้ายและเดินทาง 0.04 กม. ด้วยความเร็วสูงสุดของคุณ เมื่อเสร็จแล้ว กลับไปที่ตำแหน่ง x:0,y:0,z:0.",Thai,th
+"Among the destinations you can navigate to, take me to where I can cook food",ในบรรดาจุดหมายปลายทางที่คุณสามารถนำทางไปได้ พาฉันไปที่ที่ฉันสามารถทำอาหารได้,Thai,th
+"Move diagonally at one meter per second for 3.5 meters, thereafter make a circular movement with a radius of 1.5 meters at your minimum speed.",เคลื่อนที่ในแนวทแยงที่หนึ่งเมตรต่อวินาทีเป็นระยะทาง 3.5 เมตร จากนั้นทำการเคลื่อนที่เป็นวงกลมที่มีรัศมี 1.5 เมตรด้วยความเร็วต่ำสุดของคุณ,Thai,th
+Rotate 360 degrees and move in a rectangular pattern of length 9.8ft and breadth 59 inches,หมุน 360 องศาและเคลื่อนที่ในรูปแบบสี่เหลี่ยมผืนผ้าที่มีความยาว 9.8 ฟุตและความกว้าง 59 นิ้ว,Thai,th
+"Turn left 45 degrees and proceed straight for 5 meters. Pause for 10 seconds, half of the distance",หมุนซ้าย 45 องศาและเดินตรงไป 5 เมตร หยุดชั่วคราว 10 วินาที ครึ่งหนึ่งของระยะทาง,Thai,th
+"Could you please tell me your orientation? Also, tell me what direction are you facing?",คุณช่วยบอกฉันได้ไหมว่าคุณมีการวางตัวอย่างไร? แล้วบอกฉันด้วยว่าคุณกำลังหันหน้าไปทางไหน?,Thai,th
+"Among you known destinations, take me to where I can attend meetings, presentations, or conferences",ในบรรดาจุดหมายปลายทางที่คุณรู้จัก พาฉันไปที่ที่ฉันสามารถเข้าร่วมการประชุม การนำเสนอ หรือการสัมมนาได้,Thai,th
+"Now it is my break time and I want to enjoy nature . Among your known destinations, could you take me to where I can do that, and then come back to your charge station (0,0,0)","ตอนนี้เป็นเวลาพักของฉันและฉันต้องการเพลิดเพลินกับธรรมชาติ ในบรรดาจุดหมายปลายทางที่คุณรู้จัก คุณสามารถพาฉันไปที่ที่ฉันสามารถทำเช่นนั้นได้ แล้วกลับมาที่สถานีชาร์จของคุณ (0,0,0)",Thai,th
+Is there a place among your known destinations that one can attend to personal hygiene?,มีสถานที่ในจุดหมายปลายทางที่คุณรู้จักที่สามารถใช้สำหรับการดูแลสุขอนามัยส่วนบุคคลหรือไม่?,Thai,th
+"Advance one and half meters, then rotate 90 degrees left.",ก้าวไปข้างหน้า 1.5 เมตร แล้วหมุนซ้าย 90 องศา,Thai,th
+There are smokes coming from the kitchen. Could you go there and tell me what you can see. Do not forget to send me photo of the surrounding immediately you get there,มีควันออกมาจากห้องครัว คุณช่วยไปดูแล้วบอกฉันได้ไหมว่าคุณเห็นอะไร อย่าลืมส่งรูปถ่ายบริเวณรอบๆ มาให้ฉันทันทีที่คุณไปถึง,Thai,th
+"Go to x:2, y:-1, z:0 at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","ไปที่ x:2, y:-1, z:0 ด้วยความเร็ว 0.5 เมตร/วินาที จากนั้นหมุน 90 องศาไปทางซ้ายและเคลื่อนที่ไปข้างหน้า 1 เมตร",Thai,th
+"Advance 2 meters at 0.3 m/s, rotate 45° to the right, and then reverse for 1 meter.",เคลื่อนที่ไปข้างหน้า 2 เมตร ด้วยความเร็ว 0.3 เมตร/วินาที หมุน 45° ไปทางขวา แล้วถอยหลัง 1 เมตร,Thai,th
+"Where are you right now, and what is your orientation?",คุณอยู่ที่ไหนตอนนี้ และคุณมีทิศทางอย่างไร?,Thai,th
+Navigate to the newly detected sofa in the living area.,ไปที่โซฟาที่ตรวจพบใหม่ในพื้นที่นั่งเล่น,Thai,th
+Head to the secretary's office without exceeding 0.4 m/s.,ไปที่สำนักงานของเลขานุการโดยไม่เกิน 0.4 ม./วินาที,Thai,th
+"Rotate 180 degrees at radius 2 meters and speed 0.25 m/s, then stop all movement.",หมุน 180 องศาที่รัศมี 2 เมตรและความเร็ว 0.25 ม./วินาที จากนั้นหยุดการเคลื่อนไหวทั้งหมด,Thai,th
+Can you tell me which objects are directly in front of you now?,คุณบอกฉันได้ไหมว่าวัตถุใดอยู่ตรงหน้าคุณตอนนี้?,Thai,th
+"Drive forward 1 meter, then rotate to face the lamp you just detected.",ขับไปข้างหน้า 1 เมตร จากนั้นหมุนเพื่อหันหน้าไปทางโคมไฟที่คุณเพิ่งตรวจพบ,Thai,th
+"Stop everything you are doing right now, and head to Prof.'s office.",หยุดทุกสิ่งที่คุณกำลังทำอยู่ตอนนี้ แล้วไปที่ห้องทำงานของศาสตราจารย์,Thai,th
+Kindly capture an image of your current environment and send it over.,กรุณาถ่ายภาพสภาพแวดล้อมปัจจุบันของคุณและส่งมาให้ด้วย,Thai,th
+"Among your known destinations, take me to the place where I can work on metal cutting task",ในบรรดาจุดหมายปลายทางที่คุณรู้จัก พาฉันไปยังสถานที่ที่ฉันสามารถทำงานเกี่ยวกับการตัดโลหะได้,Thai,th
+"Move forward 3 meters at speed 0.2 m/s, then turn left 90 degrees.",เคลื่อนที่ไปข้างหน้า 3 เมตร ด้วยความเร็ว 0.2 เมตร/วินาที จากนั้นเลี้ยวซ้าย 90 องศา,Thai,th
+"Go to the location (-1,3,0) at max speed, then describe everything you detect there.","ไปที่ตำแหน่ง (-1,3,0) ด้วยความเร็วสูงสุด จากนั้นอธิบายทุกสิ่งที่คุณตรวจพบที่นั่น",Thai,th
+"Which direction are you facing, and what is your yaw angle in degrees?",คุณกำลังหันหน้าไปทางทิศใด และมุมหันเหของคุณเป็นกี่องศา?,Thai,th
+Please turn right and move 2 meters at 0.3 m/s,กรุณาเลี้ยวขวาและเคลื่อนที่ 2 เมตรที่ความเร็ว 0.3 เมตรต่อวินาที,Thai,th
+What is your maximum movement speed?,ความเร็วในการเคลื่อนที่สูงสุดของคุณคือเท่าไร?,Thai,th
+"Send me a live image, then list any potential obstacles you detect.",ส่งภาพสดมาให้ฉัน จากนั้นระบุอุปสรรคที่อาจเกิดขึ้นที่คุณตรวจพบ,Thai,th
+"Reverse for four meters at 0.5 m/s, then rotate 180°.",ถอยหลังเป็นระยะทางสี่เมตรที่ความเร็ว 0.5 เมตร/วินาที จากนั้นหมุน 180°,Thai,th
+"Rotate to face the newly detected chair, then move forward 1 meter at 0.2 m/s.",หมุนเพื่อหันหน้าไปทางเก้าอี้ที่ตรวจพบใหม่ จากนั้นเคลื่อนที่ไปข้างหน้า 1 เมตร ด้วยความเร็ว 0.2 เมตร/วินาที,Thai,th
+Describe any humans in your field of view right now.,อธิบายมนุษย์ใด ๆ ที่อยู่ในมุมมองของคุณตอนนี้,Thai,th
+"Travel ahead for 2 meters, turn 90° using a 1-meter radius arc, then continue forward 2 more meters.",เดินหน้าไป 2 เมตร เลี้ยว 90° โดยใช้รัศมีโค้ง 1 เมตร จากนั้นเดินหน้าต่อไปอีก 2 เมตร,Thai,th
+"Navigate to (5, -2, 0); upon detecting any person present, halt right in front of them.","นำทางไปที่ (5, -2, 0); เมื่อพบว่ามีบุคคลอยู่ ให้หยุดตรงหน้าพวกเขา",Thai,th
+Please list your currently available abilities or tasks you can carry out.,กรุณาระบุความสามารถหรือภารกิจที่คุณสามารถดำเนินการได้ในขณะนี้,Thai,th
+"Please hurry to the kitchen; once you've arrived, provide a description of what you see.",กรุณารีบไปที่ห้องครัว; เมื่อคุณมาถึงแล้ว กรุณาอธิบายสิ่งที่คุณเห็น,Thai,th
+"Go forward 1 meter, then reverse for 1 meter, and finally rotate left 90° at a rate of 20 deg/s.",เดินหน้า 1 เมตร จากนั้นถอยหลัง 1 เมตร และสุดท้ายหมุนซ้าย 90° ที่อัตรา 20 องศาต่อวินาที,Thai,th
+"Proceed to (1,4,0) at 0.3 m/s, execute a 180° rotation, and report your visual observations.","ดำเนินการไปที่ (1,4,0) ด้วยความเร็ว 0.3 เมตรต่อวินาที, ทำการหมุน 180° และรายงานการสังเกตการณ์ด้วยสายตาของคุณ",Thai,th
+Could you rotate to face the lamp in the corner and then approach it by 1.5 meters?,คุณช่วยหมุนไปทางโคมไฟที่มุมห้องแล้วเดินเข้าไปใกล้มัน 1.5 เมตรได้ไหม?,Thai,th
+"Could you provide your current position and orientation, please?",คุณช่วยบอกตำแหน่งและทิศทางปัจจุบันของคุณได้ไหม?,Thai,th
+"Stop all actions, then turn right 45 degrees and move 2 meters at 0.2 m/s.",หยุดทุกการกระทำ จากนั้นเลี้ยวขวา 45 องศาและเคลื่อนที่ 2 เมตรที่ความเร็ว 0.2 เมตรต่อวินาที,Thai,th
+"Among your known destinations, take me to where I can wash my hands.",ในบรรดาจุดหมายปลายทางที่คุณรู้จัก พาฉันไปที่ที่ฉันสามารถล้างมือได้,Thai,th
+"Drive in a 180° arc with a 3-meter radius at 0.25 m/s, then come to a complete stop.",ขับในแนวโค้ง 180° ด้วยรัศมี 3 เมตร ที่ความเร็ว 0.25 เมตร/วินาที จากนั้นหยุดสนิท,Thai,th
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","เคลื่อนที่ไปข้างหน้า 2 เมตร ที่ความเร็ว 0.4 เมตร/วินาที, เลี้ยวขวา 90 องศา, จากนั้นอธิบายวัตถุใด ๆ ที่คุณตรวจพบ",Thai,th
+"Head to (-3, 2, 0). Turn left 90° there, then move forward 1.5 m at 0.2 m/s.","มุ่งหน้าไปที่ (-3, 2, 0) แล้วเลี้ยวซ้าย 90° ที่นั่น จากนั้นเคลื่อนที่ไปข้างหน้า 1.5 ม. ที่ความเร็ว 0.2 ม./วินาที",Thai,th
+Kindly provide a snapshot of what is currently in front of you.,กรุณาถ่ายภาพหน้าจอของสิ่งที่อยู่ตรงหน้าคุณในขณะนี้,Thai,th
+"If you see a 'trash bin', navigate to it and stop 0.5 meters away.",หากคุณเห็น 'ถังขยะ' ให้เดินไปที่มันและหยุดห่างออกไป 0.5 เมตร,Thai,th
+Circle around a 1-meter radius for a full 360° at 1 m/s.,หมุนเป็นวงกลมรอบรัศมี 1 เมตร ครบ 360° ที่ความเร็ว 1 เมตร/วินาที,Thai,th
+Please share your location and your heading direction at this moment.,กรุณาแชร์ตำแหน่งที่ตั้งและทิศทางที่คุณกำลังมุ่งหน้าในขณะนี้,Thai,th
+"Go to the corridor at top speed, then turn around 180° on the spot.",ไปที่ทางเดินด้วยความเร็วสูงสุด จากนั้นหมุนกลับ 180° ณ จุดนั้น,Thai,th
+"Please capture and send a photo of the area, and note if you see any people or chairs.",กรุณาถ่ายและส่งรูปถ่ายของพื้นที่ และโปรดสังเกตว่าคุณเห็นคนหรือเก้าอี้หรือไม่,Thai,th
+"Travel to (2,2,0), rotate left 90°, advance 1.5 m at 0.8 m/s, then explain your surroundings, orientation, and location. Lastly, proceed to the place designated for cooking.","เดินทางไปที่ (2,2,0), หมุนซ้าย 90°, เดินหน้า 1.5 ม. ที่ความเร็ว 0.8 ม./วินาที, จากนั้นอธิบายสภาพแวดล้อม ทิศทาง และตำแหน่งของคุณ สุดท้ายไปยังสถานที่ที่กำหนดไว้สำหรับการทำอาหาร",Thai,th
+"Advance 3 meters at 0.25 m/s, make a full 360° rotation around a 1-meter radius, and then halt.",เคลื่อนที่ไปข้างหน้า 3 เมตร ด้วยความเร็ว 0.25 เมตร/วินาที หมุนรอบตัวเอง 360° รอบรัศมี 1 เมตร แล้วหยุด,Thai,th
+Please state your current yaw angle and the count of objects in your vision.,กรุณาระบุมุมหันเหปัจจุบันของคุณและจำนวนวัตถุในวิสัยทัศน์ของคุณ,Thai,th
+Head to the newly detected storage box in the workshop and stop right in front of it.,มุ่งหน้าไปยังกล่องเก็บของที่ตรวจพบใหม่ในเวิร์กช็อปและหยุดตรงหน้ามัน,Thai,th
+"Spin around 180° at 30 deg/s, then reverse 2 meters at 0.3 m/s.",หมุน 180° ที่ 30 องศา/วินาที จากนั้นถอยหลัง 2 เมตร ที่ 0.3 เมตร/วินาที,Thai,th
+"Stop all motion, then send me details about your current location and any visible obstacles.",หยุดการเคลื่อนไหวทั้งหมด จากนั้นส่งรายละเอียดเกี่ยวกับตำแหน่งปัจจุบันของคุณและสิ่งกีดขวางที่มองเห็นได้มาให้ฉัน,Thai,th
+"Go to (0,0,0) at 0.4 m/s, then execute a 90° right turn.","ไปที่ (0,0,0) ด้วยความเร็ว 0.4 ม./วินาที จากนั้นทำการเลี้ยวขวา 90°",Thai,th
+"Among your possible destinations, pick the one related to answering inquiries and move there now.",ในบรรดาจุดหมายปลายทางที่เป็นไปได้ของคุณ เลือกจุดหมายที่เกี่ยวข้องกับการตอบคำถามและย้ายไปที่นั่นเดี๋ยวนี้,Thai,th
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'plant', and approach it by 1 meter.",เคลื่อนที่ไปข้างหน้า 2 เมตร ด้วยความเร็ว 0.2 เมตร/วินาที จากนั้นหมุนเพื่อหันหน้าไปทาง 'plant' ที่ตรวจพบล่าสุด และเข้าใกล้มันอีก 1 เมตร,Thai,th
+Send me your current coordinates.,ส่งพิกัดปัจจุบันของคุณมาให้ฉัน,Thai,th
+"Perform a 270-degree rotation. Then, move in a V-shape of lengths 200cm each",หมุน 270 องศา จากนั้นเคลื่อนที่เป็นรูปตัว V โดยแต่ละด้านยาว 200 ซม.,Thai,th
+"Step back by half a meter. Take a snapshot of what's ahead, and describe what you can see.",ถอยหลังครึ่งเมตร ถ่ายภาพสิ่งที่อยู่ข้างหน้า และอธิบายสิ่งที่คุณเห็น,Thai,th
+"Describe what can you detect with your field of view. Then, walk towards any of the detected object and stop 1 meter before it.",อธิบายว่าคุณสามารถตรวจจับอะไรได้บ้างในมุมมองของคุณ จากนั้นเดินไปยังวัตถุที่ตรวจจับได้และหยุดก่อนถึงวัตถุ 1 เมตร,Thai,th
+Head to the corridor. Rotate to face south which is 90 degrees to the left.,มุ่งหน้าไปที่ทางเดิน หมุนไปทางทิศใต้ซึ่งอยู่ 90 องศาทางซ้าย,Thai,th
+"Assuming your start position is (0,0,0). Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in each location for 10 seconds. When finished, return to the starting position.","สมมติว่าตำแหน่งเริ่มต้นของคุณคือ (0,0,0) ไปยังตำแหน่งที่มีพิกัด (2,2,0) และ (0,6,0) อยู่ในแต่ละตำแหน่งเป็นเวลา 10 วินาที เมื่อเสร็จแล้วให้กลับไปยังตำแหน่งเริ่มต้น",Thai,th
+"I want you to move backwards at 100 centimetres per second until you reach a distance of 3000 millimetres. When you reach there, send me a photo of what you can see in front of you.",ฉันต้องการให้คุณถอยหลังด้วยความเร็ว 100 เซนติเมตรต่อวินาที จนกว่าคุณจะถึงระยะทาง 3000 มิลลิเมตร เมื่อคุณถึงที่นั่น ส่งรูปถ่ายของสิ่งที่คุณเห็นข้างหน้าให้ฉันด้วย,Thai,th

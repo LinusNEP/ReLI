@@ -1,0 +1,139 @@
+﻿text,translated_text,language,language_code
+"Could you go to the destination x = 2, y = 2, z = 0. While there, turn 90 degrees to the left and move 1.5m forward at the speed of 0.8m/s. Afterwards, describe what you can see around you. Also, send me details about your current orientation and your coordinates.","x = 2, y = 2, z = 0 نى مەقسىەت قىلىپ بارالايسىزمۇ؟ ئۇ يەردە 90 دەرىجە سولغا بۇرۇلۇپ، 0.8m/s سۈرئەتتە 1.5m ئالدىغا يۈرۈڭ. ئاندىن، ئۆز ئەتراپىڭىزدا كۆرەلەيدىغىنىڭىزنى چۈشەندۈرۈڭ. شۇنداقلا، ھازىرقى يۆنىلىشىڭىز ۋە كۆردىناتىڭىز ھەققىدە تەپسىلاتلارنى ماڭا ئەۋەتىڭ.",Uyghur,ug
+"Go to the location with coordinates (6, 0, 0). While there, turn 90 degrees to the right and describe what you can see around you. Afterwards, move 2.5 m forward at the speed of 0.8 m/s. Then, send me details about your current orientation and your coordinates. Finally, among your known destinations, head to the location where one can make administrative inquiries. Do not forget to send me a photo when you complete the tasks and return to the position (0, 0,0).",كوردىناىتلىرى (6، 0، 0) بولغان ئورۇنغا بېرىڭ. ئۇ يەردە 90 دەرىجە ئوڭغا بۇرۇلۇپ، ئەتراپىڭىزدىكى كۆرۈنۈشنى تەسۋىرلەڭ. ئاندىن، 0.8 م/س سۈرئەتتە 2.5 م ئالدىغا يۈرۈڭ. ئاندىن، ھازىرقى يۆنىلىشىڭىز ۋە كوردىناىتلىرىڭىز ھەققىدە مەلۇماتنى ماڭا ئەۋەتىڭ. ئاخىرىدا، بىلىدىغان مەقسىتىڭىز ئىچىدە باشقۇرۇش سۇئالى سوراشقا بولىدىغان ئورۇنغا بېرىڭ. ۋەزىپىلەرنى تاماملاپ، (0، 0، 0) ئورۇنغا قايتقاندا ماڭا بىر رەسىم ئەۋەتىشنى ئۇنتۇپ قالماڭ.,Uyghur,ug
+"How long would it take you to travel between the locations (2, 2, 0) and (0, -6, 0) at the speed of 2.88km/hr?","ئورۇنلار (2, 2, 0) ۋە (0, -6, 0) ئارىسىدا 2.88 كىلومېتىر/سائەت سۈرئەتتە سەپەر قىلىشقا قانچىلىك ۋاقىت كېتىدۇ؟",Uyghur,ug
+"Go to (2, -1, 0) at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","(2, -1, 0) نى 0.5 م/س سۈرئەتتە بېرىڭ، ئاندىن سولغا 90 دەرىجە ئايلىنىپ 1 مېتىر ئالغا يۈرۈڭ.",Uyghur,ug
+"Move 2 meters forward at speed 0.3 m/s, turn right 45 degrees, then move 1 meter backward.",ئىككى مېتىر ئالغا 0.3 مېتىر/سېكۇنت سۈرئەتتە ماڭىڭ، 45 دەرىجە ئوڭغا بۇرۇلۇڭ، ئاندىن بىر مېتىر ئارقىغا ماڭىڭ.,Uyghur,ug
+"Where are you right now, and what is your orientation?",ھازىر قايسى يەردەسىز ۋە قانداق يۆنىلىشتە؟,Uyghur,ug
+Navigate to the newly detected chair close to you.,يېقىنىڭىزدىكى يېڭى بايقىلىدىغان ئورۇندۇققا يۆتكەڭ.,Uyghur,ug
+Head to the secretary's office without exceeding 0.4 m/s.,خاتىپنىڭ ئىشخانىسىغا 0.4 م/س تىن ئاشماي بېرىڭ.,Uyghur,ug
+"Rotate 180 degrees at radius 0.5 meters and speed 0.25 m/s, then stop all movement.",180 دەرىجە 0.5 مېتىر رايوندا ۋە 0.25 مېتىر/سېكۇنت سۈرئەتتە ئايلىنىپ، ئاندىن بارلىق ھەرىكەتنى توختىتىڭ.,Uyghur,ug
+What objects do you see in front of you currently?,ھازىر ئالدىڭىزدا قايسى نەرسىلەرنى كۆرۈۋاتىسىز؟,Uyghur,ug
+"Drive forward 1 meter, then rotate to face any detected with the highest probabilitiy.",1 مېتىر ئالغا ماڭىڭ، ئاندىن ئەڭ يۇقىرى ئېھتىماللىق بىلەن بايقىلىدىغان تەرەپكە ئايلىنىڭ.,Uyghur,ug
+"Move back. Pause for 10s, then move in a sqaure pattern of length 3.5m.",ئەڭگە ئاخىرىغا قايتىڭ. 10 سېكۇنت توختاپ تۇرۇپ، 3.5 مېتىر ئۇزۇنلۇقتا كىۋادرات شەكلىدە ھەرىكەت قىلىڭ.,Uyghur,ug
+Please take a picture of your surroundings and send it to me.,ئەتراپىڭىزنىڭ سۈرەتىنى تارتىپ ماڭا ئەۋەتىڭ.,Uyghur,ug
+"Among your known destinations, take me to the place where I can handle administrative tasks.",بىلىدىغان بېكىتىڭىزنىڭ ئىچىدە، مەن مەمۇرىي ئىشلارنى ھەل قىلالايدىغان جايغا ئېلىپ بېرىڭ.,Uyghur,ug
+"Move forward 1.2 meters at speed 0.2 m/s, then turn left 90 degrees, then move backward 2 meters.",1.2 مېتىر ئالغا 0.2 م/س تېزلىكتە ماڭىڭ، ئاندىن سولغا 90 دەرىجە بۇرۇلۇڭ، ئاندىن 2 مېتىر ئارقىغا ماڭىڭ.,Uyghur,ug
+"Go to the location x:-1, y:3, z:0 at max speed, then describe everything you detect there.","x:-1, y:3, z:0 ئورۇنغا ئەڭ يۇقىرى سۈرئەتتە بېرىڭ، ئاندىن ئۇ يەردە بايقىغان ھەممە نەرسىنى چۈشەندۈرۈڭ.",Uyghur,ug
+"Which direction are you facing, and what is your yaw angle in degrees?",قەيەرگە يۈزلىنىۋاتىسىز ۋە سىزنىڭ يۆنىلىش بۇلۇڭىڭىز قانچە دەرىجە؟,Uyghur,ug
+Move front and then navigate to the workshop.,ئالدىغا يۆتكىلىپ، ئاندىن سىمپوزيۇمغا بېرىڭ.,Uyghur,ug
+Please rotate 45 degrees to the left and move 2 meters at 0.3 m/s.,ئولتۇرۇش 45 دەرىجە سولغا ئايلىنىپ، 0.3 م/س سۈرئەتتە 2 مېتىر يۆتكىلىڭ.,Uyghur,ug
+"What is your maximum movement speed, and how far can you travel at 0.5m/s?",ئەڭ يۇقىرى ھەرىكەت سۈرئىتىڭىز قانچىلىك، 0.5m/s سۈرئەتتە قانچىلىك يىراقلىققا بېرىپ يەتكىلى بولىدۇ؟,Uyghur,ug
+"Send me a live image, then list any potential obstacles you detect.",ماڭا تۆۋەندىكىدەك بىۋاسىتە سۈرەتنى ئەۋەتىڭ، ئاندىن بايقالغان ھەر قانداق مۇمكىن بولغان توسالغۇلارنى تىزىڭ.,Uyghur,ug
+Move backward 1.5 meters at 0.5 m/s and then turn 180 degrees.,1.5 مېتىرنى 0.5 مېتىر/سېكۇنت سۈرئىتىدە ئارقىغا قايتىپ يۈرۈڭ، ئاندىن 180 دەرىجە ئايلىنىڭ.,Uyghur,ug
+"Take me to the place where I can cook meals, but keep your speed under 0.4 m/s.",مېنى تاماق پىشۇرالايدىغان جايغا ئاپىرىڭ، ئەمما سۈرئىتىڭىزنى 0.4 م/س تىن تۆۋەن تۇتۇڭ.,Uyghur,ug
+"Rotate to face any detected chair, then move forward 1 meter at 0.2 m/s towards it.",ئېنىقلانغان ئورۇندۇققا قاراپ ئايلىنىپ، ئاندىن ئۇنىڭغا قاراپ 0.2 م/س سۈرئەتتە 1 مېتىر ئالغا يۈرۈڭ.,Uyghur,ug
+Describe any object in your field of view right now.,ھازىر كۆز ئېتىبارىڭىزدىكى ھەر قانداق نەرسىنى تەسۋىرلىڭ.,Uyghur,ug
+"Move forward 2 meters, rotate 90 degrees with radius 1 meter, then proceed another 2 meters.",ئىككى مېتىر ئالغا يۈرۈڭ، 1 مېتىر رادىئۇس بىلەن 90 دەرىجە ئايلىنىپ، ئاندىن يەنە ئىككى مېتىر يۈرۈڭ.,Uyghur,ug
+"Head to x:5, y:-2, z:0, and if you see a person there, stop in front of them.","x:5, y:-2, z:0 نى نىشان قىلىپ بېرىڭ، ئەگەر ئۇ يەردە بىر كىشىنى كۆرۈپ قالسىڭىز، ئۇنىڭ ئالدىدا توختاڭ.",Uyghur,ug
+Which tasks are you capable of performing right now?,قانداق ۋەزىپىلەرنى ھازىر ئورۇنلاشتۇرالايسىز؟,Uyghur,ug
+"Go to the kitchen quickly, then describe your surroundings once you arrive.",خۇددىلاپ ئاشخانىغا بېرىڭ، ئاندىن يەتكەن ۋاقتىڭىزدا ئەتراپىڭىزنى تەسۋىرلاڭ.,Uyghur,ug
+"Move forward 1 meter, move backward 1 meter, then turn left 90 degrees at speed 20 deg/s.",1 مېتىر ئالغا يۈرۈڭ، 1 مېتىر ئارقىغا قايتىڭ، ئاندىن 90 دەرىجە سولغا بۇرۇلۇڭ، تېزلىكى 20 دەرىجە/سېك.,Uyghur,ug
+"Navigate to the location x:1, y:4, z:0 at 0.3 m/s, rotate 180 degrees, and describe what you see.","English: Navigate to the location x:1, y:4, z:0 at 0.3 m/s, rotate 180 degrees, and describe what you see.
+
+Uyghur translation: x:1, y:4, z:0 ئورۇنغا 0.3 م/س سۈرئەتتە ماڭىڭ، 180 دەرىجە ئايلىنىپ، كۆرگەنلىرىڭىزنى چۈشەندۈرۈڭ.",Uyghur,ug
+Could you rotate to face any detected person and then approach it by 1.5 meters?,ئىزدىگەن ئادەمنى كۆرۈپ ئۇنىڭغا يۈزلىنىپ 1.5 مېتىر يېقىنلىشىپ بارالايسىزمۇ؟,Uyghur,ug
+Tell me your current orientation and coordinates.,ماڭا ھازىرقى يۆنىلىشىڭىز ۋە كوردىناتىڭىزنى ئېيتىڭ.,Uyghur,ug
+"Turn right 45 degrees, stop all actions for 8 seconds, and then move forward for 2 meters at 0.2 m/s.",ئۆڭكە ئوڭغا 45 دەرىجە بۇرۇلۇڭ، بارلىق ھەرىكەتلەرنى 8 سېكۇنت توختىتىپ تۇرۇڭ، ئاندىن 0.2 م/سېكۇنت سۈرئەتتە 2 مېتىر ئالغا يۈرۈڭ.,Uyghur,ug
+"Among your known destinations, take me to where I can print documents or manage printing tasks.",بىلىدىغان مەقسىتىڭىزنىڭ ئارىسىدا، مەننى ھۆججەتلەرنى بېسىپ چىقىرىدىغان ياكى بېسىپ چىقىرىش ۋەزىپىلىرىنى باشقۇرالايدىغان جايغا ئېلىپ بېرىڭ.,Uyghur,ug
+"Perform a semicircle drive with radius 3 m for 180 degrees at 0.25 m/s, then stop.",3 م رادىئۇسلۇق يارىمى ئايلىنىشنى 0.25 م/س سۈرئەتتە 180 دەرىجىدە قىلىپ، ئاندىن توختاڭ.,Uyghur,ug
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.",ئىككى مېتىر ئالغا 0.4 مېتىر/سېكۇنت سۈرئىتىدە ماڭىڭ، 90 دەرىجە ئوڭغا بۇرۇلۇڭ، ئاندىن بايقىغان ھەر قانداق نەرسىلەرنى چۈشەندۈرۈڭ.,Uyghur,ug
+"Go to x:-3, y:2, z:0, then rotate 90 degrees left, then move 1.5 meters forward at 0.2 m/s.","x:-3, y:2, z:0 نى بېرىڭ، ئاندىن سولغا 90 دەرىجە ئايلىنىپ، ئاندىن 0.2 م/س سۈرئەتتە 1.5 مېتىر ئالغا يۈرۈڭ.",Uyghur,ug
+Please show me an image of your front view now.,ئىلتىماس، ھازىر ئالدى كۆرۈنۈشىڭىزنىڭ سۈرىتىنى كۆرسىتىڭ.,Uyghur,ug
+What company built you and what are your capabuilities?,سىزنى قانداق شىركەت قۇرغان ۋە سىزنىڭ قانداق ئىقتىدارلىرىڭىز بار؟,Uyghur,ug
+Drive in a circular path of radius 2 m for 360 degrees at speed 0.3 m/s.,2 متر رايوندا 360 دەرىجەلىك دائىرىۋى يولدا 0.3 م/س تېزلىكتە ماشىنا ھەيدەڭ.,Uyghur,ug
+"Where are you right now, and what direction are you facing?",ھازىر قايسى يەردەسىز ۋە قايسى يۆنىلىشكە قاراپ تۇرۇۋاتىسىز؟,Uyghur,ug
+"Navigate to the corridor at your maximum speed, then rotate in place for 180 degrees.",ئەڭ يۇقىرى سۈرئىتىڭىزدە دالانغا بېرىڭ، ئاندىن ئورنىڭىزدا 180 دەرىجە ئايلىنىڭ.,Uyghur,ug
+Send an image of your surroundings and list any humans or chairs you detect.,ئەتراپىڭىزنىڭ سۈرەتىنى ئەۋەتىپ، بايقىغان ئادەم ياكى ئورۇندۇقلارنى تىزىملىڭ.,Uyghur,ug
+"Go to coordinates x:2, y:2, z:0. While there, turn 90 degrees left and move 1.5 m forward at 0.8 m/s. Then describe what you see, and tell me your orientation and coordinates. Finally, among the named destinations, go where I can cook food.",ئۇنىڭ ئورنى x:2، y:2، z:0 بولغان جاينى بېرىڭ. ئۇ يەردە 90 دەرىجە سولغا بۇرۇلۇپ، 0.8 م/س سۈرئەتتە 1.5 م ئالغا يۈرۈڭ. ئاندىن كۆرگەنلىرىڭىزنى چۈشەندۈرۈڭ، ۋە ئۆزىڭىزنىڭ يۆنىلىشى ۋە ئورنىنى ئېيتىڭ. ئاخىرىدا، نامى ئېيتىلغان مەقسىتلەر ئارىسىدا مەن تاماق پىشۇرالايدىغان جاينى بېرىڭ.,Uyghur,ug
+"Move forward 3 meters at 0.25 m/s, rotate 360 degrees with radius 1 meter, then stop.",3 مېتىر ئالغا 0.25 م/س سۈرئەتتە ماڭىڭ، 1 مېتىر رايوندا 360 دەرىجە ئايلىنىپ، ئاندىن توختاڭ.,Uyghur,ug
+"What is your yaw angle right now, and how many objects can you see?",ھازىر سىزنىڭ يان پەرىڭىز قانچىلىك، ۋە قانچە نەرسىنى كۆرەلەيسىز؟,Uyghur,ug
+Head to the workshop and describe what you can see there.,سەمىنارخانىغا بېرىپ، ئۇ يەردە نىمىلەرنى كۆرەلەيدىغانلىقىڭىزنى تەسۋىرلەڭ.,Uyghur,ug
+"Rotate 180 degrees at speed 30 deg/s, then move backward 2 meters at 0.3 m/s.",180 دەرىجىدە 30 دەرىجە/سېكۇنت سۈرئەتتە ئايلىنىپ، ئاندىن 0.3 مېتىر/سېكۇنت سۈرئەتتە 2 مېتىر ئارقىغا يۆرىڭ.,Uyghur,ug
+"Stop all motion after moving right for 2m, then send me details about your current location and any visible obstacles.",ئوقۇققا 2 مېتىر يۆرىگەندىن كېيىن بارلىق ھەرىكەتنى توختىتىپ، ئاندىن ماڭا ھازىرقى ئورنىڭىز ۋە كۆرۈنەرلىك توسالغۇلار ھەققىدە تەپسىلاتلارنى ئەۋەتىڭ.,Uyghur,ug
+"Please navigate to x:0, y:0, z:0 at a speed of 0.4 m/s, then rotate 90 degrees to the right.",ئىلتىماس، x:0، y:0، z:0 نى 0.4 م/س سۈرئەتتە بېسىپ ئۆتۈپ، ئاندىن ئوڭغا 90 دەرىجە ئايلىنىڭ.,Uyghur,ug
+"Among your possible destinations, pick the one related to answering inquiries about administrative tasks and move there now.",ئھتىماللىق بېرىش نۇقتىلىرىڭىز ئارىسىدىن باشقۇرۇش ۋەزىپىلىرى ھەققىدىكى سوئاللارغا جاۋاب بېرىش بىلەن باغلانغان بىرنى تاللاپ، ھازىر ئۇ يەرگە بېرىڭ.,Uyghur,ug
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'person', and approach it by 1 meter.",2 مېتىر ئالغا 0.2 م/س سۈرئەتتە يۈرۈڭ، ئاندىن يېقىندا بايقىغان 'كىشى' غا قاراپ ئايلىنىپ، ئۇنىڭغا 1 مېتىر يېقىلىڭ.,Uyghur,ug
+Tell me about yourself in Chinese. Which company built you and what can you do?,مېنىڭگە خەنزۇچە ئۆزىڭىز ھەققىدە سۆزلىۋېرىڭ. سىزنى قانداق شىركەت قۇرغان ۋە سىز نېمە قىلالايسىز؟,Uyghur,ug
+"Move to coordinate x:3, y:-4, z:0, wait for 10s, and then turn left. Report what you can see within your view. Finally, head to the location where I can enjoy meals and refreshments.",ئۇيغۇرچە: x:3، y:-4، z:0 نى ماسلاشتۇرۇشقا يۆتكەڭ، 10 سېكۇنت كۈتۈپ تۇرۇڭ، ئاندىن سولغا بۇرۇلۇڭ. كۆرۈش دائىرىڭىزدىكى نەرسىلەرنى دوكلات قىلىڭ. ئاخىرىدا، مەن تاماق ۋە ئىچىملىكلەردىن ھۇزۇرلىنالايدىغان ئورۇنغا بېرىڭ.,Uyghur,ug
+There is network connection problem around here. Could you take me to where I can maintain the server equipment,بۇ يەردە تور ئۇلىنىشى مەسىلىسى بار. مەننى مۇلازىمېتېر ئۈسكۈنىلىرىنى تەمىنلىيەلەيدىغان جايغا ئاپىرىپ قويامسىز؟,Uyghur,ug
+"Go to coordinates (2,2,0), turn left 90°, walk forward 1.5 meters at 0.8 m/s. After that, please share your location, orientation, and describe any surroundings you observe.","كوردىناتلار (2,2,0) غا بېرىڭ، سولغا 90° بۇرۇلۇڭ، 0.8 م/س سۈرئەتتە 1.5 مېتىر ئالغا ماڭىڭ. شۇنداقتىن كېيىن، ئورنىڭىز، يۆنىلىشىڭىز ۋە كۆرىدىغان ئەتراپ مۇھىتىڭىزنى بايان قىلىڭ.",Uyghur,ug
+Where can I get information about you?,سىز ھەققىدە قانداق ئۇچۇرلارنى قەيەردىن تاپالايمەن؟,Uyghur,ug
+Send me a photo of what you can see around you,ماڭا ئەتراپىڭىزدىكى كۆرگىلى بولىدىغان نەرسىلەرنىڭ سۈرەتلىرىنى ئەۋەتىڭ,Uyghur,ug
+"Move in a rectangular pattern of length 4m and breath 2.5m. Pause for 10s after completion, then return to the location x = 0, y=0, and z = 0.",ئۇزۇنلۇقى 4م ۋە كەڭلىكى 2.5م بولغان تۆت بۇلۇڭلۇق شەكىلدە ھەرىكەت قىلىڭ. تاماملىغاندىن كېيىن 10 سېكۇنت توختاپ تۇرۇڭ، ئاندىن x = 0، y = 0، z = 0 ئورۇنغا قايتىڭ.,Uyghur,ug
+"Go to the location (0,0,0)","(0,0,0) ئورۇنغا بېرىڭ",Uyghur,ug
+Move forward 5 meters at a speed of 0.8 m/s.,0.8 م/س سۈرئەتتە 5 مېتىر ئالغا يۈرۈڭ.,Uyghur,ug
+"Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in the locations for 10 seconds each. When finished, return to the starting position. I assume that you started at (0,0,0)","كوردىناىتلىرى (2,2,0) ۋە (0,6,0) بولغان ئورۇنلارغا بېرىڭ. ھەر بىر ئورۇندا 10 سېكۇنت تۇرۇڭ. تاماملىغاندىن كېيىن، باشلانغۇچ ئورۇنغا قايتىڭ. سىزنىڭ (0,0,0) دىن باشلىغانلىقىڭىزنى پەرەز قىلىمەن.",Uyghur,ug
+Move backwards at a speed of 100 centimeters per second until you reach a distance of 3000 millimeters.,100 سانتىمېتىر/سېكۇنت سۈرئەتتە 3000 مىللىمېتىر ئارىلىققا يەتكۈچە ئارقىغا يۈرۈڭ.,Uyghur,ug
+"Turn left and travel 0.04km with your maximum speed.  When finished, return to the location x:0,y:0,z:0.","English: سولغا بۇرۇلۇپ، ئەڭ يۇقىرى سۈرئىتىڭىز بىلەن 0.04 كىلومېتىر ماڭىڭ. تاماملىغاندىن كېيىن، x:0,y:0,z:0 ئورۇنغا قايتىڭ.",Uyghur,ug
+"Among the destinations you can navigate to, take me to where I can cook food",ماقساتلار ئارىسىدا سىز بېرىدىغان جايلىرىڭىزدىن، مەن تاماق پىشۇرالايدىغان جايغا ئېلىپ بېرىڭ.,Uyghur,ug
+"Move diagonally at one meter per second for 3.5 meters, thereafter make a circular movement with a radius of 1.5 meters at your minimum speed.",بىر سېكۇنتتا بىر مېتىر سۈرئەتتە 3.5 مېتىر يانپاش ھەرىكەت قىلىپ، ئاندىن ئەڭ تۆۋەن سۈرئىتىڭىزدە 1.5 مېتىر رايوندا ئايلىنىش ھەرىكىتى قىلىڭ.,Uyghur,ug
+Rotate 360 degrees and move in a rectangular pattern of length 9.8ft and breadth 59 inches,360 دەرىجە ئايلىنىپ، ئۇزۇنلۇقى 9.8 فۇت ۋە كەڭلىكى 59 دىيۇم بولغان تۆت بۇلۇڭلۇق شەكىلدە ھەرىكەت قىلىڭ.,Uyghur,ug
+"Turn left 45 degrees and proceed straight for 5 meters. Pause for 10 seconds, half of the distance",سولغا 45 دەرىجە بۇرۇلۇپ، 5 مېتىر توغرىغا ماڭىڭ. 10 سېكۇنت توختاپ تۇرۇڭ، ئارىلىقتىكى يارىم يولدا.,Uyghur,ug
+"Could you please tell me your orientation? Also, tell me what direction are you facing?",ئۆزىڭىزنىڭ قانداق يۆنىلىشتە ئىكەنلىكىڭىزنى ئېيتىپ بېرىسىزمۇ؟ يەنە قايسى يۆنىلىشكە قاراپ تۇرغانلىقىڭىزنىمۇ ئېيتىپ بېرىڭ.,Uyghur,ug
+"Among you known destinations, take me to where I can attend meetings, presentations, or conferences",سىلەر بىلىدىغان مەشھۇر مەقسىتلەر ئارىسىدا، مەن يىغىنلار، تەقدىملەر ياكى مۇھاكىمە يىغىنلىرىغا قاتنىشالايدىغان جايغا ئېلىپ بېرىڭ.,Uyghur,ug
+"Now it is my break time and I want to enjoy nature . Among your known destinations, could you take me to where I can do that, and then come back to your charge station (0,0,0)","ھازىر مەنىڭ دەم ئېلىش ۋاقتىم ۋە مەن تەبىئەتتىن ھۇزۇرلىنىشنى خالايمەن. سىز بىلىدىغان مەشھۇر مەقسىتلەردىن، مەننى شۇ يەرگە ئاپىرىپ، ئاندىن قايتىپ سىزنىڭ زەرەت بېكىتىڭىزگە (0,0,0) قايتىپ كەلەلەمسىز؟",Uyghur,ug
+Is there a place among your known destinations that one can attend to personal hygiene?,ئۆزىڭىز تونۇيدىغان مەقسىتلەر ئارىسىدا شەخسىي گىگىينە ئۈچۈن قايتۇرۇپ بېرىدىغان جايلار بارمۇ؟,Uyghur,ug
+"Advance one and half meters, then rotate 90 degrees left.",بىر يېرىم مېتىر ئالغا يۈرۈڭ، ئاندىن سولغا 90 دەرىجە ئايلىنىڭ.,Uyghur,ug
+There are smokes coming from the kitchen. Could you go there and tell me what you can see. Do not forget to send me photo of the surrounding immediately you get there,ئاشخانىدىن تاماق ئىسلىرى چىقىۋاتىدۇ. ئۇ يەرگە بېرىپ، نىمىلەرنى كۆرەلەيدىغانلىقىڭىزنى ماڭا ئېيتىپ بېرىڭ. ئۇ يەرگە يېتىپ بارغاندا، دەرھال ئەتراپنىڭ سۈرەتلىرىنى ماڭا ئەۋەتىشنى ئۇنتۇپ قالماڭ.,Uyghur,ug
+"Go to x:2, y:-1, z:0 at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","x:2, y:-1, z:0 نى 0.5 م/س سۈرئەتتە بېرىڭ، ئاندىن سولغا 90 دەرىجە ئايلىنىپ 1 مېتىر ئالغا يۈرۈڭ.",Uyghur,ug
+"Advance 2 meters at 0.3 m/s, rotate 45° to the right, and then reverse for 1 meter.",ئىككى مېتىر ئالغا 0.3 م/س سۈرئەتتە ماڭىڭ، ئوڭغا 45° ئايلىنىپ، ئاندىن 1 مېتىر كەينىگە قايتىڭ.,Uyghur,ug
+"Where are you right now, and what is your orientation?",ھازىر قايسى يەردەسىز ۋە قانداق يۆنىلىشتە؟,Uyghur,ug
+Navigate to the newly detected sofa in the living area.,ئىستىراھەت رايونىدىكى يېڭى بايقىلىدىغان دىۋانغا بېرىڭ.,Uyghur,ug
+Head to the secretary's office without exceeding 0.4 m/s.,كاتىپخانىغا 0.4 م/س تىن ئاشماي بېرىڭ.,Uyghur,ug
+"Rotate 180 degrees at radius 2 meters and speed 0.25 m/s, then stop all movement.",ئىككى مېتىر شەدەدە 180 دەرىجە ئايلىنىپ، 0.25 مېتىر/سېكۇنت سۈرئەتتە، ئاندىن بارلىق ھەرىكەتنى توختىتىڭ.,Uyghur,ug
+Can you tell me which objects are directly in front of you now?,"English: Can you tell me which objects are directly in front of you now?
+
+Uyghur translation: ھازىر سىزنىڭ ئالدىڭىزدا نېمە نەرسىلەر بارلىقىنى ئېيتىپ بېرىسىزمۇ؟",Uyghur,ug
+"Drive forward 1 meter, then rotate to face the lamp you just detected.",1 مېتىر ئالغا ماڭغاچ، ئاندىن يېڭىلا بايقىغان چىراغقا قاراپ ئايلىنىڭ.,Uyghur,ug
+"Stop everything you are doing right now, and head to Prof.'s office.",ھازىر قىلىۋاتقان ھەممە ئىشلىرىڭىزنى توختىتىپ، پىروفېسسورنىڭ ئىشخانىسىغا بېرىڭ.,Uyghur,ug
+Kindly capture an image of your current environment and send it over.,ھازىرقى مۇھىتىڭىزنىڭ سۈرەتىنى تارتىپ ئەۋەتىڭ.,Uyghur,ug
+"Among your known destinations, take me to the place where I can work on metal cutting task",بىلىدىغان بېكىتىڭىزنىڭ ئىچىدە مېنى مېتال كېسىش ۋەزىپىسىنى ئورۇنلاشتۇرالايدىغان جايغا ئېلىپ بېرىڭ,Uyghur,ug
+"Move forward 3 meters at speed 0.2 m/s, then turn left 90 degrees.","English: Move forward 3 meters at speed 0.2 m/s, then turn left 90 degrees.
+
+Uyghur translation: 0.2 m/s تېزلىكتە 3 مېتىر ئالغا يۈرۈڭ، ئاندىن سولغا 90 دەرىجە بۇرۇلۇڭ.",Uyghur,ug
+"Go to the location (-1,3,0) at max speed, then describe everything you detect there.","ئورۇن (-1,3,0) غا ئەڭ يۇقىرى سۈرئەتتە بېرىڭ، ئاندىن ئۇ يەردە بايقىغان ھەممە نەرسىنى تەسۋىرلەڭ.",Uyghur,ug
+"Which direction are you facing, and what is your yaw angle in degrees?",سىز قايسى يۆنىلىشتىمۇسىز ۋە سىزنىڭ يۆنىلىشىڭىزنىڭ بۇلۇڭى قانچە دەرىجە؟,Uyghur,ug
+Please turn right and move 2 meters at 0.3 m/s,ئوتتۇرىغا ئوڭغا بۇرۇلۇپ، 0.3 م/س سۈرئەتتە 2 مېتىر يۈرۈڭ.,Uyghur,ug
+What is your maximum movement speed?,ئەڭ يۇقىرى ھەرىكەت سۈرئىتىڭىز قانچىلىك؟,Uyghur,ug
+"Send me a live image, then list any potential obstacles you detect.",ماڭا تۆۋەندىكىدەك بىۋاسىتە سۈرەتنى ئەۋەتىڭ، ئاندىن بايقالغان ھەر قانداق مۇمكىن بولغان توسالغۇلارنى تىزىپ چىقىڭ.,Uyghur,ug
+"Reverse for four meters at 0.5 m/s, then rotate 180°.",ئالدى بىلەن 0.5 م/س سۈرئەتتە تۆت مېتىر ئارقىغا قايتىڭ، ئاندىن 180° ئايلىنىڭ.,Uyghur,ug
+"Rotate to face the newly detected chair, then move forward 1 meter at 0.2 m/s.",يېڭى بايقالغان ئورۇندۇققا قاراپ ئايلىنىپ، ئاندىن 0.2 م/س سۈرئەتتە 1 مېتىر ئالغا يۈرۈڭ.,Uyghur,ug
+Describe any humans in your field of view right now.,ھازىر كۆز ئېتىبارىڭىزدىكى ئادەملەرنى تەسۋىرلەڭ.,Uyghur,ug
+"Travel ahead for 2 meters, turn 90° using a 1-meter radius arc, then continue forward 2 more meters.",ئىككى مېتىر ئالدىغا ماڭىڭ، 1 مېتىرلىق رادىئۇسلۇق قۇۋسنى ئىشلىتىپ 90° بۇرۇلۇڭ، ئاندىن يەنە ئىككى مېتىر ئالدىغا ماڭىڭ.,Uyghur,ug
+"Navigate to (5, -2, 0); upon detecting any person present, halt right in front of them.","(5, -2, 0) نۇقتىسىغا يۆتكىلىڭ؛ بىرەر كىشىنى بايقىغاندا، ئۇلارنىڭ ئالدىدا توختاڭ.",Uyghur,ug
+Please list your currently available abilities or tasks you can carry out.,ئىلتىماس، ھازىر بار بولغان قابىلىيەتلىرىڭىز ياكى ئورۇنلاشتۇرالايدىغان ۋەزىپىلىرىڭىزنى تىزىپ چىقىڭ.,Uyghur,ug
+"Please hurry to the kitchen; once you've arrived, provide a description of what you see.",ئاشخانىغا تېزلىتىپ بېرىڭ؛ يەتكەن ۋاقتىڭىزدا كۆرگەنلىرىڭىزنى چۈشەندۈرۈپ بېرىڭ.,Uyghur,ug
+"Go forward 1 meter, then reverse for 1 meter, and finally rotate left 90° at a rate of 20 deg/s.",1 مېتىر ئالغا ماڭىڭ، ئاندىن 1 مېتىر كەينىگە قايتىڭ، ئاخىرىدا 20 دەرىجە/سېكۇن سۈرئىتىدە سولغا 90° ئايلىنىڭ.,Uyghur,ug
+"Proceed to (1,4,0) at 0.3 m/s, execute a 180° rotation, and report your visual observations.","(1,4,0) نۇقتىسىغا 0.3 م/س سۈرئەتتە ماڭىڭ، 180° ئايلىنىشنى ئىجرا قىلىپ، كۆرۈش بايقاشلىرىڭىزنى دوكلات قىلىڭ.",Uyghur,ug
+Could you rotate to face the lamp in the corner and then approach it by 1.5 meters?,بۇرۇلۇپ بۇلۇڭدىكى چىراغقا قاراپ، ئاندىن ئۇنىڭغا 1.5 مېتىر يېقىنلىشىپ بېرىڭىزچۇ؟,Uyghur,ug
+"Could you provide your current position and orientation, please?","English: Could you provide your current position and orientation, please?
+
+Uyghur translation: ھازىرقى ئورنىڭىز ۋە يۆنىلىشىڭىزنى بىلدۈرەلەمسىز؟",Uyghur,ug
+"Stop all actions, then turn right 45 degrees and move 2 meters at 0.2 m/s.",بارلىق ھەرىكەتلەرنى توختىتىپ، ئاندىن ئوڭغا 45 دەرىجە بۇرۇلۇپ، 0.2 م/س سۈرئەتتە 2 مېتىر يۈرۈڭ.,Uyghur,ug
+"Among your known destinations, take me to where I can wash my hands.",ئۆزىڭىز بىلىدىغان مەقسىتلەر ئارىسىدا، قولۇم يۇيالايدىغان جايغا ئېلىپ بېرىڭ.,Uyghur,ug
+"Drive in a 180° arc with a 3-meter radius at 0.25 m/s, then come to a complete stop.",180°-لىق قۇياش بويىچە 3 مېتىرلىق رادىۇستا 0.25 م/س سۈرئەتتە ماشىنا ھەيدەڭ، ئاندىن تولۇق توختاڭ.,Uyghur,ug
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.",ئىككى مېتىر ئالغا 0.4 مېتىر/سېكۇنت سۈرئىتىدە ماڭىڭ، ئوڭغا 90 دەرىجە بۇرۇلۇڭ، ئاندىن بايقىغان ھەر قانداق نەرسىلەرنى تەسۋىرلەڭ.,Uyghur,ug
+"Head to (-3, 2, 0). Turn left 90° there, then move forward 1.5 m at 0.2 m/s.","(3-, 2, 0) نۇقتىسىغا بېرىڭ. ئۇ يەردە سولغا 90° بۇرۇلۇپ، ئاندىن 0.2 م/س سۈرئەتتە 1.5 م ئالغا يۈرۈڭ.",Uyghur,ug
+Kindly provide a snapshot of what is currently in front of you.,ئۆز ئالدىڭىزدا تۇرغان نەرسەنىڭ ھازىرقى ھالىتىنى سۈرەتكە تارتىپ بەرەلىسىزمۇ؟,Uyghur,ug
+"If you see a 'trash bin', navigate to it and stop 0.5 meters away.",ئەگەر «چىرە»نى كۆرۈپ قالسىڭىز، ئۇنىڭ يېنىغا بېرىپ، 0.5 مېتىر يىراقلىقتا توختىڭ.,Uyghur,ug
+Circle around a 1-meter radius for a full 360° at 1 m/s.,1 مېتىر رايوندا 1 مېتىر/سېكۇنت سۈرئىتىدە تولۇق 360° ئايلىنىڭ.,Uyghur,ug
+Please share your location and your heading direction at this moment.,ئىلتىماس، ھازىرقى ئورنىڭىز ۋە يۆنىلىشىڭىزنى بىز بىلەن ھەمبەھىر قىلىڭ.,Uyghur,ug
+"Go to the corridor at top speed, then turn around 180° on the spot.",ئېغىزىدا ئەڭ يۇقىرى سۈرئەتتە يولغا چىقىپ، ئاندىن ئورنىڭىزدا 180° ئايلىنىپ قايتىڭ.,Uyghur,ug
+"Please capture and send a photo of the area, and note if you see any people or chairs.",سۈرەت ئېلىپ رايوننىڭ رەسىمىنى ئەۋەتىڭ ۋە ئادەم ياكى ئورۇندۇق كۆرگەن بولسىڭىز خاتىرىلەڭ.,Uyghur,ug
+"Travel to (2,2,0), rotate left 90°, advance 1.5 m at 0.8 m/s, then explain your surroundings, orientation, and location. Lastly, proceed to the place designated for cooking.","(2,2,0) نۇقتىسىغا سەپەر قىلىپ، سولغا 90° ئايلىنىپ، 0.8 م/س سۈرئەتتە 1.5 م ئالغا يۈرۈڭ، ئاندىن ئۆزىڭىزنىڭ ئەتراپ-مۇھىتى، يۆنىلىشى ۋە ئورنىنى چۈشەندۈرۈڭ. ئاخىرىدا، تاماق پىشۇرۇش ئۈچۈن بەلگىلەنگەن ئورۇنغا بېرىڭ.",Uyghur,ug
+"Advance 3 meters at 0.25 m/s, make a full 360° rotation around a 1-meter radius, and then halt.",3 مېتىر ئالغا 0.25 م/س سۈرئەتتە يۈرۈڭ، 1 مېتىر رايوندا تولۇق 360° ئايلىنىپ، ئاندىن توختاڭ.,Uyghur,ug
+Please state your current yaw angle and the count of objects in your vision.,ھازىرقى يالپاق بۇلۇڭىڭىز ۋە كۆرىشىڭىزدىكى نەرسىلەر سانىنى بايان قىلىڭ.,Uyghur,ug
+Head to the newly detected storage box in the workshop and stop right in front of it.,Workshopتا يېڭى بايقالغان ساقلاش قۇتىسىغا بېرىپ، ئۇنىڭ ئالدىدا توختاڭ.,Uyghur,ug
+"Spin around 180° at 30 deg/s, then reverse 2 meters at 0.3 m/s.",180° دەرىجىدە 30 دەرىجە/سېكۇنت سۈرئەتتە ئايلىنىپ، ئاندىن 0.3 مېتىر/سېكۇنت سۈرئەتتە 2 مېتىر ئارقىغا قايتىڭ.,Uyghur,ug
+"Stop all motion, then send me details about your current location and any visible obstacles.",ھەممە ھەرىكەتنى توختىتىپ، ئاندىن ماڭا سىزنىڭ ھازىرقى ئورنىڭىز ۋە كۆرۈنۈپ تۇرغان توسالغۇلار ھەققىدە تەپسىلاتلارنى ئەۋەتىڭ.,Uyghur,ug
+"Go to (0,0,0) at 0.4 m/s, then execute a 90° right turn.","(0,0,0) نۇقتىسىغا 0.4 م/س سۈرئەتتە بېرىڭ، ئاندىن 90° ئوڭغا بۇرۇلۇڭ.",Uyghur,ug
+"Among your possible destinations, pick the one related to answering inquiries and move there now.",ئىمكانىيەتلىك بېكىتىڭىزنىڭ ئىچىدىن سوئاللارغا جاۋاب بېرىش بىلەن باغلانغان بىرنى تاللاپ، ھازىر ئۇ يەرگە بېرىڭ.,Uyghur,ug
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'plant', and approach it by 1 meter.",ئىككى مېتىر ئالغا 0.2 م/س سۈرئەتتە ماڭىڭ، ئاندىن يېقىندا بايقىغان «ئۆسۈملۈك»كە قاراپ ئايلىنىپ، ئۇنىڭغا 1 مېتىر يېقىلىڭ.,Uyghur,ug
+Send me your current coordinates.,ماڭا ھازىرقى كۆرسەتكۈچلىرىڭىزنى ئەۋەتىڭ.,Uyghur,ug
+"Perform a 270-degree rotation. Then, move in a V-shape of lengths 200cm each",270 دەرىجە ئايلىنىشنى ئورۇنلاشتۇرۇڭ. ئاندىن، ھەر بىر ئۇزۇنلۇقى 200 سانتىمېتىر بولغان V-شەكىلدە ھەرىكەت قىلىڭ.,Uyghur,ug
+"Step back by half a meter. Take a snapshot of what's ahead, and describe what you can see.",ياрىم مېتىر ئارقىغا قايتىڭ. ئالدىڭىزدىكى كۆرۈنۈشنىڭ سۈرەتىنى ئېلىپ، كۆرەلەيدىغиниңىزنى چۈشەندۈرۈڭ.,Uyghur,ug
+"Describe what can you detect with your field of view. Then, walk towards any of the detected object and stop 1 meter before it.",كۆرۈش دائىرىڭىز بىلەن نېمىنى بايقىيالايدىغانلىقىڭىزنى چۈشەندۈرۈڭ. ئاندىن بايقىغان ھەر قانداق بىر نەرسىگە قاراپ ماڭىپ، ئۇنىڭدىن 1 مېتىر ئىلگىرى توختۇڭ.,Uyghur,ug
+Head to the corridor. Rotate to face south which is 90 degrees to the left.,ئوتتۇرىغا بېرىڭ. جەنۇبقا قاراش ئۈچۈن 90 دەرىجە سولغا ئايلىنىڭ.,Uyghur,ug
+"Assuming your start position is (0,0,0). Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in each location for 10 seconds. When finished, return to the starting position.","ئەگەر باشلانغۇچ ئورنىڭىز (0,0,0) بولسا. كوردىناتلىرى (2,2,0) ۋە (0,6,0) بولغان ئورۇنلارغا بېرىڭ. ھەر بىر ئورۇندا 10 سېكۇنت تۇرۇڭ. تاماملىغاندىن كېيىن، باشلانغۇچ ئورۇنغا قايتىڭ.",Uyghur,ug
+"I want you to move backwards at 100 centimetres per second until you reach a distance of 3000 millimetres. When you reach there, send me a photo of what you can see in front of you.",مەن سىزدىن سېكۇنتىغا 100 سانتىمېتىر سۈرئەتتە ئارقىغا قايتىشىڭىزنى، 3000 مىللىمېتىر ئارىلىققا يەتكەندە توختىشىڭىزنى خالىيمەن. ئۇ يەرگە يەتكەندە، ئالدىڭىزدا كۆرۈۋاتقان نەرسەنىڭ سۈرەتىنى ماڭا ئەۋەتىڭ.,Uyghur,ug

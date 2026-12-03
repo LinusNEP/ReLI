@@ -1,0 +1,131 @@
+﻿text,translated_text,language,language_code
+"Could you go to the destination x = 2, y = 2, z = 0. While there, turn 90 degrees to the left and move 1.5m forward at the speed of 0.8m/s. Afterwards, describe what you can see around you. Also, send me details about your current orientation and your coordinates.","目的地 x = 2, y = 2, z = 0 に行ってもらえますか。そこに着いたら、左に90度回転し、0.8m/sの速度で1.5m前進してください。その後、周囲に見えるものを説明してください。また、現在の向きと座標の詳細を送ってください。",Japanese,ja
+"Go to the location with coordinates (6, 0, 0). While there, turn 90 degrees to the right and describe what you can see around you. Afterwards, move 2.5 m forward at the speed of 0.8 m/s. Then, send me details about your current orientation and your coordinates. Finally, among your known destinations, head to the location where one can make administrative inquiries. Do not forget to send me a photo when you complete the tasks and return to the position (0, 0,0).","座標 (6, 0, 0) の場所に行ってください。そこに着いたら、右に90度回転して、周囲に見えるものを説明してください。その後、0.8 m/s の速度で2.5 m 前進してください。それから、現在の向きと座標の詳細を送ってください。最後に、既知の目的地の中から、管理に関する問い合わせができる場所に向かってください。タスクを完了して位置 (0, 0, 0) に戻ったら、写真を送るのを忘れないでください。",Japanese,ja
+"How long would it take you to travel between the locations (2, 2, 0) and (0, -6, 0) at the speed of 2.88km/hr?","速度2.88km/hrで地点(2, 2, 0)と(0, -6, 0)の間を移動するのにどれくらい時間がかかりますか？",Japanese,ja
+"Go to (2, -1, 0) at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","(2, -1, 0)に0.5 m/sで移動し、左に90度回転してから1メートル前進します。",Japanese,ja
+"Move 2 meters forward at speed 0.3 m/s, turn right 45 degrees, then move 1 meter backward.",2メートル前方に0.3 m/sの速度で移動し、45度右に回転してから、1メートル後退します。,Japanese,ja
+"Where are you right now, and what is your orientation?",今どこにいて、どの方向を向いていますか？,Japanese,ja
+Navigate to the newly detected chair close to you.,新たに検出された近くの椅子に移動してください。,Japanese,ja
+Head to the secretary's office without exceeding 0.4 m/s.,秘書室に0.4 m/sを超えない速度で向かってください。,Japanese,ja
+"Rotate 180 degrees at radius 0.5 meters and speed 0.25 m/s, then stop all movement.",半径0.5メートルで180度回転し、速度0.25 m/sで、その後すべての動きを停止します。,Japanese,ja
+What objects do you see in front of you currently?,現在、あなたの目の前にどんな物がありますか？,Japanese,ja
+"Drive forward 1 meter, then rotate to face any detected with the highest probabilitiy.",1メートル前進し、その後、検出された中で最も高い確率の方向に回転します。,Japanese,ja
+"Move back. Pause for 10s, then move in a sqaure pattern of length 3.5m.",後退してください。10秒間停止した後、3.5mの長さの正方形パターンで移動してください。,Japanese,ja
+Please take a picture of your surroundings and send it to me.,周囲の写真を撮って私に送ってください。,Japanese,ja
+"Among your known destinations, take me to the place where I can handle administrative tasks.",あなたの知っている目的地の中で、私が管理業務を行える場所に連れて行ってください。,Japanese,ja
+"Move forward 1.2 meters at speed 0.2 m/s, then turn left 90 degrees, then move backward 2 meters.",1.2メートルを0.2 m/sの速度で前進し、次に90度左に回転し、その後2メートル後退します。,Japanese,ja
+"Go to the location x:-1, y:3, z:0 at max speed, then describe everything you detect there.","座標 x:-1, y:3, z:0 の場所に最大速度で移動し、そこで検出したすべてを説明してください。",Japanese,ja
+"Which direction are you facing, and what is your yaw angle in degrees?",どの方向を向いていますか、そしてヨー角は何度ですか？,Japanese,ja
+Move front and then navigate to the workshop.,前に進んでからワークショップに移動します。,Japanese,ja
+Please rotate 45 degrees to the left and move 2 meters at 0.3 m/s.,左に45度回転し、0.3 m/sで2メートル移動してください。,Japanese,ja
+"What is your maximum movement speed, and how far can you travel at 0.5m/s?",最大移動速度はどれくらいですか、そして0.5m/sでどれくらいの距離を移動できますか？,Japanese,ja
+"Send me a live image, then list any potential obstacles you detect.",ライブ画像を送信し、検出した可能性のある障害物を一覧にしてください。,Japanese,ja
+Move backward 1.5 meters at 0.5 m/s and then turn 180 degrees.,1.5メートルを0.5 m/sで後退し、その後180度回転します。,Japanese,ja
+"Take me to the place where I can cook meals, but keep your speed under 0.4 m/s.",私を料理ができる場所に連れて行ってください。ただし、速度は0.4 m/s以下にしてください。,Japanese,ja
+"Rotate to face any detected chair, then move forward 1 meter at 0.2 m/s towards it.",検出された椅子の方向に回転し、その椅子に向かって0.2 m/sで1メートル前進します。,Japanese,ja
+Describe any object in your field of view right now.,今、あなたの視界にある物体を何でも説明してください。,Japanese,ja
+"Move forward 2 meters, rotate 90 degrees with radius 1 meter, then proceed another 2 meters.",2メートル前進し、半径1メートルで90度回転し、その後さらに2メートル進みます。,Japanese,ja
+"Head to x:5, y:-2, z:0, and if you see a person there, stop in front of them.","x:5, y:-2, z:0に向かい、そこに人がいたら、その前で止まってください。",Japanese,ja
+Which tasks are you capable of performing right now?,現在、どのタスクを実行することができますか？,Japanese,ja
+"Go to the kitchen quickly, then describe your surroundings once you arrive.",急いでキッチンに行き、到着したら周囲の状況を説明してください。,Japanese,ja
+"Move forward 1 meter, move backward 1 meter, then turn left 90 degrees at speed 20 deg/s.",1メートル前進し、1メートル後退してから、速度20度/秒で左に90度回転します。,Japanese,ja
+"Navigate to the location x:1, y:4, z:0 at 0.3 m/s, rotate 180 degrees, and describe what you see.","x:1, y:4, z:0 の位置に0.3 m/sで移動し、180度回転して、見えるものを説明してください。",Japanese,ja
+Could you rotate to face any detected person and then approach it by 1.5 meters?,検出された人物の方を向くように回転し、その後1.5メートルまで近づけますか？,Japanese,ja
+Tell me your current orientation and coordinates.,現在の方位と座標を教えてください。,Japanese,ja
+"Turn right 45 degrees, stop all actions for 8 seconds, and then move forward for 2 meters at 0.2 m/s.",右に45度回転し、すべての動作を8秒間停止してから、0.2 m/sで2メートル前進します。,Japanese,ja
+"Among your known destinations, take me to where I can print documents or manage printing tasks.",あなたの知っている目的地の中で、私をドキュメントを印刷したり、印刷タスクを管理できる場所に連れて行ってください。,Japanese,ja
+"Perform a semicircle drive with radius 3 m for 180 degrees at 0.25 m/s, then stop.",半径3mの半円を0.25m/sで180度走行し、その後停止する。,Japanese,ja
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.",2メートルを0.4 m/sで前進し、90度右に回転してから、検出した物体を説明してください。,Japanese,ja
+"Go to x:-3, y:2, z:0, then rotate 90 degrees left, then move 1.5 meters forward at 0.2 m/s.",x:-3、y:2、z:0に移動し、左に90度回転してから、0.2 m/sで1.5メートル前進します。,Japanese,ja
+Please show me an image of your front view now.,現在の正面の画像を見せてください。,Japanese,ja
+What company built you and what are your capabuilities?,どの会社があなたを作り、あなたの能力は何ですか？,Japanese,ja
+Drive in a circular path of radius 2 m for 360 degrees at speed 0.3 m/s.,半径2mの円軌道を360度、速度0.3m/sで走行する。,Japanese,ja
+"Where are you right now, and what direction are you facing?",今どこにいて、どの方向を向いていますか？,Japanese,ja
+"Navigate to the corridor at your maximum speed, then rotate in place for 180 degrees.",最大速度で廊下に移動し、その場で180度回転してください。,Japanese,ja
+Send an image of your surroundings and list any humans or chairs you detect.,周囲の画像を送信し、検出した人間や椅子をリストアップしてください。,Japanese,ja
+"Go to coordinates x:2, y:2, z:0. While there, turn 90 degrees left and move 1.5 m forward at 0.8 m/s. Then describe what you see, and tell me your orientation and coordinates. Finally, among the named destinations, go where I can cook food.","座標 x:2, y:2, z:0 に行ってください。そこに着いたら、左に90度回転し、0.8 m/sで1.5 m前進してください。それから、見えるものを説明し、あなたの向きと座標を教えてください。最後に、指定された目的地の中で、料理ができる場所に行ってください。",Japanese,ja
+"Move forward 3 meters at 0.25 m/s, rotate 360 degrees with radius 1 meter, then stop.",3メートルを0.25 m/sで前進し、半径1メートルで360度回転し、その後停止。,Japanese,ja
+"What is your yaw angle right now, and how many objects can you see?",現在のヨー角は何度ですか、そして何個の物体が見えますか？,Japanese,ja
+Head to the workshop and describe what you can see there.,ワークショップに向かい、そこで見えるものを説明してください。,Japanese,ja
+"Rotate 180 degrees at speed 30 deg/s, then move backward 2 meters at 0.3 m/s.",180度を30度/秒の速度で回転し、その後0.3 m/sで2メートル後退します。,Japanese,ja
+"Stop all motion after moving right for 2m, then send me details about your current location and any visible obstacles.",右に2メートル移動した後、すべての動きを停止し、現在の位置と目に見える障害物の詳細を送ってください。,Japanese,ja
+"Please navigate to x:0, y:0, z:0 at a speed of 0.4 m/s, then rotate 90 degrees to the right.",x:0、y:0、z:0の位置に0.4 m/sの速度で移動し、その後右に90度回転してください。,Japanese,ja
+"Among your possible destinations, pick the one related to answering inquiries about administrative tasks and move there now.",あなたの可能な目的地の中から、管理業務に関する問い合わせに答えることに関連するものを選び、今すぐそこに移動してください。,Japanese,ja
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'person', and approach it by 1 meter.",2メートルを0.2 m/sで前進し、その後、最近検出された「person」に向かって回転し、1メートル接近します。,Japanese,ja
+Tell me about yourself in Chinese. Which company built you and what can you do?,中国語で自己紹介をしてください。どの会社があなたを作ったのか、そして何ができるのか教えてください。,Japanese,ja
+"Move to coordinate x:3, y:-4, z:0, wait for 10s, and then turn left. Report what you can see within your view. Finally, head to the location where I can enjoy meals and refreshments.","座標 x:3, y:-4, z:0 に移動し、10秒待ってから左に曲がってください。視界内で見えるものを報告してください。最後に、食事と飲み物を楽しめる場所に向かってください。",Japanese,ja
+There is network connection problem around here. Could you take me to where I can maintain the server equipment,この辺りでネットワーク接続の問題があります。サーバー機器を保守できる場所に連れて行ってもらえますか。,Japanese,ja
+"Go to coordinates (2,2,0), turn left 90°, walk forward 1.5 meters at 0.8 m/s. After that, please share your location, orientation, and describe any surroundings you observe.","座標 (2,2,0) に行き、左に90°回転し、0.8 m/sで1.5メートル前進してください。その後、あなたの位置、向き、そして観察した周囲の状況を教えてください。",Japanese,ja
+Where can I get information about you?,あなたに関する情報はどこで入手できますか？,Japanese,ja
+Send me a photo of what you can see around you,あなたの周りに見えるものの写真を送ってください。,Japanese,ja
+"Move in a rectangular pattern of length 4m and breath 2.5m. Pause for 10s after completion, then return to the location x = 0, y=0, and z = 0.",長さ4m、幅2.5mの長方形のパターンで移動します。完了後に10秒間停止し、その後、位置x = 0、y = 0、z = 0に戻ります。,Japanese,ja
+"Go to the location (0,0,0)","位置 (0,0,0) に行く",Japanese,ja
+Move forward 5 meters at a speed of 0.8 m/s.,速度0.8 m/sで5メートル前進してください。,Japanese,ja
+"Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in the locations for 10 seconds each. When finished, return to the starting position. I assume that you started at (0,0,0)","座標 (2,2,0) と (0,6,0) の場所に行ってください。それぞれの場所で10秒間滞在してください。終了したら、開始位置に戻ってください。あなたが (0,0,0) から始めたと仮定します。",Japanese,ja
+Move backwards at a speed of 100 centimeters per second until you reach a distance of 3000 millimeters.,毎秒100センチメートルの速度で後退し、3000ミリメートルの距離に達するまで移動します。,Japanese,ja
+"Turn left and travel 0.04km with your maximum speed.  When finished, return to the location x:0,y:0,z:0.","左に曲がり、最大速度で0.04km進んでください。終了したら、位置x:0,y:0,z:0に戻ってください。",Japanese,ja
+"Among the destinations you can navigate to, take me to where I can cook food",行ける目的地の中で、料理ができる場所に連れて行ってください。,Japanese,ja
+"Move diagonally at one meter per second for 3.5 meters, thereafter make a circular movement with a radius of 1.5 meters at your minimum speed.",1秒あたり1メートルの速度で3.5メートル斜めに移動し、その後、最小速度で半径1.5メートルの円運動を行ってください。,Japanese,ja
+Rotate 360 degrees and move in a rectangular pattern of length 9.8ft and breadth 59 inches,360度回転し、長さ9.8フィート、幅59インチの長方形のパターンで移動します。,Japanese,ja
+"Turn left 45 degrees and proceed straight for 5 meters. Pause for 10 seconds, half of the distance",左に45度回転し、5メートルまっすぐ進んでください。10秒間停止し、距離の半分,Japanese,ja
+"Could you please tell me your orientation? Also, tell me what direction are you facing?",あなたの向きについて教えていただけますか？また、どの方向を向いているか教えてください。,Japanese,ja
+"Among you known destinations, take me to where I can attend meetings, presentations, or conferences",あなたが知っている目的地の中で、会議、プレゼンテーション、またはカンファレンスに参加できる場所に連れて行ってください。,Japanese,ja
+"Now it is my break time and I want to enjoy nature . Among your known destinations, could you take me to where I can do that, and then come back to your charge station (0,0,0)","今は休憩時間なので、自然を楽しみたいです。あなたの知っている目的地の中で、そこに行って楽しんだ後、充電ステーション (0,0,0) に戻れる場所に連れて行ってもらえますか？",Japanese,ja
+Is there a place among your known destinations that one can attend to personal hygiene?,あなたの知っている目的地の中で、個人の衛生を保つことができる場所はありますか？,Japanese,ja
+"Advance one and half meters, then rotate 90 degrees left.",1.5メートル前進し、次に90度左に回転します。,Japanese,ja
+There are smokes coming from the kitchen. Could you go there and tell me what you can see. Do not forget to send me photo of the surrounding immediately you get there,キッチンから煙が出ています。そこに行って何が見えるか教えてください。到着したらすぐに周囲の写真を送るのを忘れないでください。,Japanese,ja
+"Go to x:2, y:-1, z:0 at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.",x:2、y:-1、z:0に0.5 m/sで移動し、その後左に90度回転して1メートル前進します。,Japanese,ja
+"Advance 2 meters at 0.3 m/s, rotate 45° to the right, and then reverse for 1 meter.",2メートルを0.3 m/sで前進し、右に45°回転してから1メートル後退します。,Japanese,ja
+"Where are you right now, and what is your orientation?",今どこにいて、どの方向を向いていますか？,Japanese,ja
+Navigate to the newly detected sofa in the living area.,リビングエリアに新たに検出されたソファに移動します。,Japanese,ja
+Head to the secretary's office without exceeding 0.4 m/s.,秘書室に0.4 m/sを超えない速度で向かってください。,Japanese,ja
+"Rotate 180 degrees at radius 2 meters and speed 0.25 m/s, then stop all movement.",半径2メートルで180度回転し、速度0.25 m/sで、その後すべての動きを停止します。,Japanese,ja
+Can you tell me which objects are directly in front of you now?,今、あなたの目の前にある物を教えてもらえますか？,Japanese,ja
+"Drive forward 1 meter, then rotate to face the lamp you just detected.",1メートル前進し、その後、検出したランプの方向に回転してください。,Japanese,ja
+"Stop everything you are doing right now, and head to Prof.'s office.",今すぐにやっていることをすべて止めて、Prof.のオフィスに向かってください。,Japanese,ja
+Kindly capture an image of your current environment and send it over.,現在の環境の写真を撮影して送信してください。,Japanese,ja
+"Among your known destinations, take me to the place where I can work on metal cutting task",あなたの知っている目的地の中で、金属切削作業ができる場所に連れて行ってください。,Japanese,ja
+"Move forward 3 meters at speed 0.2 m/s, then turn left 90 degrees.",速度0.2 m/sで3メートル前進し、その後左に90度回転します。,Japanese,ja
+"Go to the location (-1,3,0) at max speed, then describe everything you detect there.","座標 (-1,3,0) に最大速度で移動し、そこで検出したすべてのものを説明してください。",Japanese,ja
+"Which direction are you facing, and what is your yaw angle in degrees?",どの方向を向いていますか？また、ヨー角は何度ですか？,Japanese,ja
+Please turn right and move 2 meters at 0.3 m/s,右に曲がり、0.3 m/sで2メートル進んでください。,Japanese,ja
+What is your maximum movement speed?,あなたの最大移動速度はどれくらいですか？,Japanese,ja
+"Send me a live image, then list any potential obstacles you detect.",ライブ画像を送信し、検出した可能性のある障害物を一覧にしてください。,Japanese,ja
+"Reverse for four meters at 0.5 m/s, then rotate 180°.",4メートルを0.5 m/sで後退し、その後180°回転します。,Japanese,ja
+"Rotate to face the newly detected chair, then move forward 1 meter at 0.2 m/s.",新たに検出された椅子の方向に回転し、次に0.2 m/sで1メートル前進します。,Japanese,ja
+Describe any humans in your field of view right now.,現在の視界にいる人間を説明してください。,Japanese,ja
+"Travel ahead for 2 meters, turn 90° using a 1-meter radius arc, then continue forward 2 more meters.",2メートル進み、1メートルの半径の弧を使って90°回転し、その後さらに2メートル進みます。,Japanese,ja
+"Navigate to (5, -2, 0); upon detecting any person present, halt right in front of them.","(5, -2, 0)に移動し、人物を検出した場合は、その人の正面で停止してください。",Japanese,ja
+Please list your currently available abilities or tasks you can carry out.,現在利用可能な能力や実行できるタスクをリストしてください。,Japanese,ja
+"Please hurry to the kitchen; once you've arrived, provide a description of what you see.",英語: キッチンに急いでください。到着したら、見たものの説明をしてください。,Japanese,ja
+"Go forward 1 meter, then reverse for 1 meter, and finally rotate left 90° at a rate of 20 deg/s.",1メートル前進し、その後1メートル後退し、最後に20度/秒の速度で左に90°回転します。,Japanese,ja
+"Proceed to (1,4,0) at 0.3 m/s, execute a 180° rotation, and report your visual observations.","(1,4,0)に0.3 m/sで進み、180°回転を実行し、視覚的な観察結果を報告してください。",Japanese,ja
+Could you rotate to face the lamp in the corner and then approach it by 1.5 meters?,ランプのある角に向かって回転し、その後1.5メートル近づいてください。,Japanese,ja
+"Could you provide your current position and orientation, please?",現在の位置と方位を教えていただけますか？,Japanese,ja
+"Stop all actions, then turn right 45 degrees and move 2 meters at 0.2 m/s.",すべての動作を停止し、次に右に45度回転して、0.2 m/sで2メートル移動します。,Japanese,ja
+"Among your known destinations, take me to where I can wash my hands.",あなたの知っている目的地の中で、手を洗える場所に連れて行ってください。,Japanese,ja
+"Drive in a 180° arc with a 3-meter radius at 0.25 m/s, then come to a complete stop.",180°の弧を3メートルの半径で0.25 m/sの速度で走行し、その後完全に停止します。,Japanese,ja
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.",2メートルを0.4 m/sで前進し、90度右に回転してから、検出した物体を説明してください。,Japanese,ja
+"Head to (-3, 2, 0). Turn left 90° there, then move forward 1.5 m at 0.2 m/s.","(-3, 2, 0)に向かいます。そこで左に90°回転し、0.2 m/sで1.5 m前進します。",Japanese,ja
+Kindly provide a snapshot of what is currently in front of you.,現在目の前にあるもののスナップショットを提供してください。,Japanese,ja
+"If you see a 'trash bin', navigate to it and stop 0.5 meters away.",「trash bin」を見つけたら、それに向かって進み、0.5メートル手前で止まってください。,Japanese,ja
+Circle around a 1-meter radius for a full 360° at 1 m/s.,半径1メートルの円を1 m/sで360°回る。,Japanese,ja
+Please share your location and your heading direction at this moment.,現在の位置と進行方向を教えてください。,Japanese,ja
+"Go to the corridor at top speed, then turn around 180° on the spot.",全速力で廊下に行き、その場で180°回転してください。,Japanese,ja
+"Please capture and send a photo of the area, and note if you see any people or chairs.",エリアの写真を撮影して送信してください。また、人や椅子が見えるかどうかを記録してください。,Japanese,ja
+"Travel to (2,2,0), rotate left 90°, advance 1.5 m at 0.8 m/s, then explain your surroundings, orientation, and location. Lastly, proceed to the place designated for cooking.","(2,2,0)に移動し、左に90°回転し、0.8 m/sで1.5 m進み、その後、周囲の状況、方位、位置を説明してください。最後に、料理のために指定された場所に進んでください。",Japanese,ja
+"Advance 3 meters at 0.25 m/s, make a full 360° rotation around a 1-meter radius, and then halt.",3メートルを0.25 m/sで進み、1メートルの半径で360°の回転を行い、その後停止します。,Japanese,ja
+Please state your current yaw angle and the count of objects in your vision.,現在のヨー角と視界内の物体の数を教えてください。,Japanese,ja
+Head to the newly detected storage box in the workshop and stop right in front of it.,ワークショップで新たに検出されたストレージボックスに向かい、その前で止まってください。,Japanese,ja
+"Spin around 180° at 30 deg/s, then reverse 2 meters at 0.3 m/s.",180°を30度/秒で回転し、その後0.3 m/sで2メートル逆行します。,Japanese,ja
+"Stop all motion, then send me details about your current location and any visible obstacles.",すべての動きを止めて、現在の位置と目に見える障害物の詳細を送ってください。,Japanese,ja
+"Go to (0,0,0) at 0.4 m/s, then execute a 90° right turn.","(0,0,0)に0.4 m/sで移動し、その後90°右に回転します。",Japanese,ja
+"Among your possible destinations, pick the one related to answering inquiries and move there now.",あなたの可能な目的地の中から、問い合わせに答えることに関連するものを選び、今すぐそこに移動してください。,Japanese,ja
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'plant', and approach it by 1 meter.",2メートルを0.2 m/sで前進し、その後、最近検出された「plant」に向かって回転し、1メートル接近します。,Japanese,ja
+Send me your current coordinates.,現在の座標を送ってください。,Japanese,ja
+"Perform a 270-degree rotation. Then, move in a V-shape of lengths 200cm each",270度回転を行います。その後、各200cmの長さのV字型に移動します。,Japanese,ja
+"Step back by half a meter. Take a snapshot of what's ahead, and describe what you can see.",半メートル後ろに下がってください。前方のスナップショットを撮り、見えるものを説明してください。,Japanese,ja
+"Describe what can you detect with your field of view. Then, walk towards any of the detected object and stop 1 meter before it.",視野で何を検出できるか説明してください。それから、検出した物体のいずれかに向かって歩き、その1メートル手前で止まってください。,Japanese,ja
+Head to the corridor. Rotate to face south which is 90 degrees to the left.,廊下に向かってください。左に90度回転して南を向いてください。,Japanese,ja
+"Assuming your start position is (0,0,0). Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in each location for 10 seconds. When finished, return to the starting position.","開始位置が (0,0,0) であると仮定します。(2,2,0) と (0,6,0) の座標の場所に移動します。それぞれの場所で10秒間滞在します。終了したら、開始位置に戻ります。",Japanese,ja
+"I want you to move backwards at 100 centimetres per second until you reach a distance of 3000 millimetres. When you reach there, send me a photo of what you can see in front of you.",100センチメートル毎秒の速度で後退し、3000ミリメートルの距離に達するまで進んでください。そこに到達したら、前方に見えるものの写真を送ってください。,Japanese,ja

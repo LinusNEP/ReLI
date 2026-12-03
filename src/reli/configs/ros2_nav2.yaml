@@ -1,0 +1,42 @@
+# ROS 2 (Humble/Jazzy) robot with Nav2 and an RGB-D camera.
+#
+# On the robot:  ros2 launch rosbridge_server rosbridge_websocket_launch.xml
+#                + bringup, localization (e.g. AMCL) and Nav2
+# Here:          reli web -c ros2_nav2
+
+robot:
+  name: ReLI robot
+  backend: rosbridge
+  limits:
+    linear_speed_max: 0.5
+    angular_speed_max_deg: 60
+  rosbridge:
+    host: localhost
+    port: 9090
+    ros_version: 2
+    cmd_vel_stamped: false       # true for Jazzy's diff_drive_controller (TwistStamped)
+    navigation_action: /navigate_to_pose
+    topics:
+      cmd_vel: /cmd_vel
+      odom: /odom
+      pose: /amcl_pose
+      color: /camera/color/image_raw/compressed
+      depth: /camera/aligned_depth_to_color/image_raw
+      camera_info: /camera/color/camera_info
+
+camera:
+  source: robot
+  extrinsics: {x: 0.15, y: 0.0, z: 0.40}
+
+llm:
+  provider: openai
+  model: gpt-5.4-mini
+
+perception:
+  detector: sam3
+
+safety:
+  workspace: {x_min: -20.0, x_max: 20.0, y_min: -20.0, y_max: 20.0}
+
+destinations:
+  dock: {name: Charging dock, aliases: [charger, home], x: 0.0, y: 0.0, yaw_deg: 180}

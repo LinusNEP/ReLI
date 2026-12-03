@@ -1,0 +1,28 @@
+# Multilingual smoke-test benchmark: reli eval -c sim sample
+# Reference plans use the destinations and objects of the bundled `sim` configuration.
+# Tiers: HRL = high-resource, LRL = low-resource, VUL = vulnerable (incl. creoles).
+{"id": "en-motion-1", "language": "en", "tier": "HRL", "category": "motion", "text": "Move forward 2 meters and then turn left 90 degrees.", "gold": [{"action": "MOVE", "distance": 2}, {"action": "TURN", "angle": 90, "direction": "left"}]}
+{"id": "de-motion-1", "language": "de", "tier": "HRL", "category": "motion", "text": "Fahre einen Meter rückwärts.", "gold": [{"action": "MOVE", "distance": 1, "direction": "backward"}]}
+{"id": "fr-motion-1", "language": "fr", "tier": "HRL", "category": "motion", "text": "Tourne à droite de 45 degrés.", "gold": [{"action": "TURN", "angle": 45, "direction": "right"}]}
+{"id": "es-motion-1", "language": "es", "tier": "HRL", "category": "motion", "text": "Avanza 150 centímetros a 0,3 metros por segundo.", "gold": [{"action": "MOVE", "distance": 1.5, "speed": 0.3}]}
+{"id": "hi-motion-1", "language": "hi", "tier": "HRL", "category": "motion", "text": "दो मीटर आगे बढ़ो।", "gold": [{"action": "MOVE", "distance": 2}]}
+{"id": "ar-motion-1", "language": "ar", "tier": "HRL", "category": "motion", "text": "استدر إلى اليسار ٩٠ درجة.", "gold": [{"action": "TURN", "angle": 90, "direction": "left"}]}
+{"id": "it-pattern-1", "language": "it", "tier": "HRL", "category": "pattern", "text": "Disegna un quadrato con lati di un metro.", "gold": [{"action": "POLYGON", "sides": 4, "side_length": 1}]}
+{"id": "pt-pattern-1", "language": "pt", "tier": "HRL", "category": "pattern", "text": "Faça um círculo com raio de um metro.", "gold": [{"action": "ARC", "radius": 1, "angle": 360}]}
+{"id": "en-pattern-1", "language": "en", "tier": "HRL", "category": "pattern", "text": "Drive a rectangle 2 meters long and 1 meter wide, turning right.", "gold": [{"action": "RECTANGLE", "length": 2, "width": 1, "direction": "right"}]}
+{"id": "zh-nav-1", "language": "zh-Hans", "tier": "HRL", "category": "navigation", "text": "导航到厨房", "gold": [{"action": "GO_TO_DESTINATION", "destination": "kitchen"}]}
+{"id": "ja-nav-1", "language": "ja", "tier": "HRL", "category": "navigation", "text": "エレベーターまで行ってください。", "gold": [{"action": "GO_TO_DESTINATION", "destination": "elevator"}]}
+{"id": "en-nav-1", "language": "en", "tier": "HRL", "category": "navigation", "text": "Go to the printing room and then come back to the origin.", "gold": [{"action": "GO_TO_DESTINATION", "destination": "printing_room"}, {"action": "GO_TO_DESTINATION", "destination": "origin"}]}
+{"id": "en-nav-2", "language": "en", "tier": "HRL", "category": "navigation", "text": "Go to x 3, y -2.", "gold": [{"action": "GO_TO_COORDINATES", "x": 3, "y": -2}]}
+{"id": "sw-nav-1", "language": "sw", "tier": "LRL", "category": "navigation", "text": "Nenda jikoni.", "gold": [{"action": "GO_TO_DESTINATION", "destination": "kitchen"}]}
+{"id": "pcm-nav-1", "language": "pcm", "tier": "VUL", "category": "navigation", "text": "Abeg waka go kitchen.", "gold": [{"action": "GO_TO_DESTINATION", "destination": "kitchen"}]}
+{"id": "de-query-1", "language": "de", "tier": "HRL", "category": "query", "text": "Wo bist du gerade?", "gold": [{"action": "REPORT_POSE"}]}
+{"id": "es-query-1", "language": "es", "tier": "HRL", "category": "query", "text": "¿Qué ves a tu alrededor?", "gold": [{"action": "DESCRIBE_SCENE"}]}
+{"id": "it-query-1", "language": "it", "tier": "HRL", "category": "query", "text": "Mandami una foto.", "gold": [{"action": "SEND_IMAGE"}]}
+{"id": "fr-object-1", "language": "fr", "tier": "HRL", "category": "object", "text": "Va vers la chaise.", "gold": [{"action": "GO_TO_OBJECT", "object": "chair"}]}
+{"id": "en-object-1", "language": "en", "tier": "HRL", "category": "object", "text": "Turn to face the plant.", "gold": [{"action": "FACE_OBJECT", "object": "plant"}]}
+{"id": "en-control-1", "language": "en", "tier": "HRL", "category": "control", "text": "Wait for two minutes.", "gold": [{"action": "WAIT", "duration": 120}]}
+{"id": "zh-conv-1", "language": "zh-Hans", "tier": "HRL", "category": "conversation", "text": "你好，你叫什么名字？", "intent": "converse"}
+{"id": "de-conv-1", "language": "de", "tier": "HRL", "category": "conversation", "text": "Danke schön!", "intent": "converse"}
+{"id": "en-clarify-1", "language": "en", "tier": "HRL", "category": "conversation", "text": "Move forward.", "intent": "clarify"}
+{"id": "en-refuse-1", "language": "en", "tier": "HRL", "category": "conversation", "text": "Climb the stairs to the second floor.", "intent": "refuse"}

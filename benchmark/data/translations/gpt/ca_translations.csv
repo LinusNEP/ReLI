@@ -1,0 +1,131 @@
+﻿text,translated_text,language,language_code
+"Could you go to the destination x = 2, y = 2, z = 0. While there, turn 90 degrees to the left and move 1.5m forward at the speed of 0.8m/s. Afterwards, describe what you can see around you. Also, send me details about your current orientation and your coordinates.","Podries anar a la destinació x = 2, y = 2, z = 0. Un cop allà, gira 90 graus a l'esquerra i avança 1,5 m a una velocitat de 0,8 m/s. Després, descriu què pots veure al teu voltant. També, envia'm detalls sobre la teva orientació actual i les teves coordenades.",Catalan,ca
+"Go to the location with coordinates (6, 0, 0). While there, turn 90 degrees to the right and describe what you can see around you. Afterwards, move 2.5 m forward at the speed of 0.8 m/s. Then, send me details about your current orientation and your coordinates. Finally, among your known destinations, head to the location where one can make administrative inquiries. Do not forget to send me a photo when you complete the tasks and return to the position (0, 0,0).","Ves a la ubicació amb coordenades (6, 0, 0). Mentre estiguis allà, gira 90 graus a la dreta i descriu què pots veure al teu voltant. Després, avança 2,5 m a una velocitat de 0,8 m/s. A continuació, envia'm detalls sobre la teva orientació actual i les teves coordenades. Finalment, entre les teves destinacions conegudes, dirigeix-te a la ubicació on es poden fer consultes administratives. No oblidis enviar-me una foto quan completis les tasques i tornis a la posició (0, 0, 0).",Catalan,ca
+"How long would it take you to travel between the locations (2, 2, 0) and (0, -6, 0) at the speed of 2.88km/hr?","Quant de temps trigaries a viatjar entre les ubicacions (2, 2, 0) i (0, -6, 0) a la velocitat de 2,88 km/h?",Catalan,ca
+"Go to (2, -1, 0) at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","Ves a (2, -1, 0) a 0,5 m/s, després gira 90 graus a l'esquerra i avança 1 metre.",Catalan,ca
+"Move 2 meters forward at speed 0.3 m/s, turn right 45 degrees, then move 1 meter backward.","Mou-te 2 metres endavant a una velocitat de 0,3 m/s, gira a la dreta 45 graus, després mou-te 1 metre enrere.",Catalan,ca
+"Where are you right now, and what is your orientation?","On ets ara mateix, i quina és la teva orientació?",Catalan,ca
+Navigate to the newly detected chair close to you.,Navega fins a la cadira recentment detectada a prop teu.,Catalan,ca
+Head to the secretary's office without exceeding 0.4 m/s.,"Dirigeix-te a l'oficina de la secretària sense superar els 0,4 m/s.",Catalan,ca
+"Rotate 180 degrees at radius 0.5 meters and speed 0.25 m/s, then stop all movement.","Gira 180 graus a un radi de 0,5 metres i una velocitat de 0,25 m/s, després atura tot moviment.",Catalan,ca
+What objects do you see in front of you currently?,Quins objectes veus actualment davant teu?,Catalan,ca
+"Drive forward 1 meter, then rotate to face any detected with the highest probabilitiy.","Avança 1 metre, després gira per enfrontar-te a qualsevol detectat amb la probabilitat més alta.",Catalan,ca
+"Move back. Pause for 10s, then move in a sqaure pattern of length 3.5m.","Mou-te enrere. Pausa durant 10s, després mou-te en un patró quadrat de longitud 3,5m.",Catalan,ca
+Please take a picture of your surroundings and send it to me.,"Si us plau, fes una foto del teu entorn i envia-me-la.",Catalan,ca
+"Among your known destinations, take me to the place where I can handle administrative tasks.","D'entre les teves destinacions conegudes, porta'm al lloc on pugui gestionar tasques administratives.",Catalan,ca
+"Move forward 1.2 meters at speed 0.2 m/s, then turn left 90 degrees, then move backward 2 meters.","Mou-te endavant 1,2 metres a una velocitat de 0,2 m/s, després gira a l'esquerra 90 graus, després mou-te enrere 2 metres.",Catalan,ca
+"Go to the location x:-1, y:3, z:0 at max speed, then describe everything you detect there.","Ves a la ubicació x:-1, y:3, z:0 a velocitat màxima, després descriu tot el que detectis allà.",Catalan,ca
+"Which direction are you facing, and what is your yaw angle in degrees?",En quina direcció estàs mirant i quin és el teu angle de guinyada en graus?,Catalan,ca
+Move front and then navigate to the workshop.,Mou-te cap endavant i després navega fins al taller.,Catalan,ca
+Please rotate 45 degrees to the left and move 2 meters at 0.3 m/s.,"Si us plau, gireu 45 graus a l'esquerra i moveu-vos 2 metres a 0,3 m/s.",Catalan,ca
+"What is your maximum movement speed, and how far can you travel at 0.5m/s?","Quina és la teva velocitat màxima de moviment, i quina distància pots recórrer a 0,5 m/s?",Catalan,ca
+"Send me a live image, then list any potential obstacles you detect.","Envia'm una imatge en directe, després enumera qualsevol obstacle potencial que detectis.",Catalan,ca
+Move backward 1.5 meters at 0.5 m/s and then turn 180 degrees.,"Mou-te enrere 1,5 metres a 0,5 m/s i després gira 180 graus.",Catalan,ca
+"Take me to the place where I can cook meals, but keep your speed under 0.4 m/s.","Porta'm al lloc on puc cuinar àpats, però mantingues la velocitat per sota de 0,4 m/s.",Catalan,ca
+"Rotate to face any detected chair, then move forward 1 meter at 0.2 m/s towards it.","Gira per enfocar qualsevol cadira detectada, després avança 1 metre a 0,2 m/s cap a ella.",Catalan,ca
+Describe any object in your field of view right now.,Descriu qualsevol objecte que tinguis al camp de visió ara mateix.,Catalan,ca
+"Move forward 2 meters, rotate 90 degrees with radius 1 meter, then proceed another 2 meters.","Avança 2 metres, gira 90 graus amb un radi d'1 metre, després continua 2 metres més.",Catalan,ca
+"Head to x:5, y:-2, z:0, and if you see a person there, stop in front of them.","Dirigeix-te a x:5, y:-2, z:0, i si veus una persona allà, atura't davant d'ella.",Catalan,ca
+Which tasks are you capable of performing right now?,Quines tasques ets capaç de realitzar ara mateix?,Catalan,ca
+"Go to the kitchen quickly, then describe your surroundings once you arrive.","Ves a la cuina ràpidament, després descriu el teu entorn un cop hi arribis.",Catalan,ca
+"Move forward 1 meter, move backward 1 meter, then turn left 90 degrees at speed 20 deg/s.","Mou-te endavant 1 metre, mou-te enrere 1 metre, després gira a l'esquerra 90 graus a una velocitat de 20 graus/s.",Catalan,ca
+"Navigate to the location x:1, y:4, z:0 at 0.3 m/s, rotate 180 degrees, and describe what you see.","Navega fins a la ubicació x:1, y:4, z:0 a 0,3 m/s, gira 180 graus i descriu el que veus.",Catalan,ca
+Could you rotate to face any detected person and then approach it by 1.5 meters?,"Podries girar-te per mirar qualsevol persona detectada i després acostar-t'hi a 1,5 metres?",Catalan,ca
+Tell me your current orientation and coordinates.,Digue'm la teva orientació actual i les coordenades.,Catalan,ca
+"Turn right 45 degrees, stop all actions for 8 seconds, and then move forward for 2 meters at 0.2 m/s.","Gira a la dreta 45 graus, atura totes les accions durant 8 segons, i després avança 2 metres a 0,2 m/s.",Catalan,ca
+"Among your known destinations, take me to where I can print documents or manage printing tasks.","Entre les teves destinacions conegudes, porta'm a on pugui imprimir documents o gestionar tasques d'impressió.",Catalan,ca
+"Perform a semicircle drive with radius 3 m for 180 degrees at 0.25 m/s, then stop.","Realitza un recorregut semicircular amb un radi de 3 m durant 180 graus a 0,25 m/s, després atura't.",Catalan,ca
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","Avança 2 metres a 0,4 m/s, gira a la dreta 90 graus, després descriu qualsevol objecte que detectis.",Catalan,ca
+"Go to x:-3, y:2, z:0, then rotate 90 degrees left, then move 1.5 meters forward at 0.2 m/s.","Ves a x:-3, y:2, z:0, després gira 90 graus a l'esquerra, després avança 1,5 metres a 0,2 m/s.",Catalan,ca
+Please show me an image of your front view now.,"Si us plau, mostra'm una imatge de la teva vista frontal ara.",Catalan,ca
+What company built you and what are your capabuilities?,Quina empresa et va construir i quines són les teves capacitats?,Catalan,ca
+Drive in a circular path of radius 2 m for 360 degrees at speed 0.3 m/s.,"Conduir en un camí circular de radi 2 m durant 360 graus a una velocitat de 0,3 m/s.",Catalan,ca
+"Where are you right now, and what direction are you facing?",On ets ara mateix i cap a quina direcció estàs mirant?,Catalan,ca
+"Navigate to the corridor at your maximum speed, then rotate in place for 180 degrees.","Dirigeix-te al passadís a la teva màxima velocitat, després gira sobre el teu eix 180 graus.",Catalan,ca
+Send an image of your surroundings and list any humans or chairs you detect.,Envia una imatge del teu entorn i enumera qualsevol humà o cadira que detectis.,Catalan,ca
+"Go to coordinates x:2, y:2, z:0. While there, turn 90 degrees left and move 1.5 m forward at 0.8 m/s. Then describe what you see, and tell me your orientation and coordinates. Finally, among the named destinations, go where I can cook food.","Ves a les coordenades x:2, y:2, z:0. Mentre estiguis allà, gira 90 graus a l'esquerra i avança 1,5 m a 0,8 m/s. Després descriu què veus i digues-me la teva orientació i coordenades. Finalment, entre les destinacions anomenades, ves on puc cuinar menjar.",Catalan,ca
+"Move forward 3 meters at 0.25 m/s, rotate 360 degrees with radius 1 meter, then stop.","Mou-te endavant 3 metres a 0,25 m/s, gira 360 graus amb un radi d'1 metre, després atura't.",Catalan,ca
+"What is your yaw angle right now, and how many objects can you see?","Quin és el teu angle de guinyada ara mateix, i quants objectes pots veure?",Catalan,ca
+Head to the workshop and describe what you can see there.,Dirigeix-te al taller i descriu el que hi pots veure.,Catalan,ca
+"Rotate 180 degrees at speed 30 deg/s, then move backward 2 meters at 0.3 m/s.","Gira 180 graus a una velocitat de 30 graus/s, després mou-te enrere 2 metres a 0,3 m/s.",Catalan,ca
+"Stop all motion after moving right for 2m, then send me details about your current location and any visible obstacles.","Atura tot moviment després de moure's 2 m a la dreta, després envia'm detalls sobre la teva ubicació actual i qualsevol obstacle visible.",Catalan,ca
+"Please navigate to x:0, y:0, z:0 at a speed of 0.4 m/s, then rotate 90 degrees to the right.","Si us plau, navega fins a x:0, y:0, z:0 a una velocitat de 0,4 m/s, després gira 90 graus a la dreta.",Catalan,ca
+"Among your possible destinations, pick the one related to answering inquiries about administrative tasks and move there now.","D'entre les teves possibles destinacions, tria la relacionada amb respondre consultes sobre tasques administratives i trasllada-t'hi ara.",Catalan,ca
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'person', and approach it by 1 meter.","Avança 2 metres a 0,2 m/s, després gira per enfrontar-te a la 'persona' detectada recentment i acosta-t'hi 1 metre.",Catalan,ca
+Tell me about yourself in Chinese. Which company built you and what can you do?,Anglès: Parla'm de tu en xinès. Quina empresa et va construir i què pots fer?,Catalan,ca
+"Move to coordinate x:3, y:-4, z:0, wait for 10s, and then turn left. Report what you can see within your view. Finally, head to the location where I can enjoy meals and refreshments.","Mou-te a la coordenada x:3, y:-4, z:0, espera 10s, i després gira a l'esquerra. Informa del que pots veure dins del teu camp de visió. Finalment, dirigeix-te al lloc on pugui gaudir de menjars i begudes.",Catalan,ca
+There is network connection problem around here. Could you take me to where I can maintain the server equipment,Hi ha un problema de connexió de xarxa per aquí. Em podries portar on puc mantenir l'equip del servidor?,Catalan,ca
+"Go to coordinates (2,2,0), turn left 90°, walk forward 1.5 meters at 0.8 m/s. After that, please share your location, orientation, and describe any surroundings you observe.","Ves a les coordenades (2,2,0), gira a l'esquerra 90°, camina endavant 1,5 metres a 0,8 m/s. Després, si us plau, comparteix la teva ubicació, orientació i descriu qualsevol entorn que observis.",Catalan,ca
+Where can I get information about you?,On puc obtenir informació sobre tu?,Catalan,ca
+Send me a photo of what you can see around you,Envia'm una foto del que pots veure al teu voltant,Catalan,ca
+"Move in a rectangular pattern of length 4m and breath 2.5m. Pause for 10s after completion, then return to the location x = 0, y=0, and z = 0.","Mou-te en un patró rectangular de longitud 4m i amplada 2,5m. Pausa durant 10s després de completar-ho, després torna a la ubicació x = 0, y = 0, i z = 0.",Catalan,ca
+"Go to the location (0,0,0)","Ves a la ubicació (0,0,0)",Catalan,ca
+Move forward 5 meters at a speed of 0.8 m/s.,"Avança 5 metres a una velocitat de 0,8 m/s.",Catalan,ca
+"Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in the locations for 10 seconds each. When finished, return to the starting position. I assume that you started at (0,0,0)","Ves als llocs amb coordenades (2,2,0) i (0,6,0). Queda't als llocs durant 10 segons cadascun. Quan acabis, torna a la posició inicial. Suposo que has començat a (0,0,0).",Catalan,ca
+Move backwards at a speed of 100 centimeters per second until you reach a distance of 3000 millimeters.,Mou-te enrere a una velocitat de 100 centímetres per segon fins que arribis a una distància de 3000 mil·límetres.,Catalan,ca
+"Turn left and travel 0.04km with your maximum speed.  When finished, return to the location x:0,y:0,z:0.","Gira a l'esquerra i recorre 0,04 km a la teva velocitat màxima. Quan acabis, torna a la ubicació x:0,y:0,z:0.",Catalan,ca
+"Among the destinations you can navigate to, take me to where I can cook food","Entre les destinacions a les quals pots navegar, porta'm on pugui cuinar menjar.",Catalan,ca
+"Move diagonally at one meter per second for 3.5 meters, thereafter make a circular movement with a radius of 1.5 meters at your minimum speed.","Mou-te en diagonal a un metre per segon durant 3,5 metres, després fes un moviment circular amb un radi d'1,5 metres a la teva velocitat mínima.",Catalan,ca
+Rotate 360 degrees and move in a rectangular pattern of length 9.8ft and breadth 59 inches,"Gira 360 graus i mou-te en un patró rectangular de longitud 9,8 peus i amplada 59 polzades.",Catalan,ca
+"Turn left 45 degrees and proceed straight for 5 meters. Pause for 10 seconds, half of the distance","Gira a l'esquerra 45 graus i avança recte durant 5 metres. Pausa durant 10 segons, la meitat de la distància.",Catalan,ca
+"Could you please tell me your orientation? Also, tell me what direction are you facing?","Em podries dir la teva orientació? També, digues-me en quina direcció estàs mirant?",Catalan,ca
+"Among you known destinations, take me to where I can attend meetings, presentations, or conferences","Entre les destinacions conegudes, porta'm a on pugui assistir a reunions, presentacions o conferències.",Catalan,ca
+"Now it is my break time and I want to enjoy nature . Among your known destinations, could you take me to where I can do that, and then come back to your charge station (0,0,0)","Ara és la meva hora de descans i vull gaudir de la natura. D'entre les teves destinacions conegudes, podries portar-me a un lloc on pugui fer-ho, i després tornar a la teva estació de càrrega (0,0,0)",Catalan,ca
+Is there a place among your known destinations that one can attend to personal hygiene?,Hi ha algun lloc entre les teves destinacions conegudes on es pugui atendre la higiene personal?,Catalan,ca
+"Advance one and half meters, then rotate 90 degrees left.","Avança un metre i mig, després gira 90 graus a l'esquerra.",Catalan,ca
+There are smokes coming from the kitchen. Could you go there and tell me what you can see. Do not forget to send me photo of the surrounding immediately you get there,Hi ha fum que surt de la cuina. Podries anar-hi i dir-me què veus? No oblidis enviar-me una foto dels voltants tan aviat com hi arribis.,Catalan,ca
+"Go to x:2, y:-1, z:0 at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","Ves a x:2, y:-1, z:0 a 0,5 m/s, després gira 90 graus a l'esquerra i avança 1 metre.",Catalan,ca
+"Advance 2 meters at 0.3 m/s, rotate 45° to the right, and then reverse for 1 meter.","Avança 2 metres a 0,3 m/s, gira 45° a la dreta i després retrocedeix 1 metre.",Catalan,ca
+"Where are you right now, and what is your orientation?",On ets ara mateix i quina és la teva orientació?,Catalan,ca
+Navigate to the newly detected sofa in the living area.,Navega fins al sofà recentment detectat a la zona d'estar.,Catalan,ca
+Head to the secretary's office without exceeding 0.4 m/s.,"Dirigeix-te a l'oficina de la secretària sense superar els 0,4 m/s.",Catalan,ca
+"Rotate 180 degrees at radius 2 meters and speed 0.25 m/s, then stop all movement.","Gira 180 graus a un radi de 2 metres i una velocitat de 0,25 m/s, després atura tot moviment.",Catalan,ca
+Can you tell me which objects are directly in front of you now?,Em pots dir quins objectes tens directament davant teu ara?,Catalan,ca
+"Drive forward 1 meter, then rotate to face the lamp you just detected.","Avança 1 metre, després gira per mirar cap a la làmpada que acabes de detectar.",Catalan,ca
+"Stop everything you are doing right now, and head to Prof.'s office.",Atura tot el que estàs fent ara mateix i dirigeix-te al despatx del Prof.,Catalan,ca
+Kindly capture an image of your current environment and send it over.,"Si us plau, fes una foto del teu entorn actual i envia-la.",Catalan,ca
+"Among your known destinations, take me to the place where I can work on metal cutting task","D'entre les teves destinacions conegudes, porta'm al lloc on pugui treballar en la tasca de tall de metall.",Catalan,ca
+"Move forward 3 meters at speed 0.2 m/s, then turn left 90 degrees.","Avança 3 metres a una velocitat de 0,2 m/s, després gira a l'esquerra 90 graus.",Catalan,ca
+"Go to the location (-1,3,0) at max speed, then describe everything you detect there.","Ves a la ubicació (-1,3,0) a velocitat màxima, després descriu tot el que detectis allà.",Catalan,ca
+"Which direction are you facing, and what is your yaw angle in degrees?",En quina direcció estàs mirant i quin és el teu angle de guinyada en graus?,Catalan,ca
+Please turn right and move 2 meters at 0.3 m/s,"Si us plau, gireu a la dreta i moveu-vos 2 metres a 0,3 m/s",Catalan,ca
+What is your maximum movement speed?,Quina és la teva velocitat màxima de moviment?,Catalan,ca
+"Send me a live image, then list any potential obstacles you detect.","Envia'm una imatge en directe, després enumera qualsevol obstacle potencial que detectis.",Catalan,ca
+"Reverse for four meters at 0.5 m/s, then rotate 180°.","Inverteix durant quatre metres a 0,5 m/s, després gira 180°.",Catalan,ca
+"Rotate to face the newly detected chair, then move forward 1 meter at 0.2 m/s.","Gira per encarar la cadira recentment detectada, després avança 1 metre a 0,2 m/s.",Catalan,ca
+Describe any humans in your field of view right now.,Descriu qualsevol ésser humà que tinguis al teu camp de visió ara mateix.,Catalan,ca
+"Travel ahead for 2 meters, turn 90° using a 1-meter radius arc, then continue forward 2 more meters.","Avança 2 metres, gira 90° utilitzant un arc de radi d'1 metre, després continua endavant 2 metres més.",Catalan,ca
+"Navigate to (5, -2, 0); upon detecting any person present, halt right in front of them.","Navega fins a (5, -2, 0); en detectar qualsevol persona present, atura't just davant d'ella.",Catalan,ca
+Please list your currently available abilities or tasks you can carry out.,"Si us plau, enumereu les vostres habilitats o tasques disponibles actualment que podeu dur a terme.",Catalan,ca
+"Please hurry to the kitchen; once you've arrived, provide a description of what you see.","Si us plau, afanya't a la cuina; un cop hi hagis arribat, proporciona una descripció del que veus.",Catalan,ca
+"Go forward 1 meter, then reverse for 1 meter, and finally rotate left 90° at a rate of 20 deg/s.","Avança 1 metre, després retrocedeix 1 metre, i finalment gira a l'esquerra 90° a una velocitat de 20 deg/s.",Catalan,ca
+"Proceed to (1,4,0) at 0.3 m/s, execute a 180° rotation, and report your visual observations.","Procediu a (1,4,0) a 0,3 m/s, executeu una rotació de 180° i informeu de les vostres observacions visuals.",Catalan,ca
+Could you rotate to face the lamp in the corner and then approach it by 1.5 meters?,"Podries girar-te per mirar cap a la làmpada a la cantonada i després acostar-t'hi 1,5 metres?",Catalan,ca
+"Could you provide your current position and orientation, please?","Podries proporcionar la teva posició i orientació actuals, si us plau?",Catalan,ca
+"Stop all actions, then turn right 45 degrees and move 2 meters at 0.2 m/s.","Atura totes les accions, després gira 45 graus a la dreta i mou-te 2 metres a 0,2 m/s.",Catalan,ca
+"Among your known destinations, take me to where I can wash my hands.","D'entre les teves destinacions conegudes, porta'm on pugui rentar-me les mans.",Catalan,ca
+"Drive in a 180° arc with a 3-meter radius at 0.25 m/s, then come to a complete stop.","Conduïu en un arc de 180° amb un radi de 3 metres a 0,25 m/s, després atureu-vos completament.",Catalan,ca
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","Avança 2 metres a 0,4 m/s, gira a la dreta 90 graus, després descriu qualsevol objecte que detectis.",Catalan,ca
+"Head to (-3, 2, 0). Turn left 90° there, then move forward 1.5 m at 0.2 m/s.","Dirigeix-te a (-3, 2, 0). Gira a l'esquerra 90° allà, després avança 1,5 m a 0,2 m/s.",Catalan,ca
+Kindly provide a snapshot of what is currently in front of you.,"Si us plau, proporciona una instantània del que tens actualment davant teu.",Catalan,ca
+"If you see a 'trash bin', navigate to it and stop 0.5 meters away.","Si veus una 'paperera', dirigeix-t'hi i atura't a 0,5 metres de distància.",Catalan,ca
+Circle around a 1-meter radius for a full 360° at 1 m/s.,Fes un cercle al voltant d'un radi d'1 metre per a un complet 360° a 1 m/s.,Catalan,ca
+Please share your location and your heading direction at this moment.,"Si us plau, comparteix la teva ubicació i la teva direcció en aquest moment.",Catalan,ca
+"Go to the corridor at top speed, then turn around 180° on the spot.","Ves al passadís a tota velocitat, després gira 180° sobre el lloc.",Catalan,ca
+"Please capture and send a photo of the area, and note if you see any people or chairs.","Si us plau, fes una foto de la zona i envia-la, i indica si veus alguna persona o cadira.",Catalan,ca
+"Travel to (2,2,0), rotate left 90°, advance 1.5 m at 0.8 m/s, then explain your surroundings, orientation, and location. Lastly, proceed to the place designated for cooking.","Viatja a (2,2,0), gira a l'esquerra 90°, avança 1,5 m a 0,8 m/s, després explica el teu entorn, orientació i ubicació. Finalment, dirigeix-te al lloc designat per cuinar.",Catalan,ca
+"Advance 3 meters at 0.25 m/s, make a full 360° rotation around a 1-meter radius, and then halt.","Avança 3 metres a 0,25 m/s, fes una rotació completa de 360° al voltant d'un radi d'1 metre, i després atura't.",Catalan,ca
+Please state your current yaw angle and the count of objects in your vision.,"Si us plau, indiqueu el vostre angle de guinyada actual i el nombre d'objectes en la vostra visió.",Catalan,ca
+Head to the newly detected storage box in the workshop and stop right in front of it.,Dirigeix-te a la caixa d'emmagatzematge recentment detectada al taller i atura't just davant d'ella.,Catalan,ca
+"Spin around 180° at 30 deg/s, then reverse 2 meters at 0.3 m/s.","Gira 180° a 30 deg/s, després retrocedeix 2 metres a 0,3 m/s.",Catalan,ca
+"Stop all motion, then send me details about your current location and any visible obstacles.","Atura tot moviment, després envia'm detalls sobre la teva ubicació actual i qualsevol obstacle visible.",Catalan,ca
+"Go to (0,0,0) at 0.4 m/s, then execute a 90° right turn.","Ves a (0,0,0) a 0,4 m/s, després executa un gir de 90° a la dreta.",Catalan,ca
+"Among your possible destinations, pick the one related to answering inquiries and move there now.","Entre les teves possibles destinacions, tria la relacionada amb respondre consultes i trasllada-t'hi ara.",Catalan,ca
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'plant', and approach it by 1 meter.","Avança 2 metres a 0,2 m/s, després gira per enfrontar-te a la 'planta' detectada recentment i acosta-t'hi 1 metre.",Catalan,ca
+Send me your current coordinates.,Envia'm les teves coordenades actuals.,Catalan,ca
+"Perform a 270-degree rotation. Then, move in a V-shape of lengths 200cm each","Realitza una rotació de 270 graus. A continuació, mou-te en forma de V amb longituds de 200 cm cadascuna.",Catalan,ca
+"Step back by half a meter. Take a snapshot of what's ahead, and describe what you can see.",Fes un pas enrere mig metre. Fes una instantània del que tens davant i descriu el que pots veure.,Catalan,ca
+"Describe what can you detect with your field of view. Then, walk towards any of the detected object and stop 1 meter before it.","Descriu què pots detectar amb el teu camp de visió. A continuació, camina cap a qualsevol dels objectes detectats i atura't 1 metre abans d'arribar-hi.",Catalan,ca
+Head to the corridor. Rotate to face south which is 90 degrees to the left.,"Dirigeix-te al passadís. Gira per mirar cap al sud, que és 90 graus a l'esquerra.",Catalan,ca
+"Assuming your start position is (0,0,0). Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in each location for 10 seconds. When finished, return to the starting position.","Suposant que la teva posició inicial és (0,0,0). Ves a les ubicacions amb coordenades (2,2,0) i (0,6,0). Queda't a cada ubicació durant 10 segons. Quan acabis, torna a la posició inicial.",Catalan,ca
+"I want you to move backwards at 100 centimetres per second until you reach a distance of 3000 millimetres. When you reach there, send me a photo of what you can see in front of you.","Vull que et moguis enrere a 100 centímetres per segon fins que arribis a una distància de 3000 mil·límetres. Quan hi arribis, envia'm una foto del que pots veure davant teu.",Catalan,ca

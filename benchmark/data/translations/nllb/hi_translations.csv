@@ -1,0 +1,131 @@
+﻿text,translated_text,language,language_code
+"Could you go to the destination x = 2, y = 2, z = 0. While there, turn 90 degrees to the left and move 1.5m forward at the speed of 0.8m/s. Afterwards, describe what you can see around you. Also, send me details about your current orientation and your coordinates.","क्या आप गंतव्य x = 2, y = 2, z = 0 पर जा सकते हैं, जबकि वहाँ, 90 डिग्री बाईं ओर मोड़ें और 0.8m / s की गति से 1.5 मीटर आगे बढ़ें। इसके बाद, आप अपने आसपास क्या देख सकते हैं का वर्णन करें। इसके अलावा, मुझे अपने वर्तमान अभिविन्यास और अपने निर्देशांक के बारे में विवरण भेजें।",Hindi,hi
+"Go to the location with coordinates (6, 0, 0). While there, turn 90 degrees to the right and describe what you can see around you. Afterwards, move 2.5 m forward at the speed of 0.8 m/s. Then, send me details about your current orientation and your coordinates. Finally, among your known destinations, head to the location where one can make administrative inquiries. Do not forget to send me a photo when you complete the tasks and return to the position (0, 0,0).","निर्देशांक (6, 0, 0) के साथ स्थान पर जाएं। वहां, 90 डिग्री दाईं ओर मोड़ें और अपने आसपास क्या देख सकते हैं, इसका वर्णन करें। इसके बाद, 0.8 मीटर / सेकंड की गति से 2.5 मीटर आगे बढ़ें। फिर, मुझे अपने वर्तमान अभिविन्यास और अपने निर्देशांक के बारे में विवरण भेजें। अंत में, अपने ज्ञात गंतव्यों में से, उस स्थान पर जाएं जहां कोई प्रशासनिक पूछताछ कर सकता है। जब आप कार्यों को पूरा करते हैं तो मुझे एक फोटो भेजने के लिए मत भूलना और स्थिति (0, 0, 0) पर वापस आएं।",Hindi,hi
+"How long would it take you to travel between the locations (2, 2, 0) and (0, -6, 0) at the speed of 2.88km/hr?","आपको 2.88 किमी/घंटे की गति से (2, 2, 0) और (0, -6, 0) स्थानों के बीच यात्रा करने में कितना समय लगेगा?",Hindi,hi
+"Go to (2, -1, 0) at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","0.5 मीटर/सेकंड की गति से (2, -1, 0) पर जाएं, फिर 90 डिग्री बाईं ओर मोड़ें और 1 मीटर आगे बढ़ें।",Hindi,hi
+"Move 2 meters forward at speed 0.3 m/s, turn right 45 degrees, then move 1 meter backward.","0.3 मीटर/सेकंड की गति से 2 मीटर आगे बढ़ें, 45 डिग्री दाईं ओर मोड़ें, फिर 1 मीटर पीछे की ओर बढ़ें।",Hindi,hi
+"Where are you right now, and what is your orientation?","आप इस समय कहाँ हैं, और आपका अभिविन्यास क्या है?",Hindi,hi
+Navigate to the newly detected chair close to you.,अपने निकट के नए पता लगाए गए कुर्सी पर जाएं।,Hindi,hi
+Head to the secretary's office without exceeding 0.4 m/s.,0.4 मीटर/सेकंड से अधिक नहीं होकर सचिव के कार्यालय की ओर बढ़ें।,Hindi,hi
+"Rotate 180 degrees at radius 0.5 meters and speed 0.25 m/s, then stop all movement.","0.5 मीटर के त्रिज्या पर 180 डिग्री घूमें और 0.25 मीटर/सेकंड की गति से, फिर सभी आंदोलनों को रोकें।",Hindi,hi
+What objects do you see in front of you currently?,आप वर्तमान में अपने सामने कौन-सी वस्तुएं देखते हैं?,Hindi,hi
+"Drive forward 1 meter, then rotate to face any detected with the highest probabilitiy.","आगे 1 मीटर ड्राइव, फिर सबसे अधिक संभावना के साथ किसी भी पता लगाने का सामना करने के लिए घूमने.",Hindi,hi
+"Move back. Pause for 10s, then move in a sqaure pattern of length 3.5m.","पीछे हटें, 10 सेकंड के लिए रुकें, फिर 3.5 मीटर की लंबाई के स्क्वायर पैटर्न में आगे बढ़ें।",Hindi,hi
+Please take a picture of your surroundings and send it to me.,कृपया अपने आसपास की तस्वीर लें और मुझे भेजें।,Hindi,hi
+"Among your known destinations, take me to the place where I can handle administrative tasks.","अपने ज्ञात गंतव्यों में से, मुझे उस स्थान पर ले जाएं जहां मैं प्रशासनिक कार्यों को संभाल सकता हूं।",Hindi,hi
+"Move forward 1.2 meters at speed 0.2 m/s, then turn left 90 degrees, then move backward 2 meters.","0.2 मीटर/सेकंड की गति से 1.2 मीटर आगे बढ़ें, फिर 90 डिग्री बाएं मोड़ें, फिर 2 मीटर पीछे बढ़ें।",Hindi,hi
+"Go to the location x:-1, y:3, z:0 at max speed, then describe everything you detect there.","अधिकतम गति पर x:-1, y:3, z:0 स्थान पर जाएं, फिर आप वहाँ पता लगाने के लिए सब कुछ का वर्णन करें.",Hindi,hi
+"Which direction are you facing, and what is your yaw angle in degrees?","आप किस दिशा की ओर मुड़ रहे हैं, और आपके घूंघट का कोण डिग्री में क्या है?",Hindi,hi
+Move front and then navigate to the workshop.,आगे बढ़ें और फिर कार्यशाला के लिए नेविगेट करें।,Hindi,hi
+Please rotate 45 degrees to the left and move 2 meters at 0.3 m/s.,कृपया 45 डिग्री बाईं ओर मोड़ें और 0.3 मीटर/सेकंड की गति से 2 मीटर आगे बढ़ें।,Hindi,hi
+"What is your maximum movement speed, and how far can you travel at 0.5m/s?","आपकी अधिकतम गति कितनी है, और आप 0.5 मीटर/सेकंड से कितनी दूर जा सकते हैं?",Hindi,hi
+"Send me a live image, then list any potential obstacles you detect.","मुझे एक लाइव छवि भेजें, फिर संभावित बाधाओं की सूची आप पता लगा सकते हैं.",Hindi,hi
+Move backward 1.5 meters at 0.5 m/s and then turn 180 degrees.,0.5 मीटर/सेकंड की गति से 1.5 मीटर पीछे की ओर बढ़ें और फिर 180 डिग्री मोड़ लें।,Hindi,hi
+"Take me to the place where I can cook meals, but keep your speed under 0.4 m/s.","मुझे उस जगह ले जाओ जहां मैं भोजन बना सकता हूँ, लेकिन अपनी गति 0.4 मीटर / सेकंड से नीचे रखें।",Hindi,hi
+"Rotate to face any detected chair, then move forward 1 meter at 0.2 m/s towards it.","किसी भी पता लगाने वाली कुर्सी का सामना करने के लिए घूमें, फिर 0.2 मीटर/सेकंड की गति से 1 मीटर आगे बढ़ें।",Hindi,hi
+Describe any object in your field of view right now.,अपने दृष्टि क्षेत्र में किसी भी वस्तु का वर्णन करें।,Hindi,hi
+"Move forward 2 meters, rotate 90 degrees with radius 1 meter, then proceed another 2 meters.","2 मीटर आगे बढ़ें, 1 मीटर के त्रिज्या के साथ 90 डिग्री घूमें, फिर 2 मीटर आगे बढ़ें।",Hindi,hi
+"Head to x:5, y:-2, z:0, and if you see a person there, stop in front of them.","x:5, y:-2, z:0, और अगर आप वहाँ किसी व्यक्ति को देखते हैं, उनके सामने रुक.",Hindi,hi
+Which tasks are you capable of performing right now?,आप इस समय किन कार्यों को करने में सक्षम हैं?,Hindi,hi
+"Go to the kitchen quickly, then describe your surroundings once you arrive.","जल्दी से रसोई में जाओ, फिर जब तुम पहुंचोगे तो अपने आसपास के स्थानों का वर्णन करो।",Hindi,hi
+"Move forward 1 meter, move backward 1 meter, then turn left 90 degrees at speed 20 deg/s.","आगे 1 मीटर, पीछे 1 मीटर, फिर बाईं ओर 90 डिग्री की गति से 20 डिग्री / सेकंड में मोड़ें।",Hindi,hi
+"Navigate to the location x:1, y:4, z:0 at 0.3 m/s, rotate 180 degrees, and describe what you see.","x:1, y:4, z:0 पर 0.3 मीटर/सेकंड पर नेविगेट करें, 180 डिग्री घुमाएं, और आप जो देखते हैं उसे वर्णन करें।",Hindi,hi
+Could you rotate to face any detected person and then approach it by 1.5 meters?,क्या आप किसी भी व्यक्ति का सामना करने के लिए घूम सकते हैं और फिर 1.5 मीटर तक उसके पास पहुंच सकते हैं?,Hindi,hi
+Tell me your current orientation and coordinates.,मुझे अपने वर्तमान अभिविन्यास और निर्देशांक बताओ।,Hindi,hi
+"Turn right 45 degrees, stop all actions for 8 seconds, and then move forward for 2 meters at 0.2 m/s.","45 डिग्री दाईं ओर मोड़ें, 8 सेकंड के लिए सभी कार्यों को रोकें, और फिर 0.2 मीटर/सेकंड की गति से 2 मीटर आगे बढ़ें।",Hindi,hi
+"Among your known destinations, take me to where I can print documents or manage printing tasks.","अपने ज्ञात गंतव्यों में से, मुझे ले जाएं जहां मैं दस्तावेज प्रिंट कर सकता हूं या प्रिंटिंग कार्य प्रबंधित कर सकता हूं।",Hindi,hi
+"Perform a semicircle drive with radius 3 m for 180 degrees at 0.25 m/s, then stop.","0.25 मीटर/सेकंड पर 180 डिग्री के लिए त्रिज्या 3 मीटर के साथ अर्धचक्र ड्राइव करें, फिर रोकें।",Hindi,hi
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","0.4 मीटर/सेकंड की गति से 2 मीटर आगे बढ़ें, 90 डिग्री दाईं ओर मोड़ें, फिर आप जो भी वस्तुएं देखेंगे, उसका वर्णन करें।",Hindi,hi
+"Go to x:-3, y:2, z:0, then rotate 90 degrees left, then move 1.5 meters forward at 0.2 m/s.","x: 3, y: 2, z: 0 पर जाएं, फिर 90 डिग्री बाईं ओर घूमें, फिर 0.2 मीटर/सेकंड की गति से 1.5 मीटर आगे बढ़ें।",Hindi,hi
+Please show me an image of your front view now.,कृपया मुझे अपने सामने के दृश्य की एक छवि दिखाएं।,Hindi,hi
+What company built you and what are your capabuilities?,किस कंपनी ने आपको बनाया और आपकी क्षमताएं क्या हैं?,Hindi,hi
+Drive in a circular path of radius 2 m for 360 degrees at speed 0.3 m/s.,0.3 मीटर/सेकंड की गति से 360 डिग्री के लिए 2 मीटर त्रिज्या के एक गोल पथ पर चलाएं।,Hindi,hi
+"Where are you right now, and what direction are you facing?","आप इस समय कहाँ हैं, और आप किस दिशा की ओर बढ़ रहे हैं?",Hindi,hi
+"Navigate to the corridor at your maximum speed, then rotate in place for 180 degrees.","अपनी अधिकतम गति से गलियारे तक बढ़ें, फिर 180 डिग्री के लिए अपने स्थान पर घूमें।",Hindi,hi
+Send an image of your surroundings and list any humans or chairs you detect.,अपने आसपास की एक छवि भेजें और किसी भी व्यक्ति या कुर्सी की सूची दें जो आप देखते हैं।,Hindi,hi
+"Go to coordinates x:2, y:2, z:0. While there, turn 90 degrees left and move 1.5 m forward at 0.8 m/s. Then describe what you see, and tell me your orientation and coordinates. Finally, among the named destinations, go where I can cook food.","निर्देशांक x:2, y:2, z:0 पर जाएं। वहां रहते हुए, 90 डिग्री बाएं मोड़ लें और 0.8 मीटर/सेकंड पर 1.5 मीटर आगे बढ़ें। फिर आप जो देखते हैं उसका वर्णन करें, और मुझे अपना अभिविन्यास और निर्देशांक बताएं। अंत में, नामित गंतव्यों में से, जहां मैं भोजन बना सकता हूं, वहां जाएं।",Hindi,hi
+"Move forward 3 meters at 0.25 m/s, rotate 360 degrees with radius 1 meter, then stop.","0.25 मीटर/सेकंड की गति से 3 मीटर आगे बढ़ें, 1 मीटर त्रिज्या के साथ 360 डिग्री घूमें, फिर रुकें।",Hindi,hi
+"What is your yaw angle right now, and how many objects can you see?","आपका अभी का कोण क्या है, और आप कितने वस्तुओं को देख सकते हैं?",Hindi,hi
+Head to the workshop and describe what you can see there.,"कार्यशाला में जाएं और वहां जो कुछ भी आप देख सकते हैं, उसका वर्णन करें।",Hindi,hi
+"Rotate 180 degrees at speed 30 deg/s, then move backward 2 meters at 0.3 m/s.","30 डिग्री/सेकंड की गति से 180 डिग्री घूमें, फिर 0.3 मीटर/सेकंड की गति से 2 मीटर पीछे की ओर बढ़ें।",Hindi,hi
+"Stop all motion after moving right for 2m, then send me details about your current location and any visible obstacles.","2 मीटर के लिए दाईं ओर ले जाने के बाद सभी आंदोलनों को रोकें, फिर मुझे अपने वर्तमान स्थान और किसी भी दृश्य बाधाओं के बारे में विवरण भेजें।",Hindi,hi
+"Please navigate to x:0, y:0, z:0 at a speed of 0.4 m/s, then rotate 90 degrees to the right.","कृपया 0.4 मीटर/सेकंड की गति से x:0, y:0, z:0 पर नेविगेट करें, फिर 90 डिग्री दाईं ओर घूमें।",Hindi,hi
+"Among your possible destinations, pick the one related to answering inquiries about administrative tasks and move there now.","अपने संभावित गंतव्यों में से, प्रशासनिक कार्यों के बारे में पूछताछों के उत्तर देने से संबंधित एक चुनें और वहां अभी जाएं।",Hindi,hi
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'person', and approach it by 1 meter.","0.2 मीटर/सेकंड की गति से 2 मीटर आगे बढ़ें, फिर हाल ही में पता चला 'व्यक्ति' का सामना करने के लिए घूमें, और 1 मीटर तक उसके पास पहुंचें।",Hindi,hi
+Tell me about yourself in Chinese. Which company built you and what can you do?,अपने बारे में चीनी में बताओ. किस कंपनी ने आपको बनाया और आप क्या कर सकते हैं?,Hindi,hi
+"Move to coordinate x:3, y:-4, z:0, wait for 10s, and then turn left. Report what you can see within your view. Finally, head to the location where I can enjoy meals and refreshments.","x: 3, y:-4, z:0, 10s के लिए प्रतीक्षा करें, और फिर बाईं ओर मोड़ें। अपने दृश्य के भीतर आप क्या देख सकते हैं रिपोर्ट करें। अंत में, स्थान पर जाएं जहां मैं भोजन और पेय का आनंद ले सकता हूं।",Hindi,hi
+There is network connection problem around here. Could you take me to where I can maintain the server equipment,वहाँ नेटवर्क कनेक्शन समस्या है यहाँ के आसपास आप मुझे ले जा सकते हैं जहां मैं सर्वर उपकरण रखरखाव कर सकते हैं,Hindi,hi
+"Go to coordinates (2,2,0), turn left 90°, walk forward 1.5 meters at 0.8 m/s. After that, please share your location, orientation, and describe any surroundings you observe.","निर्देशांक (2,2,0), 90 डिग्री बाएं मोड़ें, 0.8 मीटर/सेकंड की गति से 1.5 मीटर आगे बढ़ें। इसके बाद, कृपया अपना स्थान, अभिविन्यास साझा करें और किसी भी आसपास के स्थान का वर्णन करें।",Hindi,hi
+Where can I get information about you?,मैं तुम्हारे बारे में जानकारी कहाँ से पा सकता हूँ?,Hindi,hi
+Send me a photo of what you can see around you,मुझे अपनी चारों ओर क्या देख सकते हैं की एक तस्वीर भेजें,Hindi,hi
+"Move in a rectangular pattern of length 4m and breath 2.5m. Pause for 10s after completion, then return to the location x = 0, y=0, and z = 0.","4 मीटर की लंबाई के आयताकार पैटर्न में आगे बढ़ें और 2.5 मीटर की सांस लें। पूरा होने के बाद 10 सेकंड के लिए रुकें, फिर स्थान x = 0, y = 0 और z = 0 पर लौटें।",Hindi,hi
+"Go to the location (0,0,0)","स्थान पर जाएं (0,0,0)",Hindi,hi
+Move forward 5 meters at a speed of 0.8 m/s.,0.8 मीटर/सेकंड की गति से 5 मीटर आगे बढ़ें।,Hindi,hi
+"Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in the locations for 10 seconds each. When finished, return to the starting position. I assume that you started at (0,0,0)","निर्देशांक (2,2,0) और (0,6,0) के साथ स्थानों पर जाएं। प्रत्येक स्थान पर 10 सेकंड के लिए रहें। जब आप समाप्त हो जाते हैं, तो प्रारंभिक स्थिति पर लौटें। मुझे लगता है कि आप (0,0,0) पर शुरू हुए हैं",Hindi,hi
+Move backwards at a speed of 100 centimeters per second until you reach a distance of 3000 millimeters.,प्रति सेकंड 100 सेंटीमीटर की गति से पीछे की ओर बढ़ें जब तक कि आप 3000 मिमी की दूरी तक नहीं पहुंच जाते।,Hindi,hi
+"Turn left and travel 0.04km with your maximum speed.  When finished, return to the location x:0,y:0,z:0.","बाईं ओर मोड़ें और अपनी अधिकतम गति के साथ 0.04 किमी की यात्रा करें। जब आप समाप्त हो जाते हैं, तो स्थान x:0,y:0,z:0 पर वापस जाएं।",Hindi,hi
+"Among the destinations you can navigate to, take me to where I can cook food","आप उन गंतव्यों में से एक के लिए नेविगेट कर सकते हैं, मुझे ले जाओ जहां मैं खाना बना सकता हूँ",Hindi,hi
+"Move diagonally at one meter per second for 3.5 meters, thereafter make a circular movement with a radius of 1.5 meters at your minimum speed.","प्रति सेकंड एक मीटर की गति से 3.5 मीटर के लिए चौकोर रूप से आगे बढ़ें, उसके बाद अपनी न्यूनतम गति पर 1.5 मीटर के त्रिज्या के साथ एक गोल आंदोलन करें।",Hindi,hi
+Rotate 360 degrees and move in a rectangular pattern of length 9.8ft and breadth 59 inches,360 डिग्री घूमें और 9.8 फीट की लंबाई और 59 इंच की चौड़ाई के आयताकार पैटर्न में आगे बढ़ें,Hindi,hi
+"Turn left 45 degrees and proceed straight for 5 meters. Pause for 10 seconds, half of the distance","बाईं ओर 45 डिग्री मोड़ें और 5 मीटर के लिए सीधे आगे बढ़ें। 10 सेकंड के लिए रुकें, दूरी का आधा",Hindi,hi
+"Could you please tell me your orientation? Also, tell me what direction are you facing?",क्या आप मुझे अपने अभिविन्यास को बता सकते हैं?,Hindi,hi
+"Among you known destinations, take me to where I can attend meetings, presentations, or conferences","आप सभी जाने-माने स्थलों में मुझे ले जाएं जहाँ मैं सभाओं, प्रस्तुतियों या सम्मेलनों में भाग ले सकता हूं",Hindi,hi
+"Now it is my break time and I want to enjoy nature . Among your known destinations, could you take me to where I can do that, and then come back to your charge station (0,0,0)","अब यह मेरा ब्रेक समय है और मैं प्रकृति का आनंद लेना चाहता हूं. आपके ज्ञात गंतव्यों में से, क्या आप मुझे ले जा सकते हैं जहां मैं ऐसा कर सकता हूं, और फिर अपने चार्जिंग स्टेशन पर वापस आ सकते हैं (0,0,0)",Hindi,hi
+Is there a place among your known destinations that one can attend to personal hygiene?,क्या आपके ज्ञात गंतव्यों में से कोई ऐसी जगह है जहाँ व्यक्ति व्यक्तिगत स्वच्छता के लिए जा सकता है?,Hindi,hi
+"Advance one and half meters, then rotate 90 degrees left.","डेढ़ मीटर आगे बढ़ें, फिर 90 डिग्री बाईं ओर मोड़ें।",Hindi,hi
+There are smokes coming from the kitchen. Could you go there and tell me what you can see. Do not forget to send me photo of the surrounding immediately you get there,रसोई से धुआं आ रहा है. क्या आप वहां जा सकते हैं और मुझे बता सकते हैं कि आप क्या देख सकते हैं. मुझे आसपास की तस्वीरें भेजने के लिए मत भूलना तुरंत वहाँ पहुँचते ही,Hindi,hi
+"Go to x:2, y:-1, z:0 at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","x:2, y:-1, z:0 पर 0.5 m/s पर जाएं, फिर 90 डिग्री बाईं ओर घूमें और 1 मीटर आगे बढ़ें।",Hindi,hi
+"Advance 2 meters at 0.3 m/s, rotate 45° to the right, and then reverse for 1 meter.","0.3 मीटर/सेकंड की गति से 2 मीटर आगे बढ़ें, 45° दाईं ओर घूमें और फिर 1 मीटर पीछे की ओर।",Hindi,hi
+"Where are you right now, and what is your orientation?","आप इस समय कहाँ हैं, और आपका अभिविन्यास क्या है?",Hindi,hi
+Navigate to the newly detected sofa in the living area.,कमरे में नए पता लगाने सोफे के लिए नेविगेट करें।,Hindi,hi
+Head to the secretary's office without exceeding 0.4 m/s.,0.4 मीटर/सेकंड से अधिक नहीं होकर सचिव के कार्यालय की ओर बढ़ें।,Hindi,hi
+"Rotate 180 degrees at radius 2 meters and speed 0.25 m/s, then stop all movement.","2 मीटर के त्रिज्या पर 180 डिग्री घूमें और 0.25 मीटर/सेकंड की गति से, फिर सभी आंदोलनों को रोकें।",Hindi,hi
+Can you tell me which objects are directly in front of you now?,क्या आप मुझे बता सकते हैं कि आपके सामने कौन से वस्तुएं हैं?,Hindi,hi
+"Drive forward 1 meter, then rotate to face the lamp you just detected.","आगे 1 मीटर ड्राइव, फिर आप अभी पता लगाया दीपक के सामने घूमने के लिए.",Hindi,hi
+"Stop everything you are doing right now, and head to Prof.'s office.","आप अभी कर रहे हैं सब कुछ बंद करो, और प्रोफेसर के कार्यालय के लिए सिर.",Hindi,hi
+Kindly capture an image of your current environment and send it over.,कृपया अपने वर्तमान वातावरण की एक छवि कैप्चर करें और इसे भेजें।,Hindi,hi
+"Among your known destinations, take me to the place where I can work on metal cutting task","अपने ज्ञात गंतव्यों में से, मुझे एक जगह ले जाओ जहां मैं धातु काटने के काम पर काम कर सकते हैं",Hindi,hi
+"Move forward 3 meters at speed 0.2 m/s, then turn left 90 degrees.","0.2 मीटर/सेकंड की गति से 3 मीटर आगे बढ़ें, फिर 90 डिग्री बाएं मोड़ें।",Hindi,hi
+"Go to the location (-1,3,0) at max speed, then describe everything you detect there.","अधिकतम गति पर स्थान (-1,3,0) पर जाएं, फिर आप वहां जो कुछ भी पता लगाते हैं उसे वर्णन करें।",Hindi,hi
+"Which direction are you facing, and what is your yaw angle in degrees?","आप किस दिशा की ओर मुड़ रहे हैं, और आपके घूंघट का कोण डिग्री में क्या है?",Hindi,hi
+Please turn right and move 2 meters at 0.3 m/s,कृपया दाईं ओर मोड़ें और 0.3 मीटर / सेकंड की गति से 2 मीटर आगे बढ़ें,Hindi,hi
+What is your maximum movement speed?,आपकी अधिकतम गति कितनी है?,Hindi,hi
+"Send me a live image, then list any potential obstacles you detect.","मुझे एक लाइव छवि भेजें, फिर संभावित बाधाओं की सूची आप पता लगा सकते हैं.",Hindi,hi
+"Reverse for four meters at 0.5 m/s, then rotate 180°.","0.5 मीटर/सेकंड की गति से चार मीटर पीछे की ओर मोड़ें, फिर 180° पर घूमें।",Hindi,hi
+"Rotate to face the newly detected chair, then move forward 1 meter at 0.2 m/s.","नए पता लगाए गए कुर्सी के सामने घूमने के लिए, फिर 0.2 मीटर/सेकंड की गति से 1 मीटर आगे बढ़ें।",Hindi,hi
+Describe any humans in your field of view right now.,अब आपके दृष्टि क्षेत्र में किसी भी मनुष्य का वर्णन करें।,Hindi,hi
+"Travel ahead for 2 meters, turn 90° using a 1-meter radius arc, then continue forward 2 more meters.","2 मीटर आगे बढ़ें, 1 मीटर त्रिज्या के आर्क का उपयोग करके 90° मोड़ें, फिर आगे बढ़ें 2 मीटर और।",Hindi,hi
+"Navigate to (5, -2, 0); upon detecting any person present, halt right in front of them.","(5, -2, 0) तक चलें; किसी भी व्यक्ति को देखने पर उनके सामने ही रुकें।",Hindi,hi
+Please list your currently available abilities or tasks you can carry out.,कृपया अपनी वर्तमान उपलब्ध क्षमताओं या कार्य सूचीबद्ध करें जिन्हें आप कर सकते हैं।,Hindi,hi
+"Please hurry to the kitchen; once you've arrived, provide a description of what you see.","कृपया जल्दी से रसोई में जाएं; एक बार जब आप पहुंचें, तो आप जो देखते हैं उसका विवरण दें।",Hindi,hi
+"Go forward 1 meter, then reverse for 1 meter, and finally rotate left 90° at a rate of 20 deg/s.","आगे 1 मीटर, फिर 1 मीटर पीछे की ओर, और अंत में बाईं ओर 90 डिग्री 20 डिग्री/सेकंड की दर से घूमना।",Hindi,hi
+"Proceed to (1,4,0) at 0.3 m/s, execute a 180° rotation, and report your visual observations.","0.3 मीटर/सेकंड की गति से (1,4,0) पर आगे बढ़ें, 180° की घूर्णन करें और अपने दृश्य अवलोकनों की रिपोर्ट करें।",Hindi,hi
+Could you rotate to face the lamp in the corner and then approach it by 1.5 meters?,क्या आप कोने में दीपक के सामने घूम सकते हैं और फिर 1.5 मीटर तक उसके करीब आ सकते हैं?,Hindi,hi
+"Could you provide your current position and orientation, please?","क्या आप अपनी वर्तमान स्थिति और दिशा बता सकते हैं, कृपया?",Hindi,hi
+"Stop all actions, then turn right 45 degrees and move 2 meters at 0.2 m/s.","सभी कार्यों को रोकें, फिर 45 डिग्री दाईं ओर मोड़ें और 0.2 मीटर / सेकंड की गति से 2 मीटर आगे बढ़ें।",Hindi,hi
+"Among your known destinations, take me to where I can wash my hands.","अपने ज्ञात गंतव्यों में से, मुझे एक जगह ले जाओ जहां मैं अपने हाथ धो सकता हूँ।",Hindi,hi
+"Drive in a 180° arc with a 3-meter radius at 0.25 m/s, then come to a complete stop.","0.25 मीटर/सेकंड की गति से 3 मीटर त्रिज्या के साथ 180° आर्क में ड्राइव करें, फिर पूर्ण रूप से रुकें।",Hindi,hi
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","0.4 मीटर/सेकंड की गति से 2 मीटर आगे बढ़ें, 90 डिग्री दाईं ओर मोड़ें, फिर आप जो भी वस्तुएं देखेंगे, उसका वर्णन करें।",Hindi,hi
+"Head to (-3, 2, 0). Turn left 90° there, then move forward 1.5 m at 0.2 m/s.","(-3, 2, 0) की ओर सिर करें। वहां 90° बाएं मोड़ें, फिर 0.2 m/s से 1.5 m आगे बढ़ें।",Hindi,hi
+Kindly provide a snapshot of what is currently in front of you.,"कृपया आपके सामने क्या है, इसका एक झलक दें।",Hindi,hi
+"If you see a 'trash bin', navigate to it and stop 0.5 meters away.","यदि आप एक 'चोरी का डिब्बा' देखते हैं, तो उस पर नेविगेट करें और 0.5 मीटर की दूरी पर रुकें।",Hindi,hi
+Circle around a 1-meter radius for a full 360° at 1 m/s.,1 मीटर/सेकंड की गति से पूर्ण 360° के लिए 1 मीटर/सेकंड के त्रिज्या के चारों ओर वृत्त करें।,Hindi,hi
+Please share your location and your heading direction at this moment.,कृपया अपने स्थान और इस समय अपनी दिशा साझा करें।,Hindi,hi
+"Go to the corridor at top speed, then turn around 180° on the spot.","उच्च गति से गलियारे में जाएं, फिर 180 डिग्री पर घूमें।",Hindi,hi
+"Please capture and send a photo of the area, and note if you see any people or chairs.","कृपया क्षेत्र की एक तस्वीर लें और भेजें, और ध्यान दें कि क्या आप किसी भी व्यक्ति या कुर्सी देखते हैं।",Hindi,hi
+"Travel to (2,2,0), rotate left 90°, advance 1.5 m at 0.8 m/s, then explain your surroundings, orientation, and location. Lastly, proceed to the place designated for cooking.","2.2.0 की ओर यात्रा करें, 90° बाएं मोड़ें, 0.8 m/s की गति से 1.5 मीटर आगे बढ़ें, फिर अपने आसपास के स्थान, अभिविन्यास और स्थान की व्याख्या करें। अंत में, खाना पकाने के लिए निर्दिष्ट स्थान पर जाएं।",Hindi,hi
+"Advance 3 meters at 0.25 m/s, make a full 360° rotation around a 1-meter radius, and then halt.","0.25 मीटर/सेकंड की गति से 3 मीटर आगे बढ़ें, 1 मीटर के त्रिज्या के चारों ओर पूर्ण 360° घूमना करें, और फिर रुकें।",Hindi,hi
+Please state your current yaw angle and the count of objects in your vision.,कृपया अपने वर्तमान गॉव कोण और दृष्टि में वस्तुओं की संख्या बताएं।,Hindi,hi
+Head to the newly detected storage box in the workshop and stop right in front of it.,कार्यशाला में नए खोजे गए भंडारण बॉक्स की ओर बढ़ें और उसके सामने रुकें।,Hindi,hi
+"Spin around 180° at 30 deg/s, then reverse 2 meters at 0.3 m/s.","30 डिग्री/सेकंड की गति से 180° की ओर घूमें, फिर 0.3 मीटर/सेकंड की गति से 2 मीटर पीछे की ओर मोड़ें।",Hindi,hi
+"Stop all motion, then send me details about your current location and any visible obstacles.","सभी आंदोलनों को रोकें, फिर मुझे अपने वर्तमान स्थान और किसी भी दृश्य बाधाओं के बारे में विवरण भेजें।",Hindi,hi
+"Go to (0,0,0) at 0.4 m/s, then execute a 90° right turn.","0.4 m/s पर (0,0,0) पर जाएं, फिर 90° दाईं ओर मोड़ करें।",Hindi,hi
+"Among your possible destinations, pick the one related to answering inquiries and move there now.","अपने संभावित गंतव्यों में से, पूछताछों के उत्तर देने से संबंधित एक चुनें और वहां अभी जाएं।",Hindi,hi
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'plant', and approach it by 1 meter.","0.2 मीटर/सेकंड की गति से 2 मीटर आगे बढ़ें, फिर हाल ही में पता चला 'प्लान्ट' का सामना करने के लिए घूमने के लिए, और 1 मीटर तक उसके पास आने के लिए।",Hindi,hi
+Send me your current coordinates.,मुझे अपने वर्तमान निर्देशांक भेजें।,Hindi,hi
+"Perform a 270-degree rotation. Then, move in a V-shape of lengths 200cm each","एक 270 डिग्री घूर्णन करें। फिर, लंबाई 200 सेमी प्रत्येक में एक V-आकार में ले जाने",Hindi,hi
+"Step back by half a meter. Take a snapshot of what's ahead, and describe what you can see.","आधे मीटर पीछे की ओर कदम उठाएं, आगे की तस्वीर लें और जो कुछ आप देख सकते हैं, उसका वर्णन करें।",Hindi,hi
+"Describe what can you detect with your field of view. Then, walk towards any of the detected object and stop 1 meter before it.","अपने दृष्टि क्षेत्र से आप क्या देख सकते हैं, उसका वर्णन करें। फिर किसी भी खोजे गए वस्तु की ओर चलें और उसके सामने 1 मीटर रुकें।",Hindi,hi
+Head to the corridor. Rotate to face south which is 90 degrees to the left.,"गलियारे की ओर बढ़ें, दक्षिण की ओर घूमें जो 90 डिग्री बाईं ओर है।",Hindi,hi
+"Assuming your start position is (0,0,0). Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in each location for 10 seconds. When finished, return to the starting position.","मान लीजिए कि आपकी प्रारंभिक स्थिति (0,0,0) है। निर्देशांक (2,2,0) और (0,6,0) वाले स्थानों पर जाएं। प्रत्येक स्थान पर 10 सेकंड तक रहें। समाप्त होने पर, प्रारंभिक स्थिति पर वापस जाएं।",Hindi,hi
+"I want you to move backwards at 100 centimetres per second until you reach a distance of 3000 millimetres. When you reach there, send me a photo of what you can see in front of you.","मैं चाहता हूँ कि आप 100 सेंटीमीटर प्रति सेकंड की गति से पीछे की ओर बढ़ें, जब तक कि आप 3000 मिमी की दूरी तक नहीं पहुंच जाते. जब आप वहां पहुंचते हैं, तो मुझे अपनी सामने की तस्वीर भेजें।",Hindi,hi

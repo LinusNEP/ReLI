@@ -1,0 +1,131 @@
+﻿text,translated_text,language,language_code
+"Could you go to the destination x = 2, y = 2, z = 0. While there, turn 90 degrees to the left and move 1.5m forward at the speed of 0.8m/s. Afterwards, describe what you can see around you. Also, send me details about your current orientation and your coordinates.","Ị nwere ike ịga ebe x = 2, y = 2, z = 0. Mgbe ị nọ ebe ahụ, tụgharịa 90 degrees gaa n'aka ekpe ma na-aga n'ihu 1.5m na ọsọ nke 0.8m / s. Mgbe e mesịrị, kọwaa ihe ị pụrụ ịhụ gburugburu gị. Ọzọkwa, zitere m nkọwa banyere gị ugbu a orientation na gị na koodu.",Igbo,ig
+"Go to the location with coordinates (6, 0, 0). While there, turn 90 degrees to the right and describe what you can see around you. Afterwards, move 2.5 m forward at the speed of 0.8 m/s. Then, send me details about your current orientation and your coordinates. Finally, among your known destinations, head to the location where one can make administrative inquiries. Do not forget to send me a photo when you complete the tasks and return to the position (0, 0,0).","Gaa ebe ahụ na koodu (6, 0, 0). Mgbe ị nọ ebe ahụ, tụgharịa ogo 90 n'aka nri ma kọwaa ihe ị nwere ike ịhụ gburugburu gị. Mgbe ahụ, gaa n'ihu 2.5 m na ọsọ nke 0.8 m / s. Mgbe ahụ, zitere m nkọwa banyere ọnọdụ gị ugbu a na koodu gị. N'ikpeazụ, n'etiti ebe ndị ị maara, gaa ebe ebe onye nwere ike ịme nyocha nchịkwa. Echefula iziga m foto mgbe ị rụchara ọrụ ahụ ma laghachi na ọnọdụ (0, 0,0).",Igbo,ig
+"How long would it take you to travel between the locations (2, 2, 0) and (0, -6, 0) at the speed of 2.88km/hr?","Ogologo oge ole ka ọ ga-ewe gị iji gaa n'etiti ebe ndị ahụ (2, 2, 0) na (0, -6, 0) na ọsọ nke 2.88km/h?",Igbo,ig
+"Go to (2, -1, 0) at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","Gaa (2, -1, 0) na 0.5 m/s, wee tụgharịa 90 degrees n'aka ekpe ma na-aga n'ihu 1 mita.",Igbo,ig
+"Move 2 meters forward at speed 0.3 m/s, turn right 45 degrees, then move 1 meter backward.","Mee ka ọ na-aga n'ihu mita abụọ na ọsọ nke mita 0.3 na nke abụọ, tụgharịa gaa n'aka nri ogo 45, ma mee ka ọ na-aga azụ otu mita.",Igbo,ig
+"Where are you right now, and what is your orientation?","Olee ebe ị nọ ugbu a, gịnịkwa bụ ebe i si aga?",Igbo,ig
+Navigate to the newly detected chair close to you.,Na-aga n'oche ahụ a chọpụtara ọhụrụ nke dị gị nso.,Igbo,ig
+Head to the secretary's office without exceeding 0.4 m/s.,Gaa n'ọfịs odeakwụkwọ n'agaghị agafe 0.4 m/s.,Igbo,ig
+"Rotate 180 degrees at radius 0.5 meters and speed 0.25 m/s, then stop all movement.","Tụgharịa 180 degrees na a radius nke 0,5 mita na ọsọ nke 0,25 m / s, mgbe ahụ kwụsị niile ije.",Igbo,ig
+What objects do you see in front of you currently?,Olee ihe ndị ị na-ahụ n'ihu gị ugbu a?,Igbo,ig
+"Drive forward 1 meter, then rotate to face any detected with the highest probabilitiy.","Jiri otu mita gaa n'ihu, wee tụgharịa iji chee ihu n'ebe ọ bụla a chọpụtara na-enwe ihe kasị mma.",Igbo,ig
+"Move back. Pause for 10s, then move in a sqaure pattern of length 3.5m.","Laghachi azụ, kwụsịtụ ruo 10s, wee gaa n'ihu na a sqaure ụkpụrụ nke ogologo 3.5m.",Igbo,ig
+Please take a picture of your surroundings and send it to me.,"Biko, were foto nke ebe i bi ma ziga ya m.",Igbo,ig
+"Among your known destinations, take me to the place where I can handle administrative tasks.","N'etiti ebe ndị ị maara, kpọrọ m gaa ebe m nwere ike ịrụ ọrụ nchịkwa.",Igbo,ig
+"Move forward 1.2 meters at speed 0.2 m/s, then turn left 90 degrees, then move backward 2 meters.","Na-aga n'ihu mita 1.2 na ọsọ nke mita 0.2 na nke abụọ, tụgharịa n'aka ekpe ogo 90, tụgharịa azụ mita 2.",Igbo,ig
+"Go to the location x:-1, y:3, z:0 at max speed, then describe everything you detect there.","Gaa ebe x:-1, y:3, z:0 na ọsọ kachasị, wee kọwaa ihe niile ị na-achọpụta ebe ahụ.",Igbo,ig
+"Which direction are you facing, and what is your yaw angle in degrees?","Olee ebe ị na-aga, oleekwa ihe ị na-ekwu n'ihe dị ka ogo?",Igbo,ig
+Move front and then navigate to the workshop.,Gaa n'ihu ma gaa n'ebe a na-arụ ọrụ.,Igbo,ig
+Please rotate 45 degrees to the left and move 2 meters at 0.3 m/s.,Biko tụgharịa ogo 45 gaa n'aka ekpe ma kwaga mita 2 na 0.3 m/s.,Igbo,ig
+"What is your maximum movement speed, and how far can you travel at 0.5m/s?","Olee otú ị ga-esi na-aga ije na-agba ọsọ, oleekwa otú ị ga-esi na-aga ije na kilomita ise na sekọnd?",Igbo,ig
+"Send me a live image, then list any potential obstacles you detect.","Zitere m foto dị ndụ, ma depụta ihe mgbochi ọ bụla ị pụrụ ịchọpụta.",Igbo,ig
+Move backward 1.5 meters at 0.5 m/s and then turn 180 degrees.,"Na-aga azụ mita 1.5 na 0,5 m/s wee tụgharịa ogo 180.",Igbo,ig
+"Take me to the place where I can cook meals, but keep your speed under 0.4 m/s.","Kpọrọ m gaa ebe m ga-esi esi nri, ma na-agba ọsọ n'okpuru mita 0.4 kwa nke abụọ.",Igbo,ig
+"Rotate to face any detected chair, then move forward 1 meter at 0.2 m/s towards it.","Tụgharịa ihu oche ọ bụla a chọpụtara, wee gaa n'ihu 1 mita na 0.2 m / s n'ebe ọ nọ.",Igbo,ig
+Describe any object in your field of view right now.,Kọwaa ihe ọ bụla dị n'ọhịa anya gị ugbu a.,Igbo,ig
+"Move forward 2 meters, rotate 90 degrees with radius 1 meter, then proceed another 2 meters.","Mee ka ọ dị mma, mee ka ọ dị mma, mee ka ọ dị mma.",Igbo,ig
+"Head to x:5, y:-2, z:0, and if you see a person there, stop in front of them.","Gaa x:5, y:-2, z:0, ma ọ bụrụ na ị hụ onye nọ ebe ahụ, kwụsị n'ihu ha.",Igbo,ig
+Which tasks are you capable of performing right now?,Olee ọrụ ndị i nwere ike ịrụ ugbu a?,Igbo,ig
+"Go to the kitchen quickly, then describe your surroundings once you arrive.","Gaa n'ime kichin ngwa ngwa, mgbe ahụ kọwaa ebe i bi ozugbo ị rutere.",Igbo,ig
+"Move forward 1 meter, move backward 1 meter, then turn left 90 degrees at speed 20 deg/s.","Mee ka ọ dị mma, mee ka ọ dị mma.",Igbo,ig
+"Navigate to the location x:1, y:4, z:0 at 0.3 m/s, rotate 180 degrees, and describe what you see.","Na-aga ebe x:1, y:4, z:0 na-aga n'ihe dị ka mita 0.3 n'abụọ, tụgharịa ya ogo 180, ma kọwaa ihe ị na-ahụ.",Igbo,ig
+Could you rotate to face any detected person and then approach it by 1.5 meters?,Ị̀ pụrụ ịtụgharị ihu n'ebe onye ọ bụla a chọpụtara nọ ma bịaruo ya nso mita 1.5 ?,Igbo,ig
+Tell me your current orientation and coordinates.,Gwa m ebe ị na-aga ugbu a na ebe ị na-aga.,Igbo,ig
+"Turn right 45 degrees, stop all actions for 8 seconds, and then move forward for 2 meters at 0.2 m/s.","Tụgharịa n'aka nri ogo 45, kwụsị ihe niile na-eme maka 8 sekọnd, wee gaa n'ihu maka 2 mita na 0,2 m / s.",Igbo,ig
+"Among your known destinations, take me to where I can print documents or manage printing tasks.","N'etiti ebe ndị ị maara, kpọrọ m gaa ebe m nwere ike ibipụta akwụkwọ ma ọ bụ jikwaa ọrụ ibipụta akwụkwọ.",Igbo,ig
+"Perform a semicircle drive with radius 3 m for 180 degrees at 0.25 m/s, then stop.","Mee ọkara okirikiri drive na radius 3 m maka 180 degrees na 0.25 m / s, mgbe ahụ kwụsị.",Igbo,ig
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","Mee ka ọ dịkwuo mfe ịga n'ihu mita abụọ na 0.4 m/s, tụgharịa n'aka nri ogo 90, ma kọwaa ihe ọ bụla ị hụrụ.",Igbo,ig
+"Go to x:-3, y:2, z:0, then rotate 90 degrees left, then move 1.5 meters forward at 0.2 m/s.","Gaa x:-3, y:2, z:0, mgbe ahụ tụgharịa 90 degrees aka ekpe, wee na-aga n'ihu 1.5 mita na 0,2 m / s.",Igbo,ig
+Please show me an image of your front view now.,Biko gosi m ihe oyiyi nke ihu gị ugbu a.,Igbo,ig
+What company built you and what are your capabuilities?,"Ònye rụrụ gị, oleekwa ihe ndị i nwere ike ime?",Igbo,ig
+Drive in a circular path of radius 2 m for 360 degrees at speed 0.3 m/s.,Na-agba ọsọ na ụzọ gburugburu nke nwere radius 2 m maka ogo 360 na ọsọ nke 0.3 m/s.,Igbo,ig
+"Where are you right now, and what direction are you facing?","Olee ebe ị nọ ugbu a, oleekwa ebe ị na-aga?",Igbo,ig
+"Navigate to the corridor at your maximum speed, then rotate in place for 180 degrees.","Na-aga n'okporo ụzọ ahụ n'ike ọsọ gị, ma tụgharịa n'ebe ahụ ruo ogo 180.",Igbo,ig
+Send an image of your surroundings and list any humans or chairs you detect.,Ziga foto nke ebe ndị gbara gị gburugburu ma depụta mmadụ ma ọ bụ oche ọ bụla ị hụrụ.,Igbo,ig
+"Go to coordinates x:2, y:2, z:0. While there, turn 90 degrees left and move 1.5 m forward at 0.8 m/s. Then describe what you see, and tell me your orientation and coordinates. Finally, among the named destinations, go where I can cook food.","Gaa na nhazi x:2, y:2, z:0. Mgbe ị nọ ebe ahụ, tụgharịa 90 degrees gaa n'aka ekpe ma gaa n'ihu 1.5 m na 0.8 m / s. Mgbe ahụ kọwaa ihe ị na-ahụ, ma gwa m ebe ị na-aga na nhazi gị. N'ikpeazụ, n'etiti ebe ndị a kpọtụrụ aha, gaa ebe m nwere ike isi nri.",Igbo,ig
+"Move forward 3 meters at 0.25 m/s, rotate 360 degrees with radius 1 meter, then stop.","Na-aga n'ihu mita 3 na 0.25 m/s, tụgharịa ogo 360 na otu mita, wee kwụsị.",Igbo,ig
+"What is your yaw angle right now, and how many objects can you see?","Olee otú i si ele ihe anya ugbu a, oleekwa ihe ndị ị na-ahụ?",Igbo,ig
+Head to the workshop and describe what you can see there.,Gaa n'ebe ahụ a na-arụ ọrụ ma kọwaa ihe ị ga-ahụ n'ebe ahụ.,Igbo,ig
+"Rotate 180 degrees at speed 30 deg/s, then move backward 2 meters at 0.3 m/s.","Gbanwee 180 degrees na ọsọ nke 30 deg/s, wee tụgharịa azụ mita 2 na 0.3 m/s.",Igbo,ig
+"Stop all motion after moving right for 2m, then send me details about your current location and any visible obstacles.","Kwụsị ihe nile na-eme mgbe ị na-aga n'aka nri maka 2m, mgbe ahụ zitere m nkọwa banyere gị ugbu a ọnọdụ na ihe ọ bụla anya ihe mgbochi.",Igbo,ig
+"Please navigate to x:0, y:0, z:0 at a speed of 0.4 m/s, then rotate 90 degrees to the right.","Biko gaa x:0, y:0, z:0 na a ọsọ nke 0,4 m / s, mgbe ahụ na-atụgharị 90 degrees n'aka nri.",Igbo,ig
+"Among your possible destinations, pick the one related to answering inquiries about administrative tasks and move there now.","N'etiti ebe ndị i nwere ike ịga, họrọ ebe ị ga-aga iji zaa ajụjụ ndị metụtara ọrụ nlekọta ma kwaga ebe ahụ ugbu a.",Igbo,ig
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'person', and approach it by 1 meter.","Mee ka ọ dịkwuo mfe ịga n'ihu mita abụọ na ntụgharị nke 0,2 m/s, tụgharịa ihu n'ebe ""mmadụ"" ahụ a chọpụtara na nso nso a nọ, ma bịaruo ya nso mita 1.",Igbo,ig
+Tell me about yourself in Chinese. Which company built you and what can you do?,Kọọrọ m banyere onwe gị n'asụsụ Chinese.,Igbo,ig
+"Move to coordinate x:3, y:-4, z:0, wait for 10s, and then turn left. Report what you can see within your view. Finally, head to the location where I can enjoy meals and refreshments.","Gaa na nhazi x:3, y:-4, z:0, chere ruo 10s, wee tụgharịa aka ekpe. Akụkọ ihe ị pụrụ ịhụ n'ime gị n'anya. N'ikpeazụ, na-aga ebe m nwere ike ịnụ ụtọ nri na ihe ọṅụṅụ.",Igbo,ig
+There is network connection problem around here. Could you take me to where I can maintain the server equipment,Enwere nsogbu njikọ netwọk ebe a. Ị nwere ike ịkpọrọ m ebe m nwere ike ịnọgide na-enwe ihe nkesa ngwá ọrụ,Igbo,ig
+"Go to coordinates (2,2,0), turn left 90°, walk forward 1.5 meters at 0.8 m/s. After that, please share your location, orientation, and describe any surroundings you observe.","Gaa n'ebe a na-anọkarị (2,2,0), tụgharịa n'aka ekpe na 90°, gaa n'ihu mita 1.5 na 0.8 m/s. Mgbe nke ahụ gasịrị, biko kọọrọ gị ebe ị nọ, ebe ị na-aga, ma kọwaa ebe ọ bụla ị na-ahụ.",Igbo,ig
+Where can I get information about you?,Olee ebe m nwere ike isi nweta ihe ọmụma banyere gị?,Igbo,ig
+Send me a photo of what you can see around you,Zitere m foto nke ihe ndị ị pụrụ ịhụ gburugburu gị,Igbo,ig
+"Move in a rectangular pattern of length 4m and breath 2.5m. Pause for 10s after completion, then return to the location x = 0, y=0, and z = 0.","Na-aga n'ụdị akụkụ anọ nke ogologo 4m ma na-eku ume 2.5m. Kwụsị maka 10s mgbe mmecha, wee laghachi na ọnọdụ x = 0, y = 0, na z = 0.",Igbo,ig
+"Go to the location (0,0,0)","Gaa ebe (0,0,0)",Igbo,ig
+Move forward 5 meters at a speed of 0.8 m/s.,"Na-aga n'ihu mita 5 na ọsọ nke 0,8 m/s.",Igbo,ig
+"Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in the locations for 10 seconds each. When finished, return to the starting position. I assume that you started at (0,0,0)","Gaa na ọnọdụ na koodu (2,2,0) na (0,6,0). Nọrọ na ọnọdụ maka 10 sekọnd ọ bụla. Mgbe ị rụchara, laghachi na mmalite ọnọdụ. M na-eche na ị malitere na (0,0,0)",Igbo,ig
+Move backwards at a speed of 100 centimeters per second until you reach a distance of 3000 millimeters.,"Na-aga azụ na ọsọ nke sentimita 100 kwa nke abụọ ruo mgbe ị ruru ihe dị ka millimeters 3,000.",Igbo,ig
+"Turn left and travel 0.04km with your maximum speed.  When finished, return to the location x:0,y:0,z:0.","Tụgharịa aka ekpe ma gaa 0.04km na gị kacha ọsọ. Mgbe okokụre, laghachi na ọnọdụ x:0,y:0,z:0.",Igbo,ig
+"Among the destinations you can navigate to, take me to where I can cook food","N'etiti ebe ndị ị pụrụ ịga, kpọrọ m gaa ebe m pụrụ isi sie nri",Igbo,ig
+"Move diagonally at one meter per second for 3.5 meters, thereafter make a circular movement with a radius of 1.5 meters at your minimum speed.","Na-agagharị na diagonal na otu mita kwa nke abụọ ruo mita 3.5, mgbe ahụ, mee ka ọ na-agagharị gburugburu na mbara igwe nke mita 1.5 na ọsọ ọsọ gị.",Igbo,ig
+Rotate 360 degrees and move in a rectangular pattern of length 9.8ft and breadth 59 inches,Tụgharịa 360 degrees ma na-akpụ akpụ n'otu akụkụ nke ogologo 9.8ft na obosara 59 sentimita asatọ,Igbo,ig
+"Turn left 45 degrees and proceed straight for 5 meters. Pause for 10 seconds, half of the distance",Tụgharịa aka ekpe 45 degrees ma gaa n'ihu n'ihu ruo mita 5.,Igbo,ig
+"Could you please tell me your orientation? Also, tell me what direction are you facing?","Biko, ị̀ pụrụ ịgwa m ebe ị na-aga?",Igbo,ig
+"Among you known destinations, take me to where I can attend meetings, presentations, or conferences","N'etiti ebe ndị unu maara, kpọpụtanụ m ebe m nwere ike ịga nzukọ, okwu ihu ọha, ma ọ bụ mgbakọ",Igbo,ig
+"Now it is my break time and I want to enjoy nature . Among your known destinations, could you take me to where I can do that, and then come back to your charge station (0,0,0)","Ugbu a ọ bụ oge ezumike m na m chọrọ ịnụ ụtọ ọdịdị. n'etiti ebe ndị ị maara, ị nwere ike iwere m ebe m nwere ike ime nke ahụ, wee laghachi na ebe ị na-akwụ ụgwọ (0,0,0)",Igbo,ig
+Is there a place among your known destinations that one can attend to personal hygiene?,È nwere ebe ndị unu na-aga ebe ndị a ma ama unu ga-anọ na-eme ka ahụ́ dị unu mma?,Igbo,ig
+"Advance one and half meters, then rotate 90 degrees left.","Mee njem otu mita na ọkara, tụgharịa 90 degrees gaa n'aka ekpe.",Igbo,ig
+There are smokes coming from the kitchen. Could you go there and tell me what you can see. Do not forget to send me photo of the surrounding immediately you get there,Enwere anwụrụ ọkụ na-abịa site na kichin. Ị nwere ike ịga ebe ahụ ma gwa m ihe ị pụrụ ịhụ. Echefula iziga m foto nke gburugburu ozugbo ị bịarutere ebe ahụ,Igbo,ig
+"Go to x:2, y:-1, z:0 at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","Gaa x:2, y:-1, z:0 na 0.5 m/s, wee tụgharịa 90 degrees n'aka ekpe ma na-aga n'ihu 1 mita.",Igbo,ig
+"Advance 2 meters at 0.3 m/s, rotate 45° to the right, and then reverse for 1 meter.","Mee ka ọ dịkwuo mfe ịga n'ihu mita abụọ na ntụgharị nke 0,3 m/s, tụgharịa 45° gaa n'aka nri, ma tụgharịa otu mita.",Igbo,ig
+"Where are you right now, and what is your orientation?","Olee ebe ị nọ ugbu a, gịnịkwa bụ ebe i si aga?",Igbo,ig
+Navigate to the newly detected sofa in the living area.,Na-agagharị n'ebe a hụrụ sofa ọhụrụ ahụ n'ebe obibi.,Igbo,ig
+Head to the secretary's office without exceeding 0.4 m/s.,Gaa n'ọfịs odeakwụkwọ n'agaghị agafe 0.4 m/s.,Igbo,ig
+"Rotate 180 degrees at radius 2 meters and speed 0.25 m/s, then stop all movement.","Tụgharịa 180 degrees na a radius nke 2 mita na ọsọ 0,25 m / s, mgbe ahụ kwụsị niile ije.",Igbo,ig
+Can you tell me which objects are directly in front of you now?,Ị̀ pụrụ ịgwa m ihe ndị dị n'ihu gị ugbu a?,Igbo,ig
+"Drive forward 1 meter, then rotate to face the lamp you just detected.","Jiri otu mita gaa n'ihu, tụgharịa ihu n'ihu oriọna ahụ ị hụrụ.",Igbo,ig
+"Stop everything you are doing right now, and head to Prof.'s office.","Kwụsị ihe nile ị na-eme ugbu a, na-aga na Prọfesọ si ụlọ ọrụ.",Igbo,ig
+Kindly capture an image of your current environment and send it over.,"Biko, were foto nke ebe i bi ugbu a ma ziga ya.",Igbo,ig
+"Among your known destinations, take me to the place where I can work on metal cutting task","N'etiti ebe ndị ị maara, kpọrọ m gaa ebe m nwere ike ịrụ ọrụ na-egbutu ọla",Igbo,ig
+"Move forward 3 meters at speed 0.2 m/s, then turn left 90 degrees.","Na-aga n'ihu mita 3 na ọsọ nke 0,2 m/s, wee tụgharịa n'aka ekpe ogo 90.",Igbo,ig
+"Go to the location (-1,3,0) at max speed, then describe everything you detect there.","Gaa ebe ahụ (-1,3,0) na ọsọ ọsọ, wee kọwaa ihe niile ị na-achọpụta ebe ahụ.",Igbo,ig
+"Which direction are you facing, and what is your yaw angle in degrees?","Olee ebe ị na-aga, oleekwa ihe ị na-ekwu n'ihe dị ka ogo?",Igbo,ig
+Please turn right and move 2 meters at 0.3 m/s,Biko tụgharịa aka nri ma kwaga mita 2 na 0.3 m/s,Igbo,ig
+What is your maximum movement speed?,Olee otú ị na-aga ije?,Igbo,ig
+"Send me a live image, then list any potential obstacles you detect.","Zitere m foto dị ndụ, ma depụta ihe mgbochi ọ bụla ị pụrụ ịchọpụta.",Igbo,ig
+"Reverse for four meters at 0.5 m/s, then rotate 180°.","Tụgharịa ruo mita anọ na 0,5 m/s, wee tụgharịa 180°.",Igbo,ig
+"Rotate to face the newly detected chair, then move forward 1 meter at 0.2 m/s.","Gbanwee ihu n'ihu oche ahụ a chọpụtara ọhụrụ, wee gaa n'ihu mita 1 na 0.2 m/s.",Igbo,ig
+Describe any humans in your field of view right now.,Kọwaa mmadụ ọ bụla nọ n'ọhịa gị ugbu a.,Igbo,ig
+"Travel ahead for 2 meters, turn 90° using a 1-meter radius arc, then continue forward 2 more meters.","Na-aga n'ihu ruo mita 2, tụgharịa 90° site n'iji ogidi nke otu mita, wee gaa n'ihu ruo mita abụọ ọzọ.",Igbo,ig
+"Navigate to (5, -2, 0); upon detecting any person present, halt right in front of them.","Na-aga (5, -2, 0); mgbe ị hụrụ onye ọ bụla nọ ebe ahụ, kwụsị n'ihu ha.",Igbo,ig
+Please list your currently available abilities or tasks you can carry out.,Biko depụta nkà ndị i nwere ugbu a ma ọ bụ ọrụ ndị i nwere ike ịrụ.,Igbo,ig
+"Please hurry to the kitchen; once you've arrived, provide a description of what you see.","Biko, gaa kichin ozugbo ị bịarutere, kọwaa ihe ị hụrụ.",Igbo,ig
+"Go forward 1 meter, then reverse for 1 meter, and finally rotate left 90° at a rate of 20 deg/s.","Gaa n'ihu otu mita, tụgharịa otu mita, ma mesịa tụgharịa aka ekpe 90 Celsius na ọsọ nke 20 degrees / s.",Igbo,ig
+"Proceed to (1,4,0) at 0.3 m/s, execute a 180° rotation, and report your visual observations.","Na-aga n'ihu (1,4,0) na 0.3 m/s, na-eme a 180 Celsius ntụgharị, na-akọ gị visual observations.",Igbo,ig
+Could you rotate to face the lamp in the corner and then approach it by 1.5 meters?,Ì nwere ike ịtụgharị ihu n'ebe oriọna ahụ dị ma bịaruo ya nso mita 1.5?,Igbo,ig
+"Could you provide your current position and orientation, please?","Ị̀ pụrụ inye ọnọdụ na ntụziaka gị ugbu a, biko?",Igbo,ig
+"Stop all actions, then turn right 45 degrees and move 2 meters at 0.2 m/s.","Kwụsị ihe niile ị na-eme, tụgharịa gaa n'aka nri ogo 45 ma kwaga mita 2 na 0.2 m/s.",Igbo,ig
+"Among your known destinations, take me to where I can wash my hands.","N'etiti ebe ndị ị maara, kpọrọ m gaa ebe m ga-asa aka m.",Igbo,ig
+"Drive in a 180° arc with a 3-meter radius at 0.25 m/s, then come to a complete stop.","Jiri 180° arc na-agba ọsọ na mita 3 na-agba ọsọ na 0.25 m/s, wee kwụsị kpamkpam.",Igbo,ig
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","Mee ka ọ dịkwuo mfe ịga n'ihu mita abụọ na 0.4 m/s, tụgharịa n'aka nri ogo 90, ma kọwaa ihe ọ bụla ị hụrụ.",Igbo,ig
+"Head to (-3, 2, 0). Turn left 90° there, then move forward 1.5 m at 0.2 m/s.","Na-aga n'ihu (-3, 2, 0). tụgharịa aka ekpe 90° ebe ahụ, wee na-aga n'ihu 1.5 m na 0.2 m / s.",Igbo,ig
+Kindly provide a snapshot of what is currently in front of you.,"Biko, kọọrọ m ihe ndị ị ga-eme ugbu a.",Igbo,ig
+"If you see a 'trash bin', navigate to it and stop 0.5 meters away.","Ọ bụrụ na ị hụ ebe a na-edebe ihe n'efu, gaa ebe ahụ ma kwụsị n'ebe dị mita ise.",Igbo,ig
+Circle around a 1-meter radius for a full 360° at 1 m/s.,Gbanye gburugburu otu mita radius maka a zuru 360 ° na 1 m / s.,Igbo,ig
+Please share your location and your heading direction at this moment.,Biko gwa m ebe i bi na ebe ị na-aga ugbu a.,Igbo,ig
+"Go to the corridor at top speed, then turn around 180° on the spot.","Gaa n'okporo ụzọ ahụ na ọsọ ọsọ, wee tụgharịa 180° n'ebe ahụ.",Igbo,ig
+"Please capture and send a photo of the area, and note if you see any people or chairs.","Biko, were foto nke ebe ahụ ma ziga ya, ma rịba ama ma ị hụ ndị mmadụ ma ọ bụ oche.",Igbo,ig
+"Travel to (2,2,0), rotate left 90°, advance 1.5 m at 0.8 m/s, then explain your surroundings, orientation, and location. Lastly, proceed to the place designated for cooking.","Gaa (2,2,0), tụgharịa n'aka ekpe ruo ogo 90°, gaa n'ihu mita 1.5 na 0.8 m/s, gwazie ha ebe i bi, ebe i si, na ebe i bi.",Igbo,ig
+"Advance 3 meters at 0.25 m/s, make a full 360° rotation around a 1-meter radius, and then halt.","Mee njem mita 3 na 0.25 m/s, mee ntụgharị 360° zuru ezu gburugburu otu mita, wee kwụsị.",Igbo,ig
+Please state your current yaw angle and the count of objects in your vision.,Biko kwuo akụkụ ị na-esi na ya na ọnụ ọgụgụ ihe ndị dị n'ọhụụ gị.,Igbo,ig
+Head to the newly detected storage box in the workshop and stop right in front of it.,Gaa n'ebe a na-edebe ihe ọhụrụ e chọpụtara n'ụlọ ọrụ ahụ ma kwụsị n'ihu ya.,Igbo,ig
+"Spin around 180° at 30 deg/s, then reverse 2 meters at 0.3 m/s.","Na-atụgharị gburugburu 180 ° na 30 deg / s, wee tụgharịa 2 mita na 0.3 m / s.",Igbo,ig
+"Stop all motion, then send me details about your current location and any visible obstacles.","Kwụsị ihe ọ bụla na-eme, ma ziga m nkọwa banyere ebe ị nọ ugbu a na ihe mgbochi ọ bụla a pụrụ ịhụ anya.",Igbo,ig
+"Go to (0,0,0) at 0.4 m/s, then execute a 90° right turn.","Gaa (0,0,0) na 0.4 m / s, wee mee a 90 Celsius n'aka nri ntụgharị.",Igbo,ig
+"Among your possible destinations, pick the one related to answering inquiries and move there now.","N'etiti ebe ndị i nwere ike ịga, họrọ ebe ị ga-aga ma ị chọọ ịza ajụjụ ndị mmadụ jụrụ gị.",Igbo,ig
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'plant', and approach it by 1 meter.","Na-aga n'ihu mita 2 na 0.2 m/s, wee tụgharịa ihu na 'osisi' ahụ a chọpụtara n'oge na-adịbeghị anya, ma bịaruo ya nso mita 1.",Igbo,ig
+Send me your current coordinates.,Ziga m koodu ihe ị na-eme ugbu a.,Igbo,ig
+"Perform a 270-degree rotation. Then, move in a V-shape of lengths 200cm each","Mee a 270 ogo ntụgharị. Mgbe ahụ, na-akpụ akpụ na a V-ụdị nke ogologo 200cm ọ bụla",Igbo,ig
+"Step back by half a meter. Take a snapshot of what's ahead, and describe what you can see.","Mee ka ihe dị n'ihu gị dị ntakịrị, were foto nke ihe dị n'ihu gị, ma kọwaa ihe ị na-ahụ.",Igbo,ig
+"Describe what can you detect with your field of view. Then, walk towards any of the detected object and stop 1 meter before it.","Kọwaa ihe ị pụrụ ịhụ site n'ihe ị na-ahụ, ma gaa n'ebe ọ bụla e nwere ma kwụsị otu mita n'ihu ya.",Igbo,ig
+Head to the corridor. Rotate to face south which is 90 degrees to the left.,"Gaa n'okporo ụzọ, tụgharịa n'ebe ndịda, nke bụ ogo 90 n'aka ekpe.",Igbo,ig
+"Assuming your start position is (0,0,0). Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in each location for 10 seconds. When finished, return to the starting position.","Were ya na ọnọdụ mmalite gị bụ (0,0,0). Gaa na ọnọdụ ndị nwere koodu (2,2,0) na (0,6,0). Nọrọ na ọnọdụ ọ bụla ruo sekọnd 10. Mgbe ị rụchara, laghachi na ọnọdụ mmalite.",Igbo,ig
+"I want you to move backwards at 100 centimetres per second until you reach a distance of 3000 millimetres. When you reach there, send me a photo of what you can see in front of you.","Achọrọ m ka ị na-aga azụ na 100 sentimita kwa nke abụọ ruo mgbe ị ruru 3000 millimeters. Mgbe ị ruru ebe ahụ, zitere m foto nke ihe ị pụrụ ịhụ n'ihu gị.",Igbo,ig

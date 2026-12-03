@@ -1,0 +1,131 @@
+﻿text,translated_text,language,language_code
+"Could you go to the destination x = 2, y = 2, z = 0. While there, turn 90 degrees to the left and move 1.5m forward at the speed of 0.8m/s. Afterwards, describe what you can see around you. Also, send me details about your current orientation and your coordinates.","Μπορείτε να πάτε στο προορισμό x = 2, y = 2, z = 0. Ενώ εκεί, γυρίστε 90 μοίρες αριστερά και προχωρήστε 1,5 μέτρα με ταχύτητα 0,8m/s. Μετά, περιγράψτε τι μπορείτε να δείτε γύρω σας. Επίσης, στείλτε μου λεπτομέρειες σχετικά με την τρέχουσα προσανατολισμό σας και τις συντεταγμένες σας.",Greek,el
+"Go to the location with coordinates (6, 0, 0). While there, turn 90 degrees to the right and describe what you can see around you. Afterwards, move 2.5 m forward at the speed of 0.8 m/s. Then, send me details about your current orientation and your coordinates. Finally, among your known destinations, head to the location where one can make administrative inquiries. Do not forget to send me a photo when you complete the tasks and return to the position (0, 0,0).","Πηγαίνετε στην τοποθεσία με τις συντεταγμένες (6, 0, 0). Ενώ είστε εκεί, γυρίστε 90 μοίρες δεξιά και περιγράψτε τι μπορείτε να δείτε γύρω σας. Μετά, προχωρήστε 2,5 μέτρα μπροστά με ταχύτητα 0,8 m/s. Στη συνέχεια, στείλτε μου λεπτομέρειες σχετικά με τον τρέχον προσανατολισμό σας και τις συντεταγμένες σας. Τέλος, μεταξύ των γνωστών προορισμών σας, κατευθυνθείτε προς την τοποθεσία όπου μπορεί να γίνει διοικητική έρευνα. Μην ξεχάσετε να μου στείλετε μια φωτογραφία όταν ολοκληρώσετε τις εργασίες και να επιστρέψετε στη θέση (0, 0,0).",Greek,el
+"How long would it take you to travel between the locations (2, 2, 0) and (0, -6, 0) at the speed of 2.88km/hr?","Πόσο χρόνο θα χρειαστεί να ταξιδέψετε μεταξύ των τοποθεσιών (2, 2, 0) και (0, -6, 0) με ταχύτητα 2,88 χλμ/ώρα;",Greek,el
+"Go to (2, -1, 0) at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","Πηγαίνετε στο (2, -1, 0) με 0,5 m/s, στη συνέχεια περιστρέψτε 90 μοίρες αριστερά και προχωρήστε 1 μέτρο.",Greek,el
+"Move 2 meters forward at speed 0.3 m/s, turn right 45 degrees, then move 1 meter backward.","Κάντε 2 μέτρα μπροστά με ταχύτητα 0,3 m/s, στρίψτε δεξιά 45 μοίρες, και μετά κάντε 1 μέτρο πίσω.",Greek,el
+"Where are you right now, and what is your orientation?","Πού είσαι τώρα, και ποιο είναι το προσανατολισμό σου;",Greek,el
+Navigate to the newly detected chair close to you.,Ναυπηγήστε προς την πρόσφατα εντοπισμένη καρέκλα κοντά σας.,Greek,el
+Head to the secretary's office without exceeding 0.4 m/s.,"Πηγαίνετε στο γραφείο του γραμματέα χωρίς να υπερβαίνετε τα 0,4 m/s.",Greek,el
+"Rotate 180 degrees at radius 0.5 meters and speed 0.25 m/s, then stop all movement.","Γυρίστε 180 μοίρες σε ακτίνα 0,5 μέτρων και ταχύτητα 0,25 m/s, και μετά σταματήστε κάθε κίνηση.",Greek,el
+What objects do you see in front of you currently?,Τι αντικείμενα βλέπεις μπροστά σου αυτή τη στιγμή;,Greek,el
+"Drive forward 1 meter, then rotate to face any detected with the highest probabilitiy.","Οδηγήστε 1 μέτρο μπροστά, και μετά περιστρέψτε για να αντιμετωπίσετε οποιοδήποτε ανιχνευτεί με την υψηλότερη πιθανότητα.",Greek,el
+"Move back. Pause for 10s, then move in a sqaure pattern of length 3.5m.","Κάντε ανάπαυση για 10 δευτερόλεπτα και μετά κάντε μια κίνηση με μήκος 3,5 μέτρα.",Greek,el
+Please take a picture of your surroundings and send it to me.,"Παρακαλώ, βγάλτε μια φωτογραφία του περιβάλλοντος σας και στείλτε μου.",Greek,el
+"Among your known destinations, take me to the place where I can handle administrative tasks.","Μεταξύ των γνωστών προορισμών σας, πάρε με στο μέρος όπου μπορώ να χειριστώ διοικητικά καθήκοντα.",Greek,el
+"Move forward 1.2 meters at speed 0.2 m/s, then turn left 90 degrees, then move backward 2 meters.","Προχωρήστε 1,2 μέτρα με ταχύτητα 0,2 m/s, μετά στρίψτε αριστερά 90 μοίρες, και μετά 2 μέτρα πίσω.",Greek,el
+"Go to the location x:-1, y:3, z:0 at max speed, then describe everything you detect there.","Πήγαινε στην τοποθεσία x:-1, y:3, z:0 με μέγιστη ταχύτητα, και μετά περιγράψτε όλα όσα εντοπίζετε εκεί.",Greek,el
+"Which direction are you facing, and what is your yaw angle in degrees?",Σε ποια κατεύθυνση είσαι και ποια είναι η γωνία γήπεδο σε βαθμούς;,Greek,el
+Move front and then navigate to the workshop.,Προχωρήστε μπροστά και μετά ναυπηγείτε στο εργαστήριο.,Greek,el
+Please rotate 45 degrees to the left and move 2 meters at 0.3 m/s.,"Γυρίστε 45 μοίρες αριστερά και μετακινήστε 2 μέτρα με 0,3 m/s.",Greek,el
+"What is your maximum movement speed, and how far can you travel at 0.5m/s?","Ποια είναι η μέγιστη ταχύτητα κινήσεώς σου και πόσο μακριά μπορείς να ταξιδέψεις με ταχύτητα 0,5μ/στ;",Greek,el
+"Send me a live image, then list any potential obstacles you detect.","Στείλε μου μια ζωντανή εικόνα, και μετά αναλυτίσου τα πιθανά εμπόδια που ανιχνεύεις.",Greek,el
+Move backward 1.5 meters at 0.5 m/s and then turn 180 degrees.,"Κάντε πίσω 1,5 μέτρα με 0,5 μέτρα/s και μετά γυρίστε 180 μοίρες.",Greek,el
+"Take me to the place where I can cook meals, but keep your speed under 0.4 m/s.","Πάρτε με στο μέρος όπου μπορώ να μαγειρέψω, αλλά κρατήστε την ταχύτητα σας κάτω από 0,4 μέτρα το δευτερόλεπτο.",Greek,el
+"Rotate to face any detected chair, then move forward 1 meter at 0.2 m/s towards it.","Γυρίστε προς κάθε καθίσμα που εντοπίζεται, και μετά προχωρήστε 1 μέτρο προς τα εμπρός με ταχύτητα 0,2 m/s προς το καθίσμα.",Greek,el
+Describe any object in your field of view right now.,Περιγράψτε οποιοδήποτε αντικείμενο βρίσκεται στο πεδίο σας τώρα.,Greek,el
+"Move forward 2 meters, rotate 90 degrees with radius 1 meter, then proceed another 2 meters.","Προχωρήστε 2 μέτρα, περιστρέψτε 90 μοίρες με ακτίνα 1 μέτρο, και μετά προχωρήστε άλλα 2 μέτρα.",Greek,el
+"Head to x:5, y:-2, z:0, and if you see a person there, stop in front of them.","Πηγαίνετε προς το x:5, y:-2, z:0, και αν δείτε κάποιον εκεί, σταματήστε μπροστά τους.",Greek,el
+Which tasks are you capable of performing right now?,Ποιες εργασίες είσαι ικανός να εκτελέσεις τώρα;,Greek,el
+"Go to the kitchen quickly, then describe your surroundings once you arrive.","Πήγαινε γρήγορα στην κουζίνα, και μετά περιγράψτε τα γύρω σας μόλις φτάσετε.",Greek,el
+"Move forward 1 meter, move backward 1 meter, then turn left 90 degrees at speed 20 deg/s.","Κάντε μια κίνηση προς τα εμπρός, 1 μέτρο προς τα πίσω, και μετά γύρναστε αριστερά 90 μοίρες με ταχύτητα 20 βαθμών το δευτερόλεπτο.",Greek,el
+"Navigate to the location x:1, y:4, z:0 at 0.3 m/s, rotate 180 degrees, and describe what you see.","Ναυπηγείτε προς την τοποθεσία x:1, y:4, z:0 με 0,3 m/s, περιστρέψτε 180 μοίρες και περιγράψτε τι βλέπετε.",Greek,el
+Could you rotate to face any detected person and then approach it by 1.5 meters?,"Μπορείς να γυρίσεις μπροστά σε οποιοδήποτε ανιχνευμένο άτομο και να τον πλησιάσεις 1,5 μέτρα;",Greek,el
+Tell me your current orientation and coordinates.,Πες μου την τρέχουσα προσανατολισμό και τις συντεταγμένες.,Greek,el
+"Turn right 45 degrees, stop all actions for 8 seconds, and then move forward for 2 meters at 0.2 m/s.","Γυρίστε δεξιά 45 μοίρες, σταματήστε όλες τις ενέργειες για 8 δευτερόλεπτα, και μετά προχωρήστε για 2 μέτρα με 0,2 μ/s.",Greek,el
+"Among your known destinations, take me to where I can print documents or manage printing tasks.","Μεταξύ των γνωστών προορισμών σας, πάρε με εκεί που μπορώ να εκτυπώσω έγγραφα ή να διαχειριστώ τις εργασίες εκτύπωσης.",Greek,el
+"Perform a semicircle drive with radius 3 m for 180 degrees at 0.25 m/s, then stop.","Εκτελέστε μια οδήγηση σε μισοκύκλωμα με ακτίνα 3 m για 180 βαθμούς με 0,25 m/s, και στη συνέχεια σταματήστε.",Greek,el
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","Προχωρήστε 2 μέτρα μπροστά με 0,4 μέτρα/s, στρίψτε δεξιά 90 μοίρες, και μετά περιγράψτε τα αντικείμενα που εντοπίζετε.",Greek,el
+"Go to x:-3, y:2, z:0, then rotate 90 degrees left, then move 1.5 meters forward at 0.2 m/s.","Πήγαινε στο x:-3, y:2, z:0, μετά περιστρέψου 90 μοίρες αριστερά, και μετά προχωρήστε 1,5 μέτρα μπροστά με 0,2 μέτρα/s.",Greek,el
+Please show me an image of your front view now.,Σε παρακαλώ δείξε μου μια εικόνα της θέσης σου τώρα.,Greek,el
+What company built you and what are your capabuilities?,Ποια εταιρεία σε έφτιαξε και ποιες είναι οι δυνατότητές σου;,Greek,el
+Drive in a circular path of radius 2 m for 360 degrees at speed 0.3 m/s.,"Οδηγήστε σε κυκλική διαδρομή με ακτίνα 2 m για 360 βαθμούς με ταχύτητα 0,3 m/s.",Greek,el
+"Where are you right now, and what direction are you facing?","Πού είσαι τώρα, και προς ποια κατεύθυνση είσαι;",Greek,el
+"Navigate to the corridor at your maximum speed, then rotate in place for 180 degrees.","Ναυπηγείτε προς το διάδρομο με την μέγιστη ταχύτητα σας, και μετά περιστρέψτε στη θέση σας για 180 μοίρες.",Greek,el
+Send an image of your surroundings and list any humans or chairs you detect.,Στείλε μια εικόνα του περιβάλλοντος σου και αναγράψτε τους ανθρώπους ή τις καρέκλες που εντοπίζεις.,Greek,el
+"Go to coordinates x:2, y:2, z:0. While there, turn 90 degrees left and move 1.5 m forward at 0.8 m/s. Then describe what you see, and tell me your orientation and coordinates. Finally, among the named destinations, go where I can cook food.","Πηγαίνετε στις συντεταγμένες x:2, y:2, z:0. Ενώ είστε εκεί, στρίψτε 90 μοίρες αριστερά και προχωρήστε 1,5 μέτρα προς τα εμπρός με 0,8 m/s. Στη συνέχεια περιγράψτε τι βλέπετε, και πείτε μου το προσανατολισμό και τις συντεταγμένες σας.",Greek,el
+"Move forward 3 meters at 0.25 m/s, rotate 360 degrees with radius 1 meter, then stop.","Προχωρήστε 3 μέτρα με ταχύτητα 0,25 m/s, περιστρέψτε 360 μοίρες με ακτίνα 1 μέτρο, και σταματήστε.",Greek,el
+"What is your yaw angle right now, and how many objects can you see?","Ποια είναι η γωνία γήπεδο που έχεις αυτή τη στιγμή, και πόσα αντικείμενα μπορείς να δεις;",Greek,el
+Head to the workshop and describe what you can see there.,Πηγαίνετε στο εργαστήριο και περιγράψτε τι μπορείτε να δείτε εκεί.,Greek,el
+"Rotate 180 degrees at speed 30 deg/s, then move backward 2 meters at 0.3 m/s.","Γυρίστε 180 μοίρες με ταχύτητα 30 βαθμών/στ. και μετά μετακινήστε 2 μέτρα προς τα πίσω με ταχύτητα 0,3 m/στ.",Greek,el
+"Stop all motion after moving right for 2m, then send me details about your current location and any visible obstacles.","Σταματήστε κάθε κίνηση μετά από 2 μέτρα, και μετά στείλε μου λεπτομέρειες για την τρέχουσα θέση σας και τα ορατά εμπόδια.",Greek,el
+"Please navigate to x:0, y:0, z:0 at a speed of 0.4 m/s, then rotate 90 degrees to the right.","Παρακαλούμε να κατευθυνθείτε προς το x:0, y:0, z:0 με ταχύτητα 0,4 m/s, και μετά να περιστρέψετε 90 μοίρες προς τα δεξιά.",Greek,el
+"Among your possible destinations, pick the one related to answering inquiries about administrative tasks and move there now.","Από τους πιθανούς προορισμούς σας, επιλέξτε τον σχετικό με την απάντηση ερωτήσεων σχετικά με διοικητικές εργασίες και μετακινήσετε εκεί τώρα.",Greek,el
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'person', and approach it by 1 meter.","Προχωρήστε 2 μέτρα με ταχύτητα 0,2 m/s, στη συνέχεια περιστρέψτε προς το πρόσωπο που μόλις εντοπίστηκε και πλησιάστε το με 1 μέτρο.",Greek,el
+Tell me about yourself in Chinese. Which company built you and what can you do?,Πες μου για τον εαυτό σου στα κινέζικα.,Greek,el
+"Move to coordinate x:3, y:-4, z:0, wait for 10s, and then turn left. Report what you can see within your view. Finally, head to the location where I can enjoy meals and refreshments.","Κάντε μια κίνηση για να συντονιστεί x:3, y:-4, z:0, περιμένετε 10 και μετά στρέψτε αριστερά.",Greek,el
+There is network connection problem around here. Could you take me to where I can maintain the server equipment,Υπάρχει πρόβλημα σύνδεσης δικτύου εδώ γύρω.,Greek,el
+"Go to coordinates (2,2,0), turn left 90°, walk forward 1.5 meters at 0.8 m/s. After that, please share your location, orientation, and describe any surroundings you observe.","Πηγαίνετε στις συντεταγμένες (2,2,0), στρέφετε αριστερά 90°, περπατάτε 1,5 μέτρα μπροστά με 0,8 μέτρα/s. Μετά από αυτό, παρακαλούμε να μοιραστείτε την τοποθεσία σας, την προσανατολισμό σας και να περιγράψετε τις περιφέρειες που παρατηρείτε.",Greek,el
+Where can I get information about you?,Πού μπορώ να βρω πληροφορίες για σένα;,Greek,el
+Send me a photo of what you can see around you,Στείλε μου μια φωτογραφία του τι βλέπεις γύρω σου.,Greek,el
+"Move in a rectangular pattern of length 4m and breath 2.5m. Pause for 10s after completion, then return to the location x = 0, y=0, and z = 0.","Κάντε μια αναπνοή σε ορθογώνιο μοτίβο μήκους 4 m και αναπνεύστε 2,5 m. Κάντε διάλειμμα για 10 δευτερόλεπτα μετά την ολοκλήρωση, και επιστρέψτε στη θέση x = 0, y = 0, και z = 0.",Greek,el
+"Go to the location (0,0,0)","Πηγαίνετε στην τοποθεσία (0,0,0)",Greek,el
+Move forward 5 meters at a speed of 0.8 m/s.,"Προχωρήστε 5 μέτρα με ταχύτητα 0,8 m/s.",Greek,el
+"Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in the locations for 10 seconds each. When finished, return to the starting position. I assume that you started at (0,0,0)","Πηγαίνετε στις τοποθεσίες με τις συντεταγμένες (2,2,0) και (0,6,0). Μείνετε στις τοποθεσίες για 10 δευτερόλεπτα ο καθένας. Όταν τελειώσετε, επιστρέψτε στη θέση εκκίνησης. Υποθέτω ότι ξεκίνησες από (0,0,0)",Greek,el
+Move backwards at a speed of 100 centimeters per second until you reach a distance of 3000 millimeters.,Κάντε πίσω με ταχύτητα 100 εκατοστών το δευτερόλεπτο μέχρι να φτάσετε σε απόσταση 3000 χιλιοστών.,Greek,el
+"Turn left and travel 0.04km with your maximum speed.  When finished, return to the location x:0,y:0,z:0.","Γυρίστε αριστερά και ταξιδέψτε 0,04 χιλιόμετρα με τη μέγιστη ταχύτητα σας.",Greek,el
+"Among the destinations you can navigate to, take me to where I can cook food","Μεταξύ των προορισμών που μπορείτε να πλοηγηθείτε, πάρετε με εκεί που μπορώ να μαγειρέψω φαγητό",Greek,el
+"Move diagonally at one meter per second for 3.5 meters, thereafter make a circular movement with a radius of 1.5 meters at your minimum speed.","Κάντε διαγώνια κίνηση με ένα μέτρο το δευτερόλεπτο για 3,5 μέτρα, και στη συνέχεια κάντε μια κυκλική κίνηση με ακτίνα 1,5 μέτρων με τη μέγιστη ταχύτητα σας.",Greek,el
+Rotate 360 degrees and move in a rectangular pattern of length 9.8ft and breadth 59 inches,"Γυρίστε 360 μοίρες και κινείστε σε ορθογώνιο μοτίβο μήκους 9,8 πόδια και πλάτους 59 ίντσες",Greek,el
+"Turn left 45 degrees and proceed straight for 5 meters. Pause for 10 seconds, half of the distance",Γυρίστε αριστερά 45 μοίρες και συνεχίστε ίσια για 5 μέτρα.,Greek,el
+"Could you please tell me your orientation? Also, tell me what direction are you facing?",Μπορείτε να μου πείτε το δρόμο σας;,Greek,el
+"Among you known destinations, take me to where I can attend meetings, presentations, or conferences","Με πάτε σε γνωστά προορισμούς, όπου μπορώ να παρακολουθώ συναθροίσεις, παρουσιάσεις ή συνέδρια.",Greek,el
+"Now it is my break time and I want to enjoy nature . Among your known destinations, could you take me to where I can do that, and then come back to your charge station (0,0,0)",Τώρα είναι η ώρα μου για διακοπές και θέλω να απολαύσω τη φύση.,Greek,el
+Is there a place among your known destinations that one can attend to personal hygiene?,Υπάρχει μέρος ανάμεσα στους γνωστούς προορισμούς σας που μπορεί κανείς να επισκεφτεί για προσωπική υγιεινή;,Greek,el
+"Advance one and half meters, then rotate 90 degrees left.","Προχωρήστε 1,5 μέτρα, και μετά περιστρέψτε 90 μοίρες αριστερά.",Greek,el
+There are smokes coming from the kitchen. Could you go there and tell me what you can see. Do not forget to send me photo of the surrounding immediately you get there,Θα μπορούσατε να πάτε εκεί και να μου πείτε τι μπορείτε να δείτε.,Greek,el
+"Go to x:2, y:-1, z:0 at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","Πηγαίνετε στο x:2, y:-1, z:0 με 0,5 m/s, μετά περιστρέψτε 90 μοίρες αριστερά και προχωρήστε 1 μέτρο.",Greek,el
+"Advance 2 meters at 0.3 m/s, rotate 45° to the right, and then reverse for 1 meter.","Προχωράτε 2 μέτρα με 0,3 m/s, περιστρέψτε 45° προς τα δεξιά και στη συνέχεια αντιστρέψτε για 1 μέτρο.",Greek,el
+"Where are you right now, and what is your orientation?","Πού είσαι τώρα, και ποιο είναι το προσανατολισμό σου;",Greek,el
+Navigate to the newly detected sofa in the living area.,Ναυπηγήστε στο μόλις εντοπισμένο καναπέ στην αίθουσα διαμονής.,Greek,el
+Head to the secretary's office without exceeding 0.4 m/s.,"Πηγαίνετε στο γραφείο του γραμματέα χωρίς να υπερβαίνετε τα 0,4 m/s.",Greek,el
+"Rotate 180 degrees at radius 2 meters and speed 0.25 m/s, then stop all movement.","Γυρίστε 180 μοίρες σε ακτίνα 2 μέτρων και ταχύτητα 0,25 m/s, και μετά σταματήστε κάθε κίνηση.",Greek,el
+Can you tell me which objects are directly in front of you now?,Μπορείτε να μου πείτε ποια αντικείμενα είναι ακριβώς μπροστά σας τώρα;,Greek,el
+"Drive forward 1 meter, then rotate to face the lamp you just detected.","Οδήγησε μπροστά 1 μέτρο, και μετά περιστρέψου προς το φως που μόλις ανιχνεύσατε.",Greek,el
+"Stop everything you are doing right now, and head to Prof.'s office.",Σταμάτα όλα όσα κάνεις τώρα και πήγαινε στο γραφείο του καθηγητή.,Greek,el
+Kindly capture an image of your current environment and send it over.,"Παρακαλώ, τραβήξτε μια εικόνα του τρέχοντος περιβάλλοντος σας και στείλτε την.",Greek,el
+"Among your known destinations, take me to the place where I can work on metal cutting task","Μεταξύ των γνωστών προορισμών σας, πάρε με στο μέρος όπου μπορώ να εργασθώ σε εργασία κοπής μετάλλων",Greek,el
+"Move forward 3 meters at speed 0.2 m/s, then turn left 90 degrees.","Προχωρήστε 3 μέτρα με ταχύτητα 0,2 m/s, και μετά γύρνα αριστερά 90 μοίρες.",Greek,el
+"Go to the location (-1,3,0) at max speed, then describe everything you detect there.","Πήγαινε στην τοποθεσία (-1,3,0) με μέγιστη ταχύτητα, και μετά περιγράψτε όλα όσα ανιχνεύετε εκεί.",Greek,el
+"Which direction are you facing, and what is your yaw angle in degrees?",Σε ποια κατεύθυνση είσαι και ποια είναι η γωνία γήπεδο σε βαθμούς;,Greek,el
+Please turn right and move 2 meters at 0.3 m/s,"Γυρίστε δεξιά και μετακινήστε 2 μέτρα με 0,3 μέτρα/s.",Greek,el
+What is your maximum movement speed?,Ποια είναι η μέγιστη ταχύτητα κίνησης σου;,Greek,el
+"Send me a live image, then list any potential obstacles you detect.","Στείλε μου μια ζωντανή εικόνα, και μετά αναλυτίσου τα πιθανά εμπόδια που ανιχνεύεις.",Greek,el
+"Reverse for four meters at 0.5 m/s, then rotate 180°.","Ανάστραξη για τέσσερα μέτρα με 0,5 m/s, στη συνέχεια περιστροφή 180°.",Greek,el
+"Rotate to face the newly detected chair, then move forward 1 meter at 0.2 m/s.","Γυρίστε προς την πρόσφατα εντοπισμένη καρέκλα, και μετά προχωρήστε 1 μέτρο με ταχύτητα 0,2 m/s.",Greek,el
+Describe any humans in your field of view right now.,Περιγράψτε τους ανθρώπους που βρίσκονται στο πεδίο σας τώρα.,Greek,el
+"Travel ahead for 2 meters, turn 90° using a 1-meter radius arc, then continue forward 2 more meters.","Ταξιδεύετε μπροστά για 2 μέτρα, στρέφετε 90° χρησιμοποιώντας ένα τόξο ακτίνας 1 μέτρου, και στη συνέχεια συνεχίστε μπροστά για 2 μέτρα ακόμα.",Greek,el
+"Navigate to (5, -2, 0); upon detecting any person present, halt right in front of them.","Ναυτιλία προς (5, -2, 0); όταν εντοπίσεις οποιονδήποτε παρόντα, σταματήστε ακριβώς μπροστά τους.",Greek,el
+Please list your currently available abilities or tasks you can carry out.,Παρακαλούμε να αναφέρουμε τις διαθέσιμες ικανότητες ή τις εργασίες που μπορείτε να εκτελέσετε.,Greek,el
+"Please hurry to the kitchen; once you've arrived, provide a description of what you see.","Παρακαλώ βιαστείτε στην κουζίνα. Μόλις φτάσετε, δώστε μια περιγραφή του τι βλέπετε.",Greek,el
+"Go forward 1 meter, then reverse for 1 meter, and finally rotate left 90° at a rate of 20 deg/s.","Πηγαίνετε μπροστά 1 μέτρο, μετά αντιστρέψτε 1 μέτρο, και τελικά περιστρέψτε αριστερά 90° με ταχύτητα 20 βαθμών/στ.",Greek,el
+"Proceed to (1,4,0) at 0.3 m/s, execute a 180° rotation, and report your visual observations.","Προχωρήστε στο (1,4,0) με 0,3 m/s, εκτελέστε μια περιστροφή 180° και αναφέρτε τις οπτικές παρατηρήσεις σας.",Greek,el
+Could you rotate to face the lamp in the corner and then approach it by 1.5 meters?,"Μπορείς να γυρίσεις προς την λάμπα στην γωνία και να την πλησιάσεις 1,5 μέτρα;",Greek,el
+"Could you provide your current position and orientation, please?",Μπορείτε να μου πείτε την τρέχουσα θέση σας και τοποθεσία σας;,Greek,el
+"Stop all actions, then turn right 45 degrees and move 2 meters at 0.2 m/s.","Σταματήστε όλες τις ενέργειες, μετά στρίψτε δεξιά 45 μοίρες και μετακινήστε 2 μέτρα με 0,2 μ/s.",Greek,el
+"Among your known destinations, take me to where I can wash my hands.","Μεταξύ των γνωστών προορισμών σας, πάρε με εκεί που μπορώ να πλύνω τα χέρια μου.",Greek,el
+"Drive in a 180° arc with a 3-meter radius at 0.25 m/s, then come to a complete stop.","Οδηγήστε σε μια πύλη 180° με ακτίνα 3 μέτρων με ταχύτητα 0,25 m/s, και μετά σταματήστε πλήρως.",Greek,el
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","Προχωρήστε 2 μέτρα μπροστά με 0,4 μέτρα/s, στρίψτε δεξιά 90 μοίρες, και μετά περιγράψτε τα αντικείμενα που εντοπίζετε.",Greek,el
+"Head to (-3, 2, 0). Turn left 90° there, then move forward 1.5 m at 0.2 m/s.","Κάντε κλίση αριστερά 90° εκεί και μετά προχωρήστε 1,5 μέτρα με 0,2 μέτρα/s.",Greek,el
+Kindly provide a snapshot of what is currently in front of you.,Παρακαλώ δώστε μια στιγμιαία εικόνα του τι βρίσκεται μπροστά σας.,Greek,el
+"If you see a 'trash bin', navigate to it and stop 0.5 meters away.","Αν δείτε ένα ""καθαράκι"", ναυπηγείτε προς το σημείο αυτό και σταματήστε 0,5 μέτρα μακριά.",Greek,el
+Circle around a 1-meter radius for a full 360° at 1 m/s.,Κύκλος γύρω από μια ακτίνα 1 μέτρου για πλήρη 360° σε 1 m/s.,Greek,el
+Please share your location and your heading direction at this moment.,Παρακαλώ μοιραστείτε την τοποθεσία σας και την κατεύθυνση που πηγαίνετε αυτή τη στιγμή.,Greek,el
+"Go to the corridor at top speed, then turn around 180° on the spot.","Πηγαίνετε στο διάδρομο με την υψηλότερη ταχύτητα, και μετά γυρίστε 180° στην περιοχή.",Greek,el
+"Please capture and send a photo of the area, and note if you see any people or chairs.","Παρακαλούμε να τραβήξετε και να στείλετε μια φωτογραφία της περιοχής, και να σημειώσετε αν βλέπετε ανθρώπους ή καρέκλες.",Greek,el
+"Travel to (2,2,0), rotate left 90°, advance 1.5 m at 0.8 m/s, then explain your surroundings, orientation, and location. Lastly, proceed to the place designated for cooking.","Ταξιδεύετε προς το (2,2,0), περιστρέψτε αριστερά 90°, προχωράτε 1,5 μέτρα με 0,8 μέτρα/s, στη συνέχεια εξηγήστε την περιφέρεια, το προσανατολισμό και τη θέση σας.",Greek,el
+"Advance 3 meters at 0.25 m/s, make a full 360° rotation around a 1-meter radius, and then halt.","Προχωρήστε 3 μέτρα με 0,25 m/s, κάντε μια πλήρη περιστροφή 360° σε ακτίνα 1 μέτρου και στη συνέχεια σταματήστε.",Greek,el
+Please state your current yaw angle and the count of objects in your vision.,Παρακαλούμε να δηλώσετε την τρέχουσα γωνία γήρανσης και τον αριθμό των αντικειμένων στο όραμά σας.,Greek,el
+Head to the newly detected storage box in the workshop and stop right in front of it.,Πηγαίνετε στο νέο αποθηκευτικό κουτί στο εργαστήριο και σταματήστε ακριβώς μπροστά του.,Greek,el
+"Spin around 180° at 30 deg/s, then reverse 2 meters at 0.3 m/s.","Γυρίστε γύρω από 180° με 30 βαθμούς/s, και μετά αντιστρέψτε 2 μέτρα με 0,3 m/s.",Greek,el
+"Stop all motion, then send me details about your current location and any visible obstacles.","Σταματήστε κάθε κίνηση, και μετά στείλε μου λεπτομέρειες για την τρέχουσα θέση σας και τα ορατά εμπόδια.",Greek,el
+"Go to (0,0,0) at 0.4 m/s, then execute a 90° right turn.","Πηγαίνετε στο (0,0,0) με 0,4 m/s, και μετά εκτελέστε μια 90° δεξιά στροφή.",Greek,el
+"Among your possible destinations, pick the one related to answering inquiries and move there now.","Από τους πιθανούς προορισμούς σας, επιλέξτε τον σχετικό με την απάντηση ερωτήσεων και μετακομίστε εκεί τώρα.",Greek,el
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'plant', and approach it by 1 meter.","Προχωρήστε 2 μέτρα με ταχύτητα 0,2 m/s, στη συνέχεια περιστρέψτε προς τα εμπρός προς το πρόσφατα ανιχνευμένο ""εργοστάσιο"" και πλησιάστε το με 1 μέτρο.",Greek,el
+Send me your current coordinates.,Στείλε μου τις τρέχουσες συντεταγμένες σου.,Greek,el
+"Perform a 270-degree rotation. Then, move in a V-shape of lengths 200cm each",Κάντε μια περιστροφή 270 βαθμών.,Greek,el
+"Step back by half a meter. Take a snapshot of what's ahead, and describe what you can see.","Κάνε πίσω μισό μέτρο, τραβήξτε μια φωτογραφία του τι είναι μπροστά σας και περιγράψτε τι μπορείτε να δείτε.",Greek,el
+"Describe what can you detect with your field of view. Then, walk towards any of the detected object and stop 1 meter before it.",Περιγράψτε τι μπορείτε να εντοπίσετε με το οπτικό σας πεδίο.,Greek,el
+Head to the corridor. Rotate to face south which is 90 degrees to the left.,Πηγαίνετε προς το διάδρομο. Γυρίστε προς τα νότια που είναι 90 μοίρες αριστερά.,Greek,el
+"Assuming your start position is (0,0,0). Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in each location for 10 seconds. When finished, return to the starting position.","Υποθέτοντας ότι η θέση εκκίνησης σας είναι (0,0,0).",Greek,el
+"I want you to move backwards at 100 centimetres per second until you reach a distance of 3000 millimetres. When you reach there, send me a photo of what you can see in front of you.",Θέλω να κινείστε προς τα πίσω με ταχύτητα 100 εκατοστά ανά δευτερόλεπτο μέχρι να φτάσετε σε απόσταση 3000 χιλιοστών.,Greek,el

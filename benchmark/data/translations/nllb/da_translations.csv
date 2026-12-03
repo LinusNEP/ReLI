@@ -1,0 +1,131 @@
+﻿text,translated_text,language,language_code
+"Could you go to the destination x = 2, y = 2, z = 0. While there, turn 90 degrees to the left and move 1.5m forward at the speed of 0.8m/s. Afterwards, describe what you can see around you. Also, send me details about your current orientation and your coordinates.","Kan du gå til destinationen x = 2, y = 2, z = 0. mens du er der, vende 90 grader til venstre og bevæge dig 1,5 meter fremad med en hastighed på 0,8 m/s. Derefter beskriv hvad du kan se omkring dig. Send mig også detaljer om din nuværende orientering og dine koordinater.",Danish,da
+"Go to the location with coordinates (6, 0, 0). While there, turn 90 degrees to the right and describe what you can see around you. Afterwards, move 2.5 m forward at the speed of 0.8 m/s. Then, send me details about your current orientation and your coordinates. Finally, among your known destinations, head to the location where one can make administrative inquiries. Do not forget to send me a photo when you complete the tasks and return to the position (0, 0,0).","Gå til det sted med koordinater (6, 0, 0). Når du er der, vend 90 grader til højre og beskriv, hvad du kan se omkring dig. Gå derefter 2,5 m fremad med en hastighed på 0,8 m/s. Send mig derefter oplysninger om din nuværende orientering og dine koordinater. Til sidst, blandt dine kendte destinationer, gå til det sted, hvor man kan foretage administrative forespørgsler. Husk at sende mig et billede, når du fuldfører opgaverne og vender tilbage til positionen (0, 0,0).",Danish,da
+"How long would it take you to travel between the locations (2, 2, 0) and (0, -6, 0) at the speed of 2.88km/hr?","Hvor lang tid tager det at rejse mellem de forskellige steder (2, 2, 0) og (0, -6, 0) med en hastighed på 2,88 km/t?",Danish,da
+"Go to (2, -1, 0) at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","Gå til (2, -1, 0) ved 0,5 m/s, så rotere 90 grader til venstre og bevæge dig 1 meter fremad.",Danish,da
+"Move 2 meters forward at speed 0.3 m/s, turn right 45 degrees, then move 1 meter backward.","Flyt 2 meter fremad med en hastighed på 0,3 m/s, vend til højre 45 grader og så 1 meter tilbage.",Danish,da
+"Where are you right now, and what is your orientation?","Hvor er du nu, og hvad er din orientering?",Danish,da
+Navigate to the newly detected chair close to you.,Navigere til den nyligt opdaget stol tæt på dig.,Danish,da
+Head to the secretary's office without exceeding 0.4 m/s.,"Gå til sekretærens kontor uden at overstige 0,4 m/s.",Danish,da
+"Rotate 180 degrees at radius 0.5 meters and speed 0.25 m/s, then stop all movement.","Rotere 180 grader i radius 0,5 meter og fart 0,25 m/s, så stop alt bevægelse.",Danish,da
+What objects do you see in front of you currently?,Hvilke genstande ser du lige nu?,Danish,da
+"Drive forward 1 meter, then rotate to face any detected with the highest probabilitiy.","Kør 1 meter fremad, og vend derefter om for at se på det, der er deteteret med størst sandsynlighed.",Danish,da
+"Move back. Pause for 10s, then move in a sqaure pattern of length 3.5m.","Hold op i 10 sekunder, og så i et skæver mønster på 3,5 meter.",Danish,da
+Please take a picture of your surroundings and send it to me.,Tag et billede af dit omgivelser og send det til mig.,Danish,da
+"Among your known destinations, take me to the place where I can handle administrative tasks.","Tag mig med til et sted, hvor jeg kan udføre administrative opgaver.",Danish,da
+"Move forward 1.2 meters at speed 0.2 m/s, then turn left 90 degrees, then move backward 2 meters.","Fortsæt 1,2 meter med en hastighed på 0,2 m/s, så vend til venstre 90 grader og så 2 meter tilbage.",Danish,da
+"Go to the location x:-1, y:3, z:0 at max speed, then describe everything you detect there.","Gå til placeringen x:-1, y:3, z:0 med maksimal hastighed, og beskriv derefter alt, hvad du opdager der.",Danish,da
+"Which direction are you facing, and what is your yaw angle in degrees?","Hvilken retning er du henvendt til, og hvilken er din gøvvvinkel i grader?",Danish,da
+Move front and then navigate to the workshop.,Flyt fremad og navigere til værkstedet.,Danish,da
+Please rotate 45 degrees to the left and move 2 meters at 0.3 m/s.,"Vælg 45 grader til venstre og bevæg dig 2 meter med 0,3 m/s.",Danish,da
+"What is your maximum movement speed, and how far can you travel at 0.5m/s?","Hvad er din maksimal bevægelseshastighed, og hvor langt kan du rejse med 0,5 m/s?",Danish,da
+"Send me a live image, then list any potential obstacles you detect.","Send mig et live billede, og liste eventuelle forhindringer.",Danish,da
+Move backward 1.5 meters at 0.5 m/s and then turn 180 degrees.,"Flyt tilbage med 1,5 meter med 0,5 m/s og vend 180 grader.",Danish,da
+"Take me to the place where I can cook meals, but keep your speed under 0.4 m/s.","Før mig til et sted, hvor jeg kan lave mad, men hold din hastighed under 0,4 m/s.",Danish,da
+"Rotate to face any detected chair, then move forward 1 meter at 0.2 m/s towards it.","Rotere mod enhver sporet stol og bevæge dig derefter 1 meter fremad med 0,2 m/s mod den.",Danish,da
+Describe any object in your field of view right now.,Beskriv noget i dit synsfelt lige nu.,Danish,da
+"Move forward 2 meters, rotate 90 degrees with radius 1 meter, then proceed another 2 meters.","Fortsæt 2 meter, rotere 90 grader med en radius på 1 meter, og så gå yderligere 2 meter.",Danish,da
+"Head to x:5, y:-2, z:0, and if you see a person there, stop in front of them.","Gå til x:5, y:-2, z:0, og hvis du ser en person der, så stop foran dem.",Danish,da
+Which tasks are you capable of performing right now?,Hvilke opgaver er du i stand til at udføre lige nu?,Danish,da
+"Go to the kitchen quickly, then describe your surroundings once you arrive.","Gå hurtigt til køkkenet, og beskriv derefter dit omgivelser når du ankommer.",Danish,da
+"Move forward 1 meter, move backward 1 meter, then turn left 90 degrees at speed 20 deg/s.","Flyt 1 meter fremad, flyt 1 meter tilbage, så vend 90 grader til venstre med 20 grader i sekundet.",Danish,da
+"Navigate to the location x:1, y:4, z:0 at 0.3 m/s, rotate 180 degrees, and describe what you see.","Navigere til placeringen x:1, y:4, z:0 med 0,3 m/s, rotere 180 grader og beskriv hvad du ser.",Danish,da
+Could you rotate to face any detected person and then approach it by 1.5 meters?,"Kan du vende dig om for at se en person, og så nærme dig den med 1,5 meter?",Danish,da
+Tell me your current orientation and coordinates.,Fortæl mig din nuværende orientering og koordinater.,Danish,da
+"Turn right 45 degrees, stop all actions for 8 seconds, and then move forward for 2 meters at 0.2 m/s.","Vend 45 grader til højre, stop alle handlinger i 8 sekunder, og gå derefter frem for 2 meter med 0,2 m/s.",Danish,da
+"Among your known destinations, take me to where I can print documents or manage printing tasks.","Tag mig med til et sted, hvor jeg kan udskrive dokumenter eller udføre udskrivningsopgaver.",Danish,da
+"Perform a semicircle drive with radius 3 m for 180 degrees at 0.25 m/s, then stop.","Udfør en halvcirkeldrift med radius 3 m til 180 grader ved 0,25 m/s, og stop derefter.",Danish,da
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","Flyt 2 meter fremad med 0,4 m/s, vend til højre 90 grader, og beskriv derefter alle objekter, du opdager.",Danish,da
+"Go to x:-3, y:2, z:0, then rotate 90 degrees left, then move 1.5 meters forward at 0.2 m/s.","Gå til x: 3, y:2, z:0, så rotere 90 grader til venstre, og så bevæge dig 1,5 meter fremad med 0,2 m/s.",Danish,da
+Please show me an image of your front view now.,Vis mig et billede af din udsigt.,Danish,da
+What company built you and what are your capabuilities?,"Hvilken virksomhed byggede dig, og hvad er dine evner?",Danish,da
+Drive in a circular path of radius 2 m for 360 degrees at speed 0.3 m/s.,"Kør i en cirkulær bane med radius 2 m til 360 grader med hastighed på 0,3 m/s.",Danish,da
+"Where are you right now, and what direction are you facing?","Hvor er du nu, og hvilken retning er du i?",Danish,da
+"Navigate to the corridor at your maximum speed, then rotate in place for 180 degrees.","Navigere til korridoren med maksimal hastighed, og derefter rotere 180 grader.",Danish,da
+Send an image of your surroundings and list any humans or chairs you detect.,"Send et billede af din omgivelser og liste alle mennesker eller stole, du opdager.",Danish,da
+"Go to coordinates x:2, y:2, z:0. While there, turn 90 degrees left and move 1.5 m forward at 0.8 m/s. Then describe what you see, and tell me your orientation and coordinates. Finally, among the named destinations, go where I can cook food.","Gå til koordinater x:2, y:2, z:0. mens du er der, vend 90 grader til venstre og bevæge dig 1,5 m fremad med 0,8 m/s. Beskriv derefter, hvad du ser, og fortæl mig din orientering og koordinater. Til sidst, blandt de navngivne destinationer, gå hvor jeg kan lave mad.",Danish,da
+"Move forward 3 meters at 0.25 m/s, rotate 360 degrees with radius 1 meter, then stop.","Flyt 3 meter fremad med 0,25 m/s, rotér 360 grader med en radius på 1 meter, og stop derefter.",Danish,da
+"What is your yaw angle right now, and how many objects can you see?","Hvad er din gøvvvinkel lige nu, og hvor mange objekter kan du se?",Danish,da
+Head to the workshop and describe what you can see there.,"Gå til værkstedet og beskriv, hvad du kan se der.",Danish,da
+"Rotate 180 degrees at speed 30 deg/s, then move backward 2 meters at 0.3 m/s.","Rotere 180 grader med en hastighed på 30 grader/s og bevæge dig derefter 2 meter tilbage med 0,3 m/s.",Danish,da
+"Stop all motion after moving right for 2m, then send me details about your current location and any visible obstacles.","Stop bevægelsen efter at have bevæget sig 2 meter, og send mig oplysninger om din nuværende placering og eventuelle synlige forhindringer.",Danish,da
+"Please navigate to x:0, y:0, z:0 at a speed of 0.4 m/s, then rotate 90 degrees to the right.","Navigere til x:0, y:0, z:0 med en hastighed på 0,4 m/s, og derefter rotere 90 grader til højre.",Danish,da
+"Among your possible destinations, pick the one related to answering inquiries about administrative tasks and move there now.","Vælg blandt dine mulige destinationer den, der er relateret til at besvare forespørgsler om administrative opgaver og flyt derhen nu.",Danish,da
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'person', and approach it by 1 meter.","Flyt 2 meter fremad med 0,2 m/s, og vend derefter om mod den nyligt opdaget ""person"" og nærmer dig den med 1 meter.",Danish,da
+Tell me about yourself in Chinese. Which company built you and what can you do?,"Hvilken virksomhed byggede dig, og hvad kan du gøre?",Danish,da
+"Move to coordinate x:3, y:-4, z:0, wait for 10s, and then turn left. Report what you can see within your view. Finally, head to the location where I can enjoy meals and refreshments.","Flyt til koordinat x:3, y:-4, z:0, vent på 10s, og så vend til venstre. Rapporter hvad du kan se inden for din udsigt. Til sidst, gå til det sted, hvor jeg kan nyde måltider og forfriskninger.",Danish,da
+There is network connection problem around here. Could you take me to where I can maintain the server equipment,- Kan du tage mig til serverudstyret?,Danish,da
+"Go to coordinates (2,2,0), turn left 90°, walk forward 1.5 meters at 0.8 m/s. After that, please share your location, orientation, and describe any surroundings you observe.","Gå til koordinater (2,2,0), vend til venstre 90°, gå 1,5 meter fremad med 0,8 m/s. Derefter skal du fortælle hvor du er, hvor du er og beskrive alle omgivelser du ser.",Danish,da
+Where can I get information about you?,Hvor kan jeg få oplysninger om dig?,Danish,da
+Send me a photo of what you can see around you,"Send mig et billede af det, du kan se omkring dig.",Danish,da
+"Move in a rectangular pattern of length 4m and breath 2.5m. Pause for 10s after completion, then return to the location x = 0, y=0, and z = 0.","Flyt i et rektangulært mønster på 4 m og åndedrag 2,5 m. Pauser i 10 sekunder efter afslutningen, og vend derefter tilbage til placeringen x = 0, y = 0, og z = 0.",Danish,da
+"Go to the location (0,0,0)","Gå til placeringen (0,0,0)",Danish,da
+Move forward 5 meters at a speed of 0.8 m/s.,"Flyt fremad 5 meter med en hastighed på 0,8 m/s.",Danish,da
+"Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in the locations for 10 seconds each. When finished, return to the starting position. I assume that you started at (0,0,0)","Gå til de steder med koordinater (2,2,0) og (0,6,0). Bliv i de steder i 10 sekunder hver. Når du er færdig, returnerer du til startpositionen.",Danish,da
+Move backwards at a speed of 100 centimeters per second until you reach a distance of 3000 millimeters.,"Flyt tilbage med en hastighed på 100 centimeter i sekundet, indtil du når en afstand på 3000 millimeter.",Danish,da
+"Turn left and travel 0.04km with your maximum speed.  When finished, return to the location x:0,y:0,z:0.","Væk til venstre og kør 0,04 km med din maksimal hastighed.",Danish,da
+"Among the destinations you can navigate to, take me to where I can cook food","Blandt de destinationer, du kan navigere til, tage mig til hvor jeg kan lave mad",Danish,da
+"Move diagonally at one meter per second for 3.5 meters, thereafter make a circular movement with a radius of 1.5 meters at your minimum speed.","Bevæg dig diagonalt med en meter i sekund i 3,5 meter, og derefter gør en cirkulær bevægelse med en radius på 1,5 meter med din mindste hastighed.",Danish,da
+Rotate 360 degrees and move in a rectangular pattern of length 9.8ft and breadth 59 inches,"Rotere 360 grader og bevæge sig i en rektangulær mønster af længde 9,8 fod og bredde 59 inches",Danish,da
+"Turn left 45 degrees and proceed straight for 5 meters. Pause for 10 seconds, half of the distance",Vend til venstre 45 grader og gå lige i 5 meter.,Danish,da
+"Could you please tell me your orientation? Also, tell me what direction are you facing?",Kan du fortælle mig din retning?,Danish,da
+"Among you known destinations, take me to where I can attend meetings, presentations, or conferences","Blandt jer kendte destinationer, tag mig med der hvor jeg kan deltage i møder, præsentationer eller konferencer",Danish,da
+"Now it is my break time and I want to enjoy nature . Among your known destinations, could you take me to where I can do that, and then come back to your charge station (0,0,0)","Jeg vil gerne nyde naturen, men jeg vil gerne tage mig med til et af dine kendte destinationer.",Danish,da
+Is there a place among your known destinations that one can attend to personal hygiene?,"Er der et sted blandt jeres kendte destinationer, hvor man kan gå til personlig hygiejne?",Danish,da
+"Advance one and half meters, then rotate 90 degrees left.","Forfremmet en og en halv meter, og så rotere 90 grader til venstre.",Danish,da
+There are smokes coming from the kitchen. Could you go there and tell me what you can see. Do not forget to send me photo of the surrounding immediately you get there,"Der kommer røg fra køkkenet, kan du gå derhen og fortælle mig, hvad du kan se?",Danish,da
+"Go to x:2, y:-1, z:0 at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","Gå til x:2, y:-1, z:0 ved 0,5 m/s, så rotere 90 grader til venstre og gå 1 meter fremad.",Danish,da
+"Advance 2 meters at 0.3 m/s, rotate 45° to the right, and then reverse for 1 meter.","Forfremmet 2 meter med 0,3 m/s, roteret 45° til højre og derefter omvendt 1 meter.",Danish,da
+"Where are you right now, and what is your orientation?","Hvor er du nu, og hvad er din orientering?",Danish,da
+Navigate to the newly detected sofa in the living area.,Navigere til den nyligt opdaget sofa i stuen.,Danish,da
+Head to the secretary's office without exceeding 0.4 m/s.,"Gå til sekretærens kontor uden at overstige 0,4 m/s.",Danish,da
+"Rotate 180 degrees at radius 2 meters and speed 0.25 m/s, then stop all movement.","Rotere 180 grader i en radius på 2 meter og fart 0,25 m/s, så stop alt bevægelse.",Danish,da
+Can you tell me which objects are directly in front of you now?,Kan du fortælle mig hvilke genstande der er lige foran dig nu?,Danish,da
+"Drive forward 1 meter, then rotate to face the lamp you just detected.","Kør en meter fremad, og vend derefter mod den lampe, du lige har opdaget.",Danish,da
+"Stop everything you are doing right now, and head to Prof.'s office.","Stop alt, hvad du gør nu, og gå til prof.",Danish,da
+Kindly capture an image of your current environment and send it over.,Tag et billede af dit nuværende miljø og send det over.,Danish,da
+"Among your known destinations, take me to the place where I can work on metal cutting task","Tag mig med til et sted, hvor jeg kan arbejde med metalskæring.",Danish,da
+"Move forward 3 meters at speed 0.2 m/s, then turn left 90 degrees.","Flyt 3 meter fremad med en hastighed på 0,2 m/s, så vend til venstre 90 grader.",Danish,da
+"Go to the location (-1,3,0) at max speed, then describe everything you detect there.","Gå til placeringen (-1,3,0) med maksimal hastighed, og beskriv derefter alt, hvad du opdager der.",Danish,da
+"Which direction are you facing, and what is your yaw angle in degrees?","Hvilken retning er du henvendt til, og hvilken er din gøvvvinkel i grader?",Danish,da
+Please turn right and move 2 meters at 0.3 m/s,"Vælg højre og bevæg dig 2 meter med 0,3 m/s.",Danish,da
+What is your maximum movement speed?,Hvad er din maksimale bevægelseshastighed?,Danish,da
+"Send me a live image, then list any potential obstacles you detect.","Send mig et live billede, og liste eventuelle forhindringer.",Danish,da
+"Reverse for four meters at 0.5 m/s, then rotate 180°.","Omvendt i fire meter ved 0,5 m/s og roterer derefter 180°.",Danish,da
+"Rotate to face the newly detected chair, then move forward 1 meter at 0.2 m/s.","Rotere mod den nyligt opdaget stol og bevæge dig derefter 1 meter fremad med 0,2 m/s.",Danish,da
+Describe any humans in your field of view right now.,Beskriv alle mennesker i dit synsfelt lige nu.,Danish,da
+"Travel ahead for 2 meters, turn 90° using a 1-meter radius arc, then continue forward 2 more meters.","Rejs fremad i 2 meter, vend 90° ved hjælp af en 1 meter radius bue, og fortsæt derefter fremad yderligere 2 meter.",Danish,da
+"Navigate to (5, -2, 0); upon detecting any person present, halt right in front of them.","Navigere til (5, -2, 0); når du opdager nogen tilstedeværende, stop lige foran dem.",Danish,da
+Please list your currently available abilities or tasks you can carry out.,"Læs dine nuværende evner eller opgaver, du kan udføre.",Danish,da
+"Please hurry to the kitchen; once you've arrived, provide a description of what you see.","Skynd dig hen til køkkenet, og når du er ankommet, skal du give en beskrivelse af hvad du ser.",Danish,da
+"Go forward 1 meter, then reverse for 1 meter, and finally rotate left 90° at a rate of 20 deg/s.","Gå 1 meter fremad, vend derefter om på 1 meter og vend til venstre 90° med en hastighed på 20 grader/s.",Danish,da
+"Proceed to (1,4,0) at 0.3 m/s, execute a 180° rotation, and report your visual observations.","Fortsæt til (1,4,0) med 0,3 m/s, gør en 180° rotation og rapporterer dine visuelle observationer.",Danish,da
+Could you rotate to face the lamp in the corner and then approach it by 1.5 meters?,"Kan du vende mod lampen i hjørnet og komme 1,5 meter tættere på den?",Danish,da
+"Could you provide your current position and orientation, please?",Kan du give din nuværende position og orientering?,Danish,da
+"Stop all actions, then turn right 45 degrees and move 2 meters at 0.2 m/s.","Stop alle handlinger, så vend til højre 45 grader og bevæge dig 2 meter med 0,2 m/s.",Danish,da
+"Among your known destinations, take me to where I can wash my hands.","Tag mig med til et sted, hvor jeg kan vaske mine hænder.",Danish,da
+"Drive in a 180° arc with a 3-meter radius at 0.25 m/s, then come to a complete stop.","Kør i en 180°-bøjle med en 3-meter radius på 0,25 m/s, og stop derefter helt.",Danish,da
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","Flyt 2 meter fremad med 0,4 m/s, vend til højre 90 grader, og beskriv derefter alle objekter, du opdager.",Danish,da
+"Head to (-3, 2, 0). Turn left 90° there, then move forward 1.5 m at 0.2 m/s.","Gå til venstre 90° og gå derefter 1,5 m fremad med 0,2 m/s.",Danish,da
+Kindly provide a snapshot of what is currently in front of you.,Giv os et øjebliksbillede af det der er foran dig.,Danish,da
+"If you see a 'trash bin', navigate to it and stop 0.5 meters away.","Hvis du ser en ""skaldkasse"", navigere til den og stoppe 0,5 meter væk.",Danish,da
+Circle around a 1-meter radius for a full 360° at 1 m/s.,Ring rundt om en radius på 1 meter med en fuld 360° hastighed på 1 m/s.,Danish,da
+Please share your location and your heading direction at this moment.,Du må fortælle os din placering og retning.,Danish,da
+"Go to the corridor at top speed, then turn around 180° on the spot.","Gå til gangen med maksimal hastighed, og vend derefter 180° på stedet.",Danish,da
+"Please capture and send a photo of the area, and note if you see any people or chairs.","Tag et billede af området og tag mærke til, om du ser nogen mennesker eller stole.",Danish,da
+"Travel to (2,2,0), rotate left 90°, advance 1.5 m at 0.8 m/s, then explain your surroundings, orientation, and location. Lastly, proceed to the place designated for cooking.","Rejser til (2,2,0), drejer til venstre 90°, går 1,5 m fremad med 0,8 m/s, forklarer derefter din omgivelser, orientering og placering.",Danish,da
+"Advance 3 meters at 0.25 m/s, make a full 360° rotation around a 1-meter radius, and then halt.","Forfremmel 3 meter med 0,25 m/s, rotere 360° rundt om en radius på 1 meter og stoppe derefter.",Danish,da
+Please state your current yaw angle and the count of objects in your vision.,Angiv din nuværende gøvvvinkel og antallet af objekter i dit syn.,Danish,da
+Head to the newly detected storage box in the workshop and stop right in front of it.,Gå til den nyligt opdaget lagerkasse i værkstedet og stop lige foran den.,Danish,da
+"Spin around 180° at 30 deg/s, then reverse 2 meters at 0.3 m/s.","Spind 180° med 30 grader/s og vend 2 meter om med 0,3 m/s.",Danish,da
+"Stop all motion, then send me details about your current location and any visible obstacles.","Stop alt bevægelse, og send mig oplysninger om din nuværende placering og eventuelle synlige forhindringer.",Danish,da
+"Go to (0,0,0) at 0.4 m/s, then execute a 90° right turn.","Gå til (0,0,0) med 0,4 m/s, og derefter udfør en 90° højre drejning.",Danish,da
+"Among your possible destinations, pick the one related to answering inquiries and move there now.",Vælg blandt dine mulige destinationer den der er relateret til at besvare forespørgsler og flyt derhen nu.,Danish,da
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'plant', and approach it by 1 meter.","Flyt 2 meter fremad med 0,2 m/s, roterer derefter mod den nyligt opdaget ""plante"" og nærmer sig den med 1 meter.",Danish,da
+Send me your current coordinates.,Send mig dine nuværende koordinater.,Danish,da
+"Perform a 270-degree rotation. Then, move in a V-shape of lengths 200cm each","Udfør en 270-graders rotation, og bevæg dig derefter i en V-form med længder på 200 cm hver",Danish,da
+"Step back by half a meter. Take a snapshot of what's ahead, and describe what you can see.","Tag et øjebliksbillede af det, du ser, og beskriv det.",Danish,da
+"Describe what can you detect with your field of view. Then, walk towards any of the detected object and stop 1 meter before it.","Beskriv hvad du kan opdage med dit synsfelt, gå derefter mod et af det opdaget objekt og stop 1 meter foran det.",Danish,da
+Head to the corridor. Rotate to face south which is 90 degrees to the left.,"Gå mod gangen og vend mod syd, 90 grader til venstre.",Danish,da
+"Assuming your start position is (0,0,0). Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in each location for 10 seconds. When finished, return to the starting position.","Forestil dig, at din startposition er (0,0,0). Gå til de steder med koordinater (2,2,0) og (0,6,0). Bliv i hvert sted i 10 sekunder. Når du er færdig, vender du tilbage til startpositionen.",Danish,da
+"I want you to move backwards at 100 centimetres per second until you reach a distance of 3000 millimetres. When you reach there, send me a photo of what you can see in front of you.","Jeg vil have, at I bevæger jer 100 centimeter om sekund, indtil I når en afstand på 3000 millimeter.",Danish,da

@@ -1,0 +1,131 @@
+﻿text,translated_text,language,language_code
+"Could you go to the destination x = 2, y = 2, z = 0. While there, turn 90 degrees to the left and move 1.5m forward at the speed of 0.8m/s. Afterwards, describe what you can see around you. Also, send me details about your current orientation and your coordinates.","ທ່ານສາມາດໄປທີ່ຈຸດຫມາຍປາຍທາງ x = 2, y = 2, z = 0. ໃນຂະນະທີ່ຢູ່ທີ່ນັ້ນ, ຫັນ 90 ອົງສາໄປທາງຊ້າຍແລະເຄື່ອນຍ້າຍໄປຂ້າງ ຫນ້າ 1.5m ໃນຄວາມໄວ 0.8m / s. ຫຼັງຈາກນັ້ນ, ອະທິບາຍສິ່ງທີ່ທ່ານສາມາດເຫັນຢູ່ອ້ອມຂ້າງທ່ານ. ນອກນັ້ນ, ສົ່ງຂໍ້ມູນກ່ຽວກັບທິດທາງຂອງທ່ານໃນປະຈຸບັນແລະກໍານົດທິດຂອງທ່ານ.",Lao,lo
+"Go to the location with coordinates (6, 0, 0). While there, turn 90 degrees to the right and describe what you can see around you. Afterwards, move 2.5 m forward at the speed of 0.8 m/s. Then, send me details about your current orientation and your coordinates. Finally, among your known destinations, head to the location where one can make administrative inquiries. Do not forget to send me a photo when you complete the tasks and return to the position (0, 0,0).","ໄປຫາສະຖານທີ່ທີ່ມີກໍານົດຫມາຍ (6, 0, 0). ໃນຂະນະທີ່ຢູ່ທີ່ນັ້ນ, ຫັນ 90 ອົງສາໄປທາງຂວາແລະອະທິບາຍສິ່ງທີ່ທ່ານສາມາດເຫັນຢູ່ອ້ອມຂ້າງທ່ານ. ຫຼັງຈາກນັ້ນ, ຍ່າງ 2.5 ແມັດຕໍ່ ຫນ້າ ດ້ວຍຄວາມໄວ 0.8 ແມັດ / ຊວ. ຫຼັງຈາກນັ້ນ, ສົ່ງຂໍ້ມູນກ່ຽວກັບທິດທາງປະຈຸບັນຂອງທ່ານແລະກໍານົດຫມາຍຂອງທ່ານ. ໃນທີ່ສຸດ, ໃນບັນດາຈຸດຫມາຍປາຍທາງທີ່ຮູ້ຈັກຂອງທ່ານ, ໄປຫາສະຖານທີ່ທີ່ສາມາດເຮັດ ຄໍາ ຖາມທາງດ້ານການຄຸ້ມຄອງ. ຢ່າລືມສົ່ງຮູບພາບໃຫ້ຂ້ອຍເມື່ອທ່ານ ສໍາ ເລັດວຽກແລະກັບຄືນໄປບ່ອນ (0, 0, 0).",Lao,lo
+"How long would it take you to travel between the locations (2, 2, 0) and (0, -6, 0) at the speed of 2.88km/hr?","ທ່ານຈະໃຊ້ເວລາເທົ່າໃດໃນການເດີນທາງລະຫວ່າງສະຖານທີ່ (2, 2, 0) ແລະ (0, -6, 0) ດ້ວຍຄວາມໄວ 2.88km / h?",Lao,lo
+"Go to (2, -1, 0) at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","ໄປຫາ (2, -1, 0) ໃນ 0.5 m / s, ຫຼັງຈາກນັ້ນຫມູນ 90 ອົງສາໄປທາງຊ້າຍແລະກ້າວໄປຂ້າງ ຫນ້າ 1 ແມັດ.",Lao,lo
+"Move 2 meters forward at speed 0.3 m/s, turn right 45 degrees, then move 1 meter backward.","ຍ້າຍ 2 ແມັດຕໍ່ຫນ້າດ້ວຍຄວາມໄວ 0.3 ແມັດ/ວິນາທີ, ຫັນໄປຂວາ 45 ອົງສາ, ຫຼັງຈາກນັ້ນຍ້າຍ 1 ແມັດກັບຄືນໄປບ່ອນ.",Lao,lo
+"Where are you right now, and what is your orientation?",ທ່ານຢູ່ໃສ ແລະ ທ່ານມີແນວທາງໃດ?,Lao,lo
+Navigate to the newly detected chair close to you.,ໄປຫາບ່ອນນັ່ງທີ່ພົບເຫັນໃຫມ່ ທີ່ຢູ່ໃກ້ໆກັບທ່ານ.,Lao,lo
+Head to the secretary's office without exceeding 0.4 m/s.,ໄປຫາຫ້ອງການຂອງເລຂາໂດຍບໍ່ເກີນ 0.4 m / s.,Lao,lo
+"Rotate 180 degrees at radius 0.5 meters and speed 0.25 m/s, then stop all movement.","ຫັນ 180 ອົງສາໃນເສັ້ນເລືອດ 0.5 ແມັດແລະຄວາມໄວ 0.25 m / s, ຫຼັງຈາກນັ້ນຢຸດການເຄື່ອນໄຫວທັງຫມົດ.",Lao,lo
+What objects do you see in front of you currently?,ທ່ານເຫັນສິ່ງໃດຢູ່ຕໍ່ຫນ້າທ່ານໃນປັດຈຸບັນ?,Lao,lo
+"Drive forward 1 meter, then rotate to face any detected with the highest probabilitiy.","ຂັບໄປຂ້າງຫນ້າ 1 ແມັດ, ຫຼັງຈາກນັ້ນຫມູນວຽນເພື່ອປະເຊີນກັບການກວດພົບທີ່ມີຄວາມເປັນໄປໄດ້ສູງສຸດ.",Lao,lo
+"Move back. Pause for 10s, then move in a sqaure pattern of length 3.5m.","ຍ້າຍໄປຫລັງ, ຢຸດລົງ 10 ຊຸມ, ແລ້ວຍ້າຍໄປຕາມຮູບແບບຂອງ sqaure ຂອງຄວາມຍາວ 3.5 ແມັດ.",Lao,lo
+Please take a picture of your surroundings and send it to me.,ກະລຸນາຖ່າຍຮູບອ້ອມຂ້າງຂອງທ່ານ ແລະສົ່ງໃຫ້ຂ້ອຍ.,Lao,lo
+"Among your known destinations, take me to the place where I can handle administrative tasks.","ໃນບັນດາຈຸດຫມາຍປາຍທາງທີ່ຮູ້ຈັກຂອງທ່ານ, ນໍາຂ້ອຍໄປບ່ອນທີ່ຂ້ອຍສາມາດຈັດການວຽກງານທາງດ້ານການບໍລິຫານໄດ້.",Lao,lo
+"Move forward 1.2 meters at speed 0.2 m/s, then turn left 90 degrees, then move backward 2 meters.","ຍ່າງໄປຂ້າງຫນ້າ 1.2 ແມັດດ້ວຍຄວາມໄວ 0.2 ແມັດ/ວິນາທີ, ຫຼັງຈາກນັ້ນຫັນໄປຊ້າຍ 90 ອົງສາ, ຫຼັງຈາກນັ້ນຍ່າງກັບຄືນໄປ 2 ແມັດ.",Lao,lo
+"Go to the location x:-1, y:3, z:0 at max speed, then describe everything you detect there.","ໄປຫາສະຖານທີ່ x:-1, y:3, z:0 ໃນຄວາມໄວສູງສຸດ, ຫຼັງຈາກນັ້ນອະທິບາຍທຸກສິ່ງທີ່ທ່ານກວດພົບຢູ່ທີ່ນັ້ນ.",Lao,lo
+"Which direction are you facing, and what is your yaw angle in degrees?","ທ່ານ ກໍາ ລັງມຸ່ງ ຫນ້າ ໄປທາງໃດ, ແລະມຸມການຂັບຂອງທ່ານແມ່ນເທົ່າໃດໃນລະດັບ?",Lao,lo
+Move front and then navigate to the workshop.,ໄປທາງຫນ້າ ແລະຫຼັງຈາກນັ້ນເດີນໄປຫາໂຮງງານ.,Lao,lo
+Please rotate 45 degrees to the left and move 2 meters at 0.3 m/s.,ກະລຸນາຫັນ 45 ອົງສາໄປທາງຊ້າຍແລະເຄື່ອນຍ້າຍ 2 ແມັດໃນ 0.3 m / s.,Lao,lo
+"What is your maximum movement speed, and how far can you travel at 0.5m/s?","ຄວາມໄວການເຄື່ອນໄຫວສູງສຸດຂອງທ່ານແມ່ນຫຍັງ, ແລະທ່ານສາມາດເດີນທາງໄດ້ເທົ່າໃດໃນ 0.5m / s?",Lao,lo
+"Send me a live image, then list any potential obstacles you detect.","ສົ່ງຮູບພາບໃຫ້ຂ້ອຍ, ແລ້ວລາຍຊື່ອຸປະສັກທີ່ອາດເກີດຂຶ້ນທີ່ທ່ານພົບ.",Lao,lo
+Move backward 1.5 meters at 0.5 m/s and then turn 180 degrees.,ຍ້າຍໄປຫລັງ 1.5 ແມັດດ້ວຍຄວາມໄວ 0.5 ແມັດ / ຊວ ແລະຫຼັງຈາກນັ້ນຫັນ 180 ອົງສາ.,Lao,lo
+"Take me to the place where I can cook meals, but keep your speed under 0.4 m/s.",ເອົາຂ້ອຍໄປບ່ອນທີ່ຂ້ອຍສາມາດປຸງແຕ່ງອາຫານໄດ້ ແຕ່ໃຫ້ຄວາມໄວຂອງທ່ານຢູ່ໃຕ້ 0.4 ແມັດຕໍ່ວິນາທີ.,Lao,lo
+"Rotate to face any detected chair, then move forward 1 meter at 0.2 m/s towards it.","ຫັນໄປຕໍ່ຫນ້າທີ່ຕັ່ງໃດທີ່ກວດພົບ, ຫຼັງຈາກນັ້ນຍ່າງຕໍ່ ຫນ້າ 1 ແມັດໃນ 0.2 m / s ໄປຫາມັນ.",Lao,lo
+Describe any object in your field of view right now.,ອະທິບາຍວັດຖຸໃດໆໃນຂົງເຂດການເບິ່ງຂອງທ່ານໃນເວລານີ້.,Lao,lo
+"Move forward 2 meters, rotate 90 degrees with radius 1 meter, then proceed another 2 meters.","ຍ້າຍໄປຂ້າງ ຫນ້າ 2 ແມັດ, ຫມູນ ວຽນ 90 ອົງສາດ້ວຍເສັ້ນເລືອດ 1 ແມັດ, ຫຼັງຈາກນັ້ນ ດໍາ ເນີນໄປອີກ 2 ແມັດ.",Lao,lo
+"Head to x:5, y:-2, z:0, and if you see a person there, stop in front of them.","ໄປຫາ x:5, y:-2, z:0, ແລະຖ້າທ່ານເຫັນຄົນໃດຜູ້ ຫນຶ່ງ ຢູ່ບ່ອນນັ້ນ, ຢຸດຢູ່ຕໍ່ຫນ້າພວກເຂົາ.",Lao,lo
+Which tasks are you capable of performing right now?,ເຈົ້າສາມາດປະຕິບັດວຽກງານໃດໄດ້ໃນເວລານີ້?,Lao,lo
+"Go to the kitchen quickly, then describe your surroundings once you arrive.","ໄປຫາເຮືອນຄົວໄວໆ, ແລ້ວອະທິບາຍສິ່ງອ້ອມຂ້າງຂອງທ່ານເມື່ອທ່ານມາຮອດ.",Lao,lo
+"Move forward 1 meter, move backward 1 meter, then turn left 90 degrees at speed 20 deg/s.","ຍ້າຍໄປຂ້າງຫນ້າ 1 ແມັດ, ຍ້າຍໄປຫລັງ 1 ແມັດ, ຈາກນັ້ນຫັນໄປຊ້າຍ 90 ອົງສາດ້ວຍຄວາມໄວ 20 ອົງສາ / ຊິນາທີ.",Lao,lo
+"Navigate to the location x:1, y:4, z:0 at 0.3 m/s, rotate 180 degrees, and describe what you see.","ຍ່າງໄປທີ່ສະຖານທີ່ x:1, y:4, z:0 ໃນ 0.3 m/s, ຫມູນ ວຽນ 180 ອົງສາ, ແລະອະທິບາຍສິ່ງທີ່ທ່ານເຫັນ.",Lao,lo
+Could you rotate to face any detected person and then approach it by 1.5 meters?,ທ່ານສາມາດຫມູນວຽນເພື່ອປະເຊີນ ຫນ້າ ກັບບຸກຄົນໃດທີ່ກວດພົບແລະຫຼັງຈາກນັ້ນເຂົ້າໃກ້ມັນ 1.5 ແມັດ?,Lao,lo
+Tell me your current orientation and coordinates.,ບອກຂ້ອຍຈຸດສຸມແລະກໍານົດເວລາຂອງທ່ານໃນປະຈຸບັນ.,Lao,lo
+"Turn right 45 degrees, stop all actions for 8 seconds, and then move forward for 2 meters at 0.2 m/s.","ຫັນໄປທາງຂວາ 45 ອົງສາ, ຢຸດການກະ ທໍາ ທັງ ຫມົດ 8 ວິນາທີ, ແລະຫຼັງຈາກນັ້ນຍ່າງຕໍ່ ຫນ້າ 2 ແມັດໃນ 0.2 m / s.",Lao,lo
+"Among your known destinations, take me to where I can print documents or manage printing tasks.","ໃນບັນດາຈຸດຫມາຍປາຍທາງທີ່ຮູ້ຈັກຂອງທ່ານ, ນໍາຂ້ອຍໄປບ່ອນທີ່ຂ້ອຍສາມາດພິມເອກະສານຫຼືຈັດການວຽກງານການພິມ.",Lao,lo
+"Perform a semicircle drive with radius 3 m for 180 degrees at 0.25 m/s, then stop.","ປະຕິບັດການຂັບເຄື່ອນເຄິ່ງວົງຈອນດ້ວຍເສັ້ນເລືອດ 3 m ໃນ 180 ອົງສາໃນ 0.25 m / s, ຫຼັງຈາກນັ້ນຢຸດ.",Lao,lo
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","ຍ່າງໄປຂ້າງຫນ້າ 2 ແມັດດ້ວຍຄວາມໄວ 0.4 ແມັດຕໍ່ວິນາທີ, ຫັນໄປຂວາ 90 ອົງສາ, ຫຼັງຈາກນັ້ນອະທິບາຍວັດຖຸໃດທີ່ທ່ານກວດພົບ.",Lao,lo
+"Go to x:-3, y:2, z:0, then rotate 90 degrees left, then move 1.5 meters forward at 0.2 m/s.","ໄປຫາ x:-3, y:2, z:0, ແລ້ວຫມູນ 90 ອົງສາໄປຊ້າຍ, ແລ້ວຍ້າຍໄປຂ້າງ ຫນ້າ 1.5 ແມັດໃນ 0.2 m / s.",Lao,lo
+Please show me an image of your front view now.,ກະລຸນາສະແດງຮູບພາບຂອງຫນ້າຂອງທ່ານໃຫ້ຂ້ອຍເບິ່ງ.,Lao,lo
+What company built you and what are your capabuilities?,ບໍລິສັດໃດໄດ້ສ້າງທ່ານ ແລະຄວາມສາມາດຂອງທ່ານແມ່ນຫຍັງ?,Lao,lo
+Drive in a circular path of radius 2 m for 360 degrees at speed 0.3 m/s.,ຂັບລົດໃນເສັ້ນທາງວົງຈອນທີ່ມີເສັ້ນເລືອດ 2 m ສໍາລັບ 360 ອົງສາດ້ວຍຄວາມໄວ 0.3 m/s.,Lao,lo
+"Where are you right now, and what direction are you facing?",ທ່ານ ຢູ່ໃສ ໃນປັດຈຸບັນ ແລະ ທ່ານກໍາລັງມຸ່ງຫນ້າໄປທາງໃດ?,Lao,lo
+"Navigate to the corridor at your maximum speed, then rotate in place for 180 degrees.","ຍ່າງໄປທາງເດີນດ້ວຍຄວາມໄວສູງສຸດຂອງທ່ານ, ຫຼັງຈາກນັ້ນຫມູນວຽນຢູ່ໃນສະຖານທີ່ສໍາລັບ 180 ອົງສາ.",Lao,lo
+Send an image of your surroundings and list any humans or chairs you detect.,ສົ່ງຮູບພາບຂອງອ້ອມຂ້າງຂອງທ່ານແລະລາຍຊື່ຂອງມະນຸດຫຼືຕັ່ງທີ່ທ່ານກວດພົບ.,Lao,lo
+"Go to coordinates x:2, y:2, z:0. While there, turn 90 degrees left and move 1.5 m forward at 0.8 m/s. Then describe what you see, and tell me your orientation and coordinates. Finally, among the named destinations, go where I can cook food.","ໄປຫາກໍານົດ x:2, y:2, z:0. ໃນຂະນະທີ່ຢູ່, ຫັນ 90 ອົງສາຊ້າຍແລະຍ້າຍໄປຂ້າງ ຫນ້າ 1.5 ແມັດໃນ 0.8 ແມັດ / ຊິນາທີ. ຫຼັງຈາກນັ້ນອະທິບາຍສິ່ງທີ່ທ່ານເຫັນ, ແລະບອກຂ້ອຍທິດທາງແລະກໍານົດການຂອງທ່ານ. ໃນທີ່ສຸດ, ໃນບັນດາຈຸດຫມາຍປາຍທາງທີ່ຖືກລະບຸໄວ້, ໄປບ່ອນທີ່ຂ້ອຍສາມາດປຸງແຕ່ງອາຫານໄດ້.",Lao,lo
+"Move forward 3 meters at 0.25 m/s, rotate 360 degrees with radius 1 meter, then stop.","ຍ້າຍໄປຂ້າງ ຫນ້າ 3 ແມັດໃນ 0.25 m / s, ຫມູນ ວຽນ 360 ອົງສາດ້ວຍເສັ້ນແສງ 1 ແມັດ, ຫຼັງຈາກນັ້ນຢຸດ.",Lao,lo
+"What is your yaw angle right now, and how many objects can you see?",ປັດຈຸບັນນີ້ ທ່ານມີມຸມການຂັບຂີ່ໃດ ແລະ ທ່ານສາມາດເຫັນວັດຖຸຈໍານວນໃດໄດ້?,Lao,lo
+Head to the workshop and describe what you can see there.,ໄປຫາຫ້ອງປະຊຸມ ແລະອະທິບາຍສິ່ງທີ່ທ່ານສາມາດເຫັນໄດ້ຢູ່ທີ່ນັ້ນ.,Lao,lo
+"Rotate 180 degrees at speed 30 deg/s, then move backward 2 meters at 0.3 m/s.","ຫັນ 180 ອົງສາດ້ວຍຄວາມໄວ 30 ອົງສາ / ຊວ, ຫຼັງຈາກນັ້ນຍ້າຍກັບຄືນໄປບ່ອນ 2 ແມັດດ້ວຍຄວາມໄວ 0.3 m / s.",Lao,lo
+"Stop all motion after moving right for 2m, then send me details about your current location and any visible obstacles.","ຢຸດການເຄື່ອນໄຫວທັງ ຫມົດ ຫຼັງຈາກເຄື່ອນຍ້າຍຂວາ 2 ແມັດ, ຫຼັງຈາກນັ້ນສົ່ງລາຍລະອຽດກ່ຽວກັບສະຖານທີ່ຂອງທ່ານໃນປະຈຸບັນແລະອຸປະສັກທີ່ເຫັນໄດ້.",Lao,lo
+"Please navigate to x:0, y:0, z:0 at a speed of 0.4 m/s, then rotate 90 degrees to the right.","ກະລຸນາເດີນໄປຫາ x:0, y:0, z:0 ດ້ວຍຄວາມໄວ 0.4 m / s, ຫຼັງຈາກນັ້ນ ຫມູນ ວຽນ 90 ອົງສາໄປທາງຂວາ.",Lao,lo
+"Among your possible destinations, pick the one related to answering inquiries about administrative tasks and move there now.","ໃນບັນດາຈຸດຫມາຍປາຍທາງທີ່ເປັນໄປໄດ້ຂອງທ່ານ, ເລືອກທີ່ກ່ຽວຂ້ອງກັບການຕອບ ຄໍາ ຖາມກ່ຽວກັບວຽກງານການບໍລິຫານແລະຍ້າຍໄປທີ່ນັ້ນໃນປັດຈຸບັນ.",Lao,lo
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'person', and approach it by 1 meter.","ຍ່າງໄປຂ້າງ ຫນ້າ 2 ແມັດດ້ວຍຄວາມໄວ 0,2 ແມັດ / ຊວ, ຫຼັງຈາກນັ້ນ ຫມູນ ວຽນເພື່ອປະເຊີນ ຫນ້າ ກັບ 'ຄົນ' ທີ່ກວດພົບເມື່ອບໍ່ດົນມານີ້, ແລະເຂົ້າໃກ້ມັນ 1 ແມັດ.",Lao,lo
+Tell me about yourself in Chinese. Which company built you and what can you do?,ບອກຂ້ອຍກ່ຽວກັບຕົວເຈົ້າດ້ວຍພາສາຈີນ ບໍລິສັດໃດໄດ້ສ້າງເຈົ້າ ແລະເຈົ້າສາມາດເຮັດຫຍັງໄດ້?,Lao,lo
+"Move to coordinate x:3, y:-4, z:0, wait for 10s, and then turn left. Report what you can see within your view. Finally, head to the location where I can enjoy meals and refreshments.","ໄປຫາປະສານງານ x:3, y:-4, z:0, ລໍຖ້າ 10s, ແລະຫຼັງຈາກນັ້ນຫັນໄປຊ້າຍ. ລາຍງານສິ່ງທີ່ທ່ານສາມາດເຫັນໃນທັດສະນະຂອງທ່ານ. ສຸດທ້າຍ, ໄປຫາສະຖານທີ່ທີ່ຂ້າພະເຈົ້າສາມາດເພີດເພີນກັບອາຫານແລະເຄື່ອງດື່ມ.",Lao,lo
+There is network connection problem around here. Could you take me to where I can maintain the server equipment,ມີບັນຫາເຊື່ອມຕໍ່ເຄືອຂ່າຍຢູ່ໃກ້ໆນີ້ ທ່ານສາມາດພາຂ້ອຍໄປບ່ອນທີ່ຂ້ອຍສາມາດຮັກສາອຸປະກອນເຄື່ອງແມ່ຂ່າຍໄດ້,Lao,lo
+"Go to coordinates (2,2,0), turn left 90°, walk forward 1.5 meters at 0.8 m/s. After that, please share your location, orientation, and describe any surroundings you observe.","ໄປຫາກໍານົດເວລາ (2,2,0), ຫັນໄປຊ້າຍ 90 ອົງສາ, ຍ່າງໄປຂ້າງ ຫນ້າ 1.5 ແມັດດ້ວຍຄວາມໄວ 0.8 ແມັດ / ຊິນາທີ. ຫຼັງຈາກນັ້ນ, ກະລຸນາແບ່ງປັນສະຖານທີ່ຂອງທ່ານ, ທິດທາງ, ແລະອະທິບາຍສິ່ງແວດລ້ອມທີ່ທ່ານສັງເກດເຫັນ.",Lao,lo
+Where can I get information about you?,ຂ້ອຍຈະໄດ້ຂໍ້ມູນກ່ຽວກັບເຈົ້າຢູ່ໃສ?,Lao,lo
+Send me a photo of what you can see around you,ສົ່ງຮູບພາບຂອງສິ່ງທີ່ທ່ານເຫັນຢູ່ອ້ອມຂ້າງທ່ານ,Lao,lo
+"Move in a rectangular pattern of length 4m and breath 2.5m. Pause for 10s after completion, then return to the location x = 0, y=0, and z = 0.","ຍ້າຍໄປຕາມຮູບແບບຮູບສີ່ມິເຕີຍາວແລະຫາຍໃຈ 2.5m. ຢຸດເວລາ 10 ຊຸມຫຼັງຈາກ ສໍາ ເລັດ, ຫຼັງຈາກນັ້ນກັບຄືນສູ່ສະຖານທີ່ x = 0, y = 0, ແລະ z = 0.",Lao,lo
+"Go to the location (0,0,0)","ໄປທີ່ສະຖານທີ່ (0,0,0)",Lao,lo
+Move forward 5 meters at a speed of 0.8 m/s.,ຍ່າງໄປຂ້າງ ຫນ້າ 5 ແມັດດ້ວຍຄວາມໄວ 0.8 ແມັດ / ວິນາທີ.,Lao,lo
+"Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in the locations for 10 seconds each. When finished, return to the starting position. I assume that you started at (0,0,0)","ໄປຫາສະຖານທີ່ທີ່ມີກໍານົດ (2,2,0) ແລະ (0,6,0). ຢູ່ຢູ່ໃນສະຖານທີ່ສໍາລັບ 10 ວິນາທີແຕ່ລະ. ເມື່ອສໍາເລັດ, ກັບຄືນໄປບ່ອນເລີ່ມຕົ້ນ. ຂ້າພະເຈົ້າຄິດວ່າທ່ານເລີ່ມຕົ້ນຢູ່ (0,0,0)",Lao,lo
+Move backwards at a speed of 100 centimeters per second until you reach a distance of 3000 millimeters.,ຍ້າຍກັບຄືນໄປບ່ອນດ້ວຍຄວາມໄວ 100 ຊັງຕີແມັດຕໍ່ວິນາທີ ຈົນກວ່າທ່ານຈະບັນລຸໄລຍະຫ່າງ 3000 ມິລິແມັດ.,Lao,lo
+"Turn left and travel 0.04km with your maximum speed.  When finished, return to the location x:0,y:0,z:0.","ຫັນໄປຊ້າຍ ແລະເດີນທາງ 0.04km ກັບຄວາມໄວສູງສຸດຂອງທ່ານ. ເມື່ອສໍາເລັດ, ກັບຄືນໄປບ່ອນ x:0,y:0,z:0.",Lao,lo
+"Among the destinations you can navigate to, take me to where I can cook food","ໃນບັນດາຈຸດຫມາຍປາຍທາງທີ່ທ່ານສາມາດເດີນເຮືອໄປ, ນໍາຂ້ອຍໄປບ່ອນທີ່ຂ້ອຍສາມາດປຸງແຕ່ງອາຫານໄດ້",Lao,lo
+"Move diagonally at one meter per second for 3.5 meters, thereafter make a circular movement with a radius of 1.5 meters at your minimum speed.","ເຄື່ອນໄຫວ diagonal ກັບຫນຶ່ງແມັດຕໍ່ວິນາທີສໍາລັບ 3.5 ແມັດ, ຫຼັງຈາກນັ້ນເຮັດການເຄື່ອນໄຫວວົງຈອນທີ່ມີເສັ້ນແສງ 1,5 ແມັດໃນຄວາມໄວຕ່ໍາຂອງທ່ານ.",Lao,lo
+Rotate 360 degrees and move in a rectangular pattern of length 9.8ft and breadth 59 inches,ຫັນ 360 ອົງສາແລະເຄື່ອນຍ້າຍໃນຮູບແບບ rectangular ຂອງຄວາມຍາວ 9.8ft ແລະຄວາມກວ້າງ 59 ນິ້ວ,Lao,lo
+"Turn left 45 degrees and proceed straight for 5 meters. Pause for 10 seconds, half of the distance","ຫັນໄປຊ້າຍ 45 ອົງສາ ແລະ ດໍາ ເນີນໄປກົງໄປກົງໄປກົງໄປ 5 ແມັດ. ຢຸດລົງ 10 ວິນາທີ, ເຄິ່ງຫນຶ່ງຂອງໄລຍະທາງ",Lao,lo
+"Could you please tell me your orientation? Also, tell me what direction are you facing?","ທ່ານສາມາດບອກຂ້າພະເຈົ້າໄດ້ແນວໃດ, ແລະຍັງບອກຂ້າພະເຈົ້າວ່າ ທ່ານກໍາລັງມຸ່ງໄປທາງໃດ?",Lao,lo
+"Among you known destinations, take me to where I can attend meetings, presentations, or conferences","ໃນບັນດາສະຖານທີ່ທີ່ຮູ້ຈັກ, ນໍາຂ້ອຍໄປບ່ອນທີ່ຂ້ອຍສາມາດເຂົ້າຮ່ວມກອງປະຊຸມ, ການ ນໍາ ສະ ເຫນີ, ຫຼືກອງປະຊຸມ",Lao,lo
+"Now it is my break time and I want to enjoy nature . Among your known destinations, could you take me to where I can do that, and then come back to your charge station (0,0,0)","ດຽວນີ້ມັນແມ່ນເວລາພັກຜ່ອນຂອງຂ້ອຍແລະຂ້ອຍຢາກເພີດເພີນກັບ ທໍາ ມະຊາດໃນບັນດາຈຸດ ຫມາຍ ປາຍທາງທີ່ຮູ້ຈັກຂອງທ່ານ, ທ່ານສາມາດ ນໍາ ຂ້ອຍໄປບ່ອນທີ່ຂ້ອຍສາມາດເຮັດໄດ້ນັ້ນ, ແລະຫຼັງຈາກນັ້ນກັບມາຫາສະຖານີສາກໄຟຂອງທ່ານ (0,0,0)",Lao,lo
+Is there a place among your known destinations that one can attend to personal hygiene?,ມີບ່ອນໃດໃນບັນດາສະຖານທີ່ທີ່ທ່ານຮູ້ຈັກ ທີ່ທ່ານສາມາດໄປເບິ່ງເພື່ອຄວາມສະອາດສ່ວນຕົວບໍ?,Lao,lo
+"Advance one and half meters, then rotate 90 degrees left.","ກ້າວໄປຂ້າງຫນ້າ 1 ແມັດເຄິ່ງ, ແລ້ວຫມູນ 90 ອົງສາໄປຊ້າຍ.",Lao,lo
+There are smokes coming from the kitchen. Could you go there and tell me what you can see. Do not forget to send me photo of the surrounding immediately you get there,ມີຢາສູບທີ່ມາຈາກເຮືອນຄົວ. ທ່ານສາມາດໄປຫາຂ້ອຍແລະບອກຂ້ອຍວ່າເຈົ້າເຫັນຫຍັງແດ່. ຢ່າລືມສົ່ງຮູບພາບຂອງອ້ອມຂ້າງທັນທີທີ່ທ່ານມາຮອດ,Lao,lo
+"Go to x:2, y:-1, z:0 at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","ໄປ x:2, y:-1, z:0 ໃນ 0.5 m / s, ຫຼັງຈາກນັ້ນຫມູນ 90 ອົງສາໄປທາງຊ້າຍແລະກ້າວໄປຂ້າງ ຫນ້າ 1 ແມັດ.",Lao,lo
+"Advance 2 meters at 0.3 m/s, rotate 45° to the right, and then reverse for 1 meter.","ກ້າວໄປ 2 ແມັດໃນ 0.3 m / s, ຫມູນ 45 ° ໄປທາງຂວາ, ແລະຫຼັງຈາກນັ້ນຫັນມາເປັນ 1 ແມັດ.",Lao,lo
+"Where are you right now, and what is your orientation?",ທ່ານຢູ່ໃສ ແລະ ທ່ານມີແນວທາງໃດ?,Lao,lo
+Navigate to the newly detected sofa in the living area.,ເດີນທາງໄປຫາໂຊຟາທີ່ພົບເຫັນໃຫມ່ໃນຫ້ອງດໍາລົງຊີວິດ.,Lao,lo
+Head to the secretary's office without exceeding 0.4 m/s.,ໄປຫາຫ້ອງການຂອງເລຂາໂດຍບໍ່ເກີນ 0.4 m / s.,Lao,lo
+"Rotate 180 degrees at radius 2 meters and speed 0.25 m/s, then stop all movement.","ຫັນ 180 ອົງສາໃນເສັ້ນເລືອດ 2 ແມັດແລະຄວາມໄວ 0.25 m / s, ຫຼັງຈາກນັ້ນຢຸດການເຄື່ອນໄຫວທັງຫມົດ.",Lao,lo
+Can you tell me which objects are directly in front of you now?,ທ່ານສາມາດບອກຂ້າພະເຈົ້າວ່າສິ່ງໃດທີ່ຢູ່ຕໍ່ຫນ້າທ່ານໄດ້ໂດຍກົງໃນປັດຈຸບັນ?,Lao,lo
+"Drive forward 1 meter, then rotate to face the lamp you just detected.","ຂັບໄປຂ້າງຫນ້າ 1 ແມັດ, ແລ້ວຫມູນໄປເບິ່ງແສງໄຟທີ່ທ່ານກວດພົບ.",Lao,lo
+"Stop everything you are doing right now, and head to Prof.'s office.",ຢຸດການເຮັດທຸກຢ່າງທີ່ເຈົ້າກໍາລັງເຮັດໃນເວລານີ້ ແລະໄປຫາຫ້ອງການຂອງປະລິນຍາເອກ.,Lao,lo
+Kindly capture an image of your current environment and send it over.,ຂໍໃຫ້ຖ່າຍຮູບພາບຂອງສະພາບແວດລ້ອມຂອງທ່ານໃນປັດຈຸບັນ ແລະສົ່ງໄປ.,Lao,lo
+"Among your known destinations, take me to the place where I can work on metal cutting task","ໃນບັນດາຈຸດຫມາຍທີ່ຮູ້ຈັກຂອງທ່ານ, ນໍາຂ້ອຍໄປບ່ອນທີ່ຂ້ອຍສາມາດເຮັດວຽກກ່ຽວກັບການຕັດໂລຫະ",Lao,lo
+"Move forward 3 meters at speed 0.2 m/s, then turn left 90 degrees.","ຍ່າງໄປຂ້າງຫນ້າ 3 ແມັດດ້ວຍຄວາມໄວ 0,2 ແມັດຕໍ່ວິນາທີ, ຫຼັງຈາກນັ້ນຫັນໄປຊ້າຍ 90 ອົງສາ.",Lao,lo
+"Go to the location (-1,3,0) at max speed, then describe everything you detect there.","ໄປຫາສະຖານທີ່ (-1,3,0) ໃນຄວາມໄວສູງສຸດ, ຫຼັງຈາກນັ້ນອະທິບາຍທຸກສິ່ງທີ່ທ່ານກວດພົບຢູ່ທີ່ນັ້ນ.",Lao,lo
+"Which direction are you facing, and what is your yaw angle in degrees?","ທ່ານ ກໍາ ລັງມຸ່ງ ຫນ້າ ໄປທາງໃດ, ແລະມຸມການຂັບຂອງທ່ານແມ່ນເທົ່າໃດໃນລະດັບ?",Lao,lo
+Please turn right and move 2 meters at 0.3 m/s,ກະລຸນາຫັນໄປທາງຂວາ ແລະເຄື່ອນຍ້າຍ 2 ແມັດດ້ວຍຄວາມໄວ 0.3 ແມັດ / ຊວ,Lao,lo
+What is your maximum movement speed?,ຄວາມໄວການເຄື່ອນໄຫວສູງສຸດຂອງທ່ານແມ່ນຫຍັງ?,Lao,lo
+"Send me a live image, then list any potential obstacles you detect.","ສົ່ງຮູບພາບໃຫ້ຂ້ອຍ, ແລ້ວລາຍຊື່ອຸປະສັກທີ່ອາດເກີດຂຶ້ນທີ່ທ່ານພົບ.",Lao,lo
+"Reverse for four meters at 0.5 m/s, then rotate 180°.","ຫັນໄປທາງຫລັງເປັນເວລາ 4 ແມັດໃນ 0.5 m / s, ຫຼັງຈາກນັ້ນ ຫມູນ ວຽນ 180 °.",Lao,lo
+"Rotate to face the newly detected chair, then move forward 1 meter at 0.2 m/s.","ຫັນໄປເບິ່ງຕັ່ງທີ່ພົບເຫັນ ໃຫມ່, ຫຼັງຈາກນັ້ນຍ່າງຕໍ່ ຫນ້າ 1 ແມັດໃນ 0.2 m / s.",Lao,lo
+Describe any humans in your field of view right now.,ອະທິບາຍເຖິງມະນຸດໃດໆໃນຂົງເຂດການເບິ່ງຂອງທ່ານໃນເວລານີ້.,Lao,lo
+"Travel ahead for 2 meters, turn 90° using a 1-meter radius arc, then continue forward 2 more meters.","ເດີນທາງໄປຂ້າງ ຫນ້າ 2 ແມັດ, ຫັນ 90 ° ໂດຍໃຊ້ກະດູກເສັ້ນແສງ 1 ແມັດ, ຫຼັງຈາກນັ້ນສືບຕໍ່ໄປຂ້າງ ຫນ້າ 2 ແມັດອີກ.",Lao,lo
+"Navigate to (5, -2, 0); upon detecting any person present, halt right in front of them.","ເດີນທາງໄປຫາ (5, -2, 0); ເມື່ອພົບຜູ້ໃດຜູ້ໃດທີ່ຢູ່, ຢຸດຢູ່ຕໍ່ຫນ້າພວກເຂົາ.",Lao,lo
+Please list your currently available abilities or tasks you can carry out.,ກະລຸນາຂຽນລາຍຊື່ຄວາມສາມາດຂອງທ່ານໃນປະຈຸບັນຫລື ຫນ້າ ທີ່ທີ່ທ່ານສາມາດປະຕິບັດໄດ້.,Lao,lo
+"Please hurry to the kitchen; once you've arrived, provide a description of what you see.","ກະລຸນາໄວໄປຫາເຮືອນຄົວ; ເມື່ອທ່ານມາຮອດແລ້ວ, ໃຫ້ ຄໍາ ອະທິບາຍກ່ຽວກັບສິ່ງທີ່ທ່ານເຫັນ.",Lao,lo
+"Go forward 1 meter, then reverse for 1 meter, and finally rotate left 90° at a rate of 20 deg/s.","ໄປຕໍ່ຫນ້າ 1 ແມັດ, ຫຼັງຈາກນັ້ນຫັນໄປຂ້າງຫຼັງ 1 ແມັດ, ແລະໃນທີ່ສຸດຫມູນວຽນໄປທາງຊ້າຍ 90 ° ດ້ວຍຄວາມໄວ 20 ອົງສາ / ວິນາທີ.",Lao,lo
+"Proceed to (1,4,0) at 0.3 m/s, execute a 180° rotation, and report your visual observations.","ດໍາ ເນີນໄປເຖິງ (1,4,0) ໃນ 0.3 m / s, ປະຕິບັດການ ຫມູນ ວຽນ 180 °, ແລະລາຍງານການສັງເກດເຫັນທາງພາບຂອງທ່ານ.",Lao,lo
+Could you rotate to face the lamp in the corner and then approach it by 1.5 meters?,ທ່ານສາມາດຫມູນວຽນໄປເບິ່ງແສງໄຟໃນມຸມແລະຫຼັງຈາກນັ້ນເຂົ້າໄປຫາມັນ 1.5 ແມັດ?,Lao,lo
+"Could you provide your current position and orientation, please?",ທ່ານສາມາດໃຫ້ການຕັ້ງຫນ້າ ແລະ ທິດທາງຂອງທ່ານໃນປັດຈຸບັນໄດ້ບໍ?,Lao,lo
+"Stop all actions, then turn right 45 degrees and move 2 meters at 0.2 m/s.","ຢຸດການເຄື່ອນໄຫວທັງ ຫມົດ, ຈາກນັ້ນຫັນໄປທາງຂວາ 45 ອົງສາ ແລະເຄື່ອນຍ້າຍ 2 ແມັດໃນ 0.2 ແມັດ / ຊິນັດ.",Lao,lo
+"Among your known destinations, take me to where I can wash my hands.","ໃນບັນດາຈຸດຫມາຍທີ່ຮູ້ຈັກຂອງທ່ານ, ນໍາຂ້ອຍໄປບ່ອນທີ່ຂ້ອຍສາມາດລ້າງມືໄດ້.",Lao,lo
+"Drive in a 180° arc with a 3-meter radius at 0.25 m/s, then come to a complete stop.","ຂັບລົດໃນ arc 180 ° ດ້ວຍເສັ້ນເລືອດ 3 ແມັດໃນ 0.25 m / s, ຫຼັງຈາກນັ້ນຈະຢຸດ ຫມົດ.",Lao,lo
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","ຍ່າງໄປຂ້າງຫນ້າ 2 ແມັດດ້ວຍຄວາມໄວ 0.4 ແມັດຕໍ່ວິນາທີ, ຫັນໄປຂວາ 90 ອົງສາ, ຫຼັງຈາກນັ້ນອະທິບາຍວັດຖຸໃດທີ່ທ່ານກວດພົບ.",Lao,lo
+"Head to (-3, 2, 0). Turn left 90° there, then move forward 1.5 m at 0.2 m/s.","ໄປຫາ (-3, 2, 0). ຫັນໄປຊ້າຍ 90° ບ່ອນນັ້ນ, ຫຼັງຈາກນັ້ນຍ່າງໄປຂ້າງ ຫນ້າ 1.5 m ໃນ 0.2 m / s.",Lao,lo
+Kindly provide a snapshot of what is currently in front of you.,ສະແດງໃຫ້ເຫັນຢ່າງສະບາຍໆ ກ່ຽວກັບສິ່ງທີ່ກໍາລັງຢູ່ຕໍ່ຫນ້າທ່ານ.,Lao,lo
+"If you see a 'trash bin', navigate to it and stop 0.5 meters away.","ຖ້າທ່ານເຫັນ 'ຖັງຂີ້ເຫຍື້ອ', ເດີນທາງໄປຫາມັນແລະຢຸດຢູ່ຫ່າງ 0.5 ແມັດ.",Lao,lo
+Circle around a 1-meter radius for a full 360° at 1 m/s.,ວົງປະມານແສງສະຫວ່າງ 1 ແມັດ ສໍາ ລັບ 360 ° ເຕັມດ້ວຍຄວາມໄວ 1 m / s.,Lao,lo
+Please share your location and your heading direction at this moment.,ກະລຸນາບອກພວກເຮົາສະຖານທີ່ຂອງທ່ານ ແລະທິດທາງຂອງທ່ານໃນເວລານີ້.,Lao,lo
+"Go to the corridor at top speed, then turn around 180° on the spot.","ໄປສູ່ທາງເດີນດ້ວຍຄວາມໄວສູງສຸດ, ຫຼັງຈາກນັ້ນຫັນ 180° ໃນສະຖານທີ່.",Lao,lo
+"Please capture and send a photo of the area, and note if you see any people or chairs.",ກະລຸນາຖ່າຍຮູບ ແລະ ສົ່ງຮູບຂອງເຂດດັ່ງກ່າວ ແລະສັງເກດເບິ່ງຖ້າທ່ານເຫັນຄົນໃດໆ ຫຼືບ່ອນນັ່ງ.,Lao,lo
+"Travel to (2,2,0), rotate left 90°, advance 1.5 m at 0.8 m/s, then explain your surroundings, orientation, and location. Lastly, proceed to the place designated for cooking.","ເດີນທາງໄປ (2,2,0), ຫັນໄປຊ້າຍ 90°, ກ້າວໄປຂ້າງ ຫນ້າ 1.5 ແມັດໃນ 0.8 ແມັດ / ຊິນາທີ, ຫຼັງຈາກນັ້ນອະທິບາຍສິ່ງແວດລ້ອມ, ຈຸດທິດທາງ, ແລະສະຖານທີ່ຂອງທ່ານ. ສຸດທ້າຍ, ດໍາ ເນີນໄປຫາສະຖານທີ່ທີ່ ກໍາ ນົດໄວ້ເພື່ອປຸງແຕ່ງອາຫານ.",Lao,lo
+"Advance 3 meters at 0.25 m/s, make a full 360° rotation around a 1-meter radius, and then halt.","ກ້າວໄປ 3 ແມັດໃນ 0.25 m / s, ເຮັດການ ຫມູນ ວຽນ 360 ° ເຕັມໄປຕາມເສັ້ນແສງ 1 ແມັດ, ແລະຫຼັງຈາກນັ້ນຢຸດ.",Lao,lo
+Please state your current yaw angle and the count of objects in your vision.,ກະລຸນາລະບຸມຸມ yaw ຂອງເຈົ້າໃນປັດຈຸບັນແລະ ຈໍາ ນວນຂອງວັດຖຸໃນສາຍຕາຂອງທ່ານ.,Lao,lo
+Head to the newly detected storage box in the workshop and stop right in front of it.,ໄປຫາກ່ອງເກັບຮັກສາທີ່ພົບເຫັນ ໃຫມ່ ໃນຫ້ອງງານແລະຢຸດຢູ່ຕໍ່ ຫນ້າ ມັນ.,Lao,lo
+"Spin around 180° at 30 deg/s, then reverse 2 meters at 0.3 m/s.","ຫັນປະມານ 180 ° ໃນ 30 deg / s, ຫຼັງຈາກນັ້ນຫັນ 2 ແມັດໃນ 0.3 m / s.",Lao,lo
+"Stop all motion, then send me details about your current location and any visible obstacles.","ຢຸດການເຄື່ອນໄຫວ, ແລ້ວສົ່ງຂໍ້ມູນກ່ຽວກັບສະຖານທີ່ຂອງທ່ານໃນປະຈຸບັນ ແລະອຸປະສັກທີ່ເຫັນໄດ້.",Lao,lo
+"Go to (0,0,0) at 0.4 m/s, then execute a 90° right turn.","ໄປ (0,0,0) ໃນ 0.4 m / s, ຫຼັງຈາກນັ້ນປະຕິບັດການ 90 ° ຫັນຂວາ.",Lao,lo
+"Among your possible destinations, pick the one related to answering inquiries and move there now.","ໃນບັນດາຈຸດຫມາຍປາຍທາງທີ່ອາດມີ, ເລືອກທີ່ກ່ຽວຂ້ອງກັບການຕອບຄໍາຖາມ ແລະຍ້າຍໄປທີ່ນັ້ນໃນປັດຈຸບັນ.",Lao,lo
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'plant', and approach it by 1 meter.","ຍ່າງໄປຂ້າງ ຫນ້າ 2 ແມັດດ້ວຍຄວາມໄວ 0,2 ແມັດ / ຊວ, ຫຼັງຈາກນັ້ນ ຫມູນ ວຽນເພື່ອມຸ່ງ ຫນ້າ ກັບ 'ພືດ' ທີ່ກວດພົບເມື່ອບໍ່ດົນມານີ້, ແລະເຂົ້າໃກ້ມັນ 1 ແມັດ.",Lao,lo
+Send me your current coordinates.,ສົ່ງຂໍ້ຄວາມທີ່ຢູ່ຢູ່ ໃນປັດຈຸບັນ.,Lao,lo
+"Perform a 270-degree rotation. Then, move in a V-shape of lengths 200cm each","ເຮັດການ ຫມູນ ວຽນ 270 ອົງສາ. ຫຼັງຈາກນັ້ນ, ຍ້າຍເປັນ V- ຮູບຂອງຄວາມຍາວ 200cm ແຕ່ລະ",Lao,lo
+"Step back by half a meter. Take a snapshot of what's ahead, and describe what you can see.",ເອົາບາດກ້າວຄືນໄປເຄິ່ງແມັດ ຖ່າຍຮູບສິ່ງທີ່ຢູ່ຕໍ່ຫນ້າ ແລະອະທິບາຍສິ່ງທີ່ເຈົ້າເຫັນ,Lao,lo
+"Describe what can you detect with your field of view. Then, walk towards any of the detected object and stop 1 meter before it.",ອະທິບາຍ ສິ່ງ ທີ່ ທ່ານ ສາມາດ ກວດ ສອບ ໄດ້ ດ້ວຍ ຂົງ ເຂດ ການ ເບິ່ງ ຂອງ ທ່ານ ແລ້ວ ຍ່າງ ໄປ ຫາ ສິ່ງ ໃດ ທີ່ ໄດ້ ກວດ ສອບ ແລ້ວ ຢຸດ ຢູ່ 1 ແມັດ ກ່ອນ ມັນ.,Lao,lo
+Head to the corridor. Rotate to face south which is 90 degrees to the left.,ໄປທາງເດີນທາງ ຫັນໄປທາງທິດໃຕ້ 90 ອົງສາໄປທາງຊ້າຍ,Lao,lo
+"Assuming your start position is (0,0,0). Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in each location for 10 seconds. When finished, return to the starting position.","ສົມມຸດວ່າ ຕໍາ ແຫນ່ງ ເລີ່ມຕົ້ນຂອງທ່ານແມ່ນ (0,0,0). ໄປຫາສະຖານທີ່ທີ່ມີກໍານົດ (2,2,0) ແລະ (0,6,0). ຢູ່ໃນແຕ່ລະສະຖານທີ່ເປັນເວລາ 10 ວິນາທີ. ເມື່ອສໍາເລັດແລ້ວ, ກັບຄືນສູ່ ຕໍາ ແຫນ່ງ ເລີ່ມຕົ້ນ.",Lao,lo
+"I want you to move backwards at 100 centimetres per second until you reach a distance of 3000 millimetres. When you reach there, send me a photo of what you can see in front of you.",ຂ້ອຍຢາກໃຫ້ເຈົ້າເຄື່ອນໄຫວກັບຄືນໄປບ່ອນດ້ວຍຄວາມໄວ 100 ຊັງຕີແມັດຕໍ່ວິນາທີ ຈົນກວ່າເຈົ້າຈະບັນລຸໄລຍະທາງ 3000 ມິລິແມັດ ເມື່ອເຈົ້າບັນລຸໄດ້ນັ້ນ ສົ່ງຮູບຂອງສິ່ງທີ່ເຈົ້າສາມາດເຫັນຢູ່ຕໍ່ຫນ້າເຈົ້າໄປຫາຂ້ອຍ,Lao,lo

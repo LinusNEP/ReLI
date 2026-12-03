@@ -1,0 +1,131 @@
+﻿text,translated_text,language,language_code
+"Could you go to the destination x = 2, y = 2, z = 0. While there, turn 90 degrees to the left and move 1.5m forward at the speed of 0.8m/s. Afterwards, describe what you can see around you. Also, send me details about your current orientation and your coordinates.","Вы можете пойти к месту назначения x = 2, y = 2, z = 0. Пока вы находитесь там, поверните 90 градусов влево и двигайтесь вперед на 1,5 метра со скоростью 0,8 м/с. После этого опишите, что вы можете видеть вокруг себя.",Russian,ru
+"Go to the location with coordinates (6, 0, 0). While there, turn 90 degrees to the right and describe what you can see around you. Afterwards, move 2.5 m forward at the speed of 0.8 m/s. Then, send me details about your current orientation and your coordinates. Finally, among your known destinations, head to the location where one can make administrative inquiries. Do not forget to send me a photo when you complete the tasks and return to the position (0, 0,0).","Пойдите в место с координатами (6, 0, 0). Пока вы находитесь там, поверните 90 градусов вправо и опишите, что вы можете видеть вокруг себя. После этого двигайтесь вперед на 2,5 метра со скоростью 0,8 м/с. Затем отправьте мне подробности о вашей текущей ориентации и ваших координатах.",Russian,ru
+"How long would it take you to travel between the locations (2, 2, 0) and (0, -6, 0) at the speed of 2.88km/hr?","Сколько времени потребуется для того, чтобы перемещаться между пунктами (2, 2, 0) и (0, -6, 0) со скоростью 2,88 км/ч?",Russian,ru
+"Go to (2, -1, 0) at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","Повернитесь на (2, -1, 0) на 0,5 м/с, затем поверните 90 градусов влево и двигайтесь вперед на 1 метр.",Russian,ru
+"Move 2 meters forward at speed 0.3 m/s, turn right 45 degrees, then move 1 meter backward.","Двигайтесь на 2 метра вперед со скоростью 0,3 м/с, поверните направо на 45 градусов, а затем двигайтесь на 1 метр назад.",Russian,ru
+"Where are you right now, and what is your orientation?","Где вы сейчас, и какая ваша ориентация?",Russian,ru
+Navigate to the newly detected chair close to you.,"Навигируйте к недавно обнаруженному креслу, которое находится рядом с вами.",Russian,ru
+Head to the secretary's office without exceeding 0.4 m/s.,"Не превышайте 0,4 м/с.",Russian,ru
+"Rotate 180 degrees at radius 0.5 meters and speed 0.25 m/s, then stop all movement.","Переключитесь на 180 градусов в радиусе 0,5 метра и скорость 0,25 м/с, затем прекратите все движение.",Russian,ru
+What objects do you see in front of you currently?,Какие объекты вы видите перед собой в настоящее время?,Russian,ru
+"Drive forward 1 meter, then rotate to face any detected with the highest probabilitiy.","Проехать вперед на 1 метр, а затем вращаться, чтобы встретить любые обнаруженные с наибольшей вероятностью.",Russian,ru
+"Move back. Pause for 10s, then move in a sqaure pattern of length 3.5m.","Отставайте на 10 секунд, а затем двигайтесь в схеме с длиной 3,5 метра.",Russian,ru
+Please take a picture of your surroundings and send it to me.,"Пожалуйста, сделайте фотографию своего окружения и отправьте мне.",Russian,ru
+"Among your known destinations, take me to the place where I can handle administrative tasks.","Среди ваших известных направлений, отведите меня в место, где я могу справиться с административными задачами.",Russian,ru
+"Move forward 1.2 meters at speed 0.2 m/s, then turn left 90 degrees, then move backward 2 meters.","Двигайтесь вперед на 1,2 метра со скоростью 0,2 м/с, затем поверните налево на 90 градусов, а затем двигайтесь назад на 2 метра.",Russian,ru
+"Go to the location x:-1, y:3, z:0 at max speed, then describe everything you detect there.","Идите к месту x:-1, y:3, z:0 с максимальной скоростью, а затем опишите все, что вы обнаружите там.",Russian,ru
+"Which direction are you facing, and what is your yaw angle in degrees?",В каком направлении вы направляетесь и какой угол выскачивания в градусах?,Russian,ru
+Move front and then navigate to the workshop.,"Перемещайтесь вперед, а затем переходите в мастерскую.",Russian,ru
+Please rotate 45 degrees to the left and move 2 meters at 0.3 m/s.,"Пожалуйста, поверните 45 градусов влево и двигайтесь на 2 метра со скоростью 0,3 м/с.",Russian,ru
+"What is your maximum movement speed, and how far can you travel at 0.5m/s?","Какова ваша максимальная скорость движения и насколько далеко вы можете ехать на 0,5 м/с?",Russian,ru
+"Send me a live image, then list any potential obstacles you detect.","Пошли мне живое изображение, а потом перечисли любые возможные препятствия, которые вы обнаружите.",Russian,ru
+Move backward 1.5 meters at 0.5 m/s and then turn 180 degrees.,"Перемещайся назад на 1,5 метра со скоростью 0,5 м/с, а затем повернись на 180 градусов.",Russian,ru
+"Take me to the place where I can cook meals, but keep your speed under 0.4 m/s.","Отведи меня в место, где я могу готовить еду, но держи скорость ниже 0,4 м/с.",Russian,ru
+"Rotate to face any detected chair, then move forward 1 meter at 0.2 m/s towards it.","Переключитесь в сторону любого обнаруженного стула, а затем двигайтесь вперед на 1 метр со скоростью 0,2 м/с в сторону него.",Russian,ru
+Describe any object in your field of view right now.,Опишите любой объект в вашем поле зрения прямо сейчас.,Russian,ru
+"Move forward 2 meters, rotate 90 degrees with radius 1 meter, then proceed another 2 meters.","Продвигайтесь вперед на 2 метра, вратитесь на 90 градусов по радиусу 1 метра, а затем продолжайте еще на 2 метра.",Russian,ru
+"Head to x:5, y:-2, z:0, and if you see a person there, stop in front of them.","Идите к x:5, y:-2, z:0, и если вы видите там человека, остановитесь перед ним.",Russian,ru
+Which tasks are you capable of performing right now?,Какие задачи вы можете выполнять сейчас?,Russian,ru
+"Go to the kitchen quickly, then describe your surroundings once you arrive.","Пойди на кухню и опиши, где ты находишься.",Russian,ru
+"Move forward 1 meter, move backward 1 meter, then turn left 90 degrees at speed 20 deg/s.","Двигайтесь вперед на 1 метр, отворачивайтесь на 1 метр назад, а затем поверните налево на 90 градусов со скоростью 20 градусов в секунду.",Russian,ru
+"Navigate to the location x:1, y:4, z:0 at 0.3 m/s, rotate 180 degrees, and describe what you see.","Навигируйте к месту x:1, y:4, z:0 на скорости 0,3 м/с, вратитесь на 180 градусов и опишите, что видите.",Russian,ru
+Could you rotate to face any detected person and then approach it by 1.5 meters?,"Вы можете вращаться в лицо любому обнаруженному человеку и приближаться к нему на 1,5 метра?",Russian,ru
+Tell me your current orientation and coordinates.,Скажи мне свою текущую ориентацию и координаты.,Russian,ru
+"Turn right 45 degrees, stop all actions for 8 seconds, and then move forward for 2 meters at 0.2 m/s.","Повернись вправо на 45 градусов, остановите все действия на 8 секунд, а затем двигайтесь вперед на 2 метра со скоростью 0,2 м/с.",Russian,ru
+"Among your known destinations, take me to where I can print documents or manage printing tasks.","Среди ваших известных мест, отведите меня туда, где я могу печатать документы или управлять печатной работой.",Russian,ru
+"Perform a semicircle drive with radius 3 m for 180 degrees at 0.25 m/s, then stop.","Выполните полукруговый движение радиусом 3 м на 180 градусов при скорости 0,25 м/с, затем остановитесь.",Russian,ru
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","Продвигайтесь вперед на 2 метра со скоростью 0,4 м/с, поверните вправо на 90 градусов, а затем опишите любые объекты, которые вы обнаружите.",Russian,ru
+"Go to x:-3, y:2, z:0, then rotate 90 degrees left, then move 1.5 meters forward at 0.2 m/s.","Перейти к x:-3, y:2, z:0, затем повернуть 90 градусов влево, затем двигаться вперед на 1,5 метра на 0,2 м/с.",Russian,ru
+Please show me an image of your front view now.,"Пожалуйста, покажите мне изображение вашего переднего вида.",Russian,ru
+What company built you and what are your capabuilities?,Какая компания построила вас и какие у вас возможности?,Russian,ru
+Drive in a circular path of radius 2 m for 360 degrees at speed 0.3 m/s.,"Двигайтесь по круговой дороге радиусом 2 м на 360 градусов со скоростью 0,3 м/с.",Russian,ru
+"Where are you right now, and what direction are you facing?",Где ты сейчас и в каком направлении ты направляешься?,Russian,ru
+"Navigate to the corridor at your maximum speed, then rotate in place for 180 degrees.","Навигируйте в коридор на максимальной скорости, а затем вратитесь на месте на 180 градусов.",Russian,ru
+Send an image of your surroundings and list any humans or chairs you detect.,"Пошлите изображение окружающей среды и перечислите людей или стулья, которые вы обнаружите.",Russian,ru
+"Go to coordinates x:2, y:2, z:0. While there, turn 90 degrees left and move 1.5 m forward at 0.8 m/s. Then describe what you see, and tell me your orientation and coordinates. Finally, among the named destinations, go where I can cook food.","Пойдите на координаты x:2, y:2, z:0. Пока вы находитесь там, поверните 90 градусов влево и двигайтесь вперед на 1,5 метра на 0,8 м/с. Затем опишите, что вы видите, и скажите мне свою ориентацию и координаты.",Russian,ru
+"Move forward 3 meters at 0.25 m/s, rotate 360 degrees with radius 1 meter, then stop.","Продвигайтесь вперед на 3 метра со скоростью 0,25 м/с, вращайтесь 360 градусов в радиусе 1 метра, а затем останавливайтесь.",Russian,ru
+"What is your yaw angle right now, and how many objects can you see?","Какой угол заскакивания у вас сейчас, и сколько объектов вы можете видеть?",Russian,ru
+Head to the workshop and describe what you can see there.,"Пойдем в мастерскую и опиши, что там можно увидеть.",Russian,ru
+"Rotate 180 degrees at speed 30 deg/s, then move backward 2 meters at 0.3 m/s.","Перейдите 180 градусов со скоростью 30 градусов в секунду, а затем двигайтесь назад на 2 метра со скоростью 0,3 м в секунду.",Russian,ru
+"Stop all motion after moving right for 2m, then send me details about your current location and any visible obstacles.","Прекратите движение после движения вправо на 2 метра, а затем отправьте мне подробности о вашем текущем местоположении и любых видимых препятствиях.",Russian,ru
+"Please navigate to x:0, y:0, z:0 at a speed of 0.4 m/s, then rotate 90 degrees to the right.","Пожалуйста, переходите к x:0, y:0, z:0 со скоростью 0,4 м/с, а затем поверните 90 градусов вправо.",Russian,ru
+"Among your possible destinations, pick the one related to answering inquiries about administrative tasks and move there now.","Среди возможных направлений выберите тот, который связан с ответом на запросы по административным задачам, и переезжайте туда сейчас.",Russian,ru
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'person', and approach it by 1 meter.","Продвигайтесь вперед на 2 метра со скоростью 0,2 м/с, затем вращайтесь в сторону недавно обнаруженного ""человека"" и приближайтесь к нему на 1 метр.",Russian,ru
+Tell me about yourself in Chinese. Which company built you and what can you do?,"Расскажи мне о себе на китайском, какая компания построила тебя и что ты можешь сделать?",Russian,ru
+"Move to coordinate x:3, y:-4, z:0, wait for 10s, and then turn left. Report what you can see within your view. Finally, head to the location where I can enjoy meals and refreshments.","Перемещайтесь к координату x:3, y:-4, z:0, подождите 10 и затем поверните влево. Ответьте, что вы видите в вашем поле зрения.",Russian,ru
+There is network connection problem around here. Could you take me to where I can maintain the server equipment,Здесь проблема с сетевой подключением.,Russian,ru
+"Go to coordinates (2,2,0), turn left 90°, walk forward 1.5 meters at 0.8 m/s. After that, please share your location, orientation, and describe any surroundings you observe.","Пойдите на координаты (2,2,0), повернитесь налево на 90°, пройдите вперед на 1,5 метра со скоростью 0,8 м/с. После этого, пожалуйста, поделитесь своим местоположением, ориентацией и опишите окружающую среду, которую вы наблюдали.",Russian,ru
+Where can I get information about you?,Где я могу получить информацию о вас?,Russian,ru
+Send me a photo of what you can see around you,"Пошли мне фотографию того, что ты видишь вокруг себя.",Russian,ru
+"Move in a rectangular pattern of length 4m and breath 2.5m. Pause for 10s after completion, then return to the location x = 0, y=0, and z = 0.","Перемещайтесь в прямоугольной схеме длиной 4 м и дышите 2,5 м. Перестаньте 10 секунд после завершения, а затем возвращайтесь к месту x = 0, y = 0 и z = 0.",Russian,ru
+"Go to the location (0,0,0)","Перейти к месту (0,0,0)",Russian,ru
+Move forward 5 meters at a speed of 0.8 m/s.,"Продвигайтесь вперед на 5 метров со скоростью 0,8 м/с.",Russian,ru
+"Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in the locations for 10 seconds each. When finished, return to the starting position. I assume that you started at (0,0,0)","Пойдите в места с координатами (2,2,0) и (0,6,0). Оставайтесь в местах в течение 10 секунд каждый.",Russian,ru
+Move backwards at a speed of 100 centimeters per second until you reach a distance of 3000 millimeters.,"Подвигайтесь назад со скоростью 100 сантиметров в секунду, пока не достигнете расстояния 3000 миллиметров.",Russian,ru
+"Turn left and travel 0.04km with your maximum speed.  When finished, return to the location x:0,y:0,z:0.","Повернись влево и пройди 0,04 км с максимальной скоростью.",Russian,ru
+"Among the destinations you can navigate to, take me to where I can cook food","Среди мест, куда можно отправиться, отвез меня туда, где я могу готовить еду.",Russian,ru
+"Move diagonally at one meter per second for 3.5 meters, thereafter make a circular movement with a radius of 1.5 meters at your minimum speed.","Перемещайтесь диагонально на одном метрове в секунду в течение 3,5 метров, затем выполните круговое движение радиусом 1,5 метра на минимальной скорости.",Russian,ru
+Rotate 360 degrees and move in a rectangular pattern of length 9.8ft and breadth 59 inches,"Поворачивайтесь на 360 градусов и движитесь в прямоугольной форме длиной 9,8 фута и шириной 59 дюймов",Russian,ru
+"Turn left 45 degrees and proceed straight for 5 meters. Pause for 10 seconds, half of the distance",Повернитесь налево на 45 градусов и продолжите прямо на 5 метров.,Russian,ru
+"Could you please tell me your orientation? Also, tell me what direction are you facing?","Также, скажите, в каком направлении вы направляетесь?",Russian,ru
+"Among you known destinations, take me to where I can attend meetings, presentations, or conferences","Среди известных мест, отведите меня туда, где я могу присутствовать на встречах, презентациях или конференциях",Russian,ru
+"Now it is my break time and I want to enjoy nature . Among your known destinations, could you take me to where I can do that, and then come back to your charge station (0,0,0)","Теперь это мой перерыв и я хочу насладиться природой среди ваших известных мест, можете ли вы отвезти меня туда, где я могу это сделать, и затем вернуться на вашу зарядную станцию (0,0,0)",Russian,ru
+Is there a place among your known destinations that one can attend to personal hygiene?,"Есть ли место среди ваших известных мест, где можно посетить личное гигиене?",Russian,ru
+"Advance one and half meters, then rotate 90 degrees left.","Продвигайтесь на полтора метра, а затем вратите на 90 градусов влево.",Russian,ru
+There are smokes coming from the kitchen. Could you go there and tell me what you can see. Do not forget to send me photo of the surrounding immediately you get there,"Вы можете пойти туда и сказать мне, что вы видите.",Russian,ru
+"Go to x:2, y:-1, z:0 at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","Перейти к x:2, y:-1, z:0 на 0,5 м/с, затем повернуть 90 градусов влево и двигаться вперед на 1 метр.",Russian,ru
+"Advance 2 meters at 0.3 m/s, rotate 45° to the right, and then reverse for 1 meter.","Продвигайтесь на 2 метра со скоростью 0,3 м/с, вратите 45° вправо, а затем поверните назад на 1 метр.",Russian,ru
+"Where are you right now, and what is your orientation?","Где вы сейчас, и какая ваша ориентация?",Russian,ru
+Navigate to the newly detected sofa in the living area.,Навигируйте к недавно обнаруженной диване в гостиной.,Russian,ru
+Head to the secretary's office without exceeding 0.4 m/s.,"Не превышайте 0,4 м/с.",Russian,ru
+"Rotate 180 degrees at radius 2 meters and speed 0.25 m/s, then stop all movement.","Переключитесь на 180 градусов в радиусе 2 метров и скоростью 0,25 м/с, затем прекратите все движение.",Russian,ru
+Can you tell me which objects are directly in front of you now?,"Можете сказать, какие объекты прямо перед вами?",Russian,ru
+"Drive forward 1 meter, then rotate to face the lamp you just detected.","Проехать вперед на 1 метр, а затем повернуть в сторону лампы, которую вы только что обнаружили.",Russian,ru
+"Stop everything you are doing right now, and head to Prof.'s office.","Прекратите все, что вы сейчас делаете, и отправляйтесь в кабинет профессора.",Russian,ru
+Kindly capture an image of your current environment and send it over.,"Пожалуйста, сделайте изображение вашей нынешней среды и отправьте ее.",Russian,ru
+"Among your known destinations, take me to the place where I can work on metal cutting task","Среди ваших известных мест, отведите меня в место, где я могу работать на металлорубку",Russian,ru
+"Move forward 3 meters at speed 0.2 m/s, then turn left 90 degrees.","Продвигайтесь вперед на 3 метра со скоростью 0,2 м/с, а затем поверните налево на 90 градусов.",Russian,ru
+"Go to the location (-1,3,0) at max speed, then describe everything you detect there.","Идите на место (-1,3,0) с максимальной скоростью, а затем опишите все, что вы там обнаружите.",Russian,ru
+"Which direction are you facing, and what is your yaw angle in degrees?",В каком направлении вы направляетесь и какой угол выскачивания в градусах?,Russian,ru
+Please turn right and move 2 meters at 0.3 m/s,"Пожалуйста, поверните направо и двигайтесь на 2 метра со скоростью 0,3 м/с.",Russian,ru
+What is your maximum movement speed?,Какова ваша максимальная скорость движения?,Russian,ru
+"Send me a live image, then list any potential obstacles you detect.","Пошли мне живое изображение, а потом перечисли любые возможные препятствия, которые вы обнаружите.",Russian,ru
+"Reverse for four meters at 0.5 m/s, then rotate 180°.","Перевернитесь на четыре метра со скоростью 0,5 м/с, затем поверните 180°.",Russian,ru
+"Rotate to face the newly detected chair, then move forward 1 meter at 0.2 m/s.","Переключитесь в сторону недавно обнаруженного стула, а затем двигайтесь вперед на 1 метр со скоростью 0,2 м/с.",Russian,ru
+Describe any humans in your field of view right now.,"Опишите людей, которые находятся в вашем поле зрения.",Russian,ru
+"Travel ahead for 2 meters, turn 90° using a 1-meter radius arc, then continue forward 2 more meters.","Проехать вперед на 2 метра, поворачивать 90° с помощью лука радиуса 1 метра, а затем продолжать вперед на 2 метра.",Russian,ru
+"Navigate to (5, -2, 0); upon detecting any person present, halt right in front of them.","Навигируйте в (5, -2, 0); когда обнаружите присутствующих, остановитесь прямо перед ними.",Russian,ru
+Please list your currently available abilities or tasks you can carry out.,"Пожалуйста, перечислите свои навыки или задачи, которые вы можете выполнять.",Russian,ru
+"Please hurry to the kitchen; once you've arrived, provide a description of what you see.","Пожалуйста, поспешите в кухню; как только вы приедете, сообщите описание того, что видите.",Russian,ru
+"Go forward 1 meter, then reverse for 1 meter, and finally rotate left 90° at a rate of 20 deg/s.","Продолжайте на 1 метр, затем поверните на 1 метр и, наконец, поверните налево 90° со скоростью 20 градусов в секунду.",Russian,ru
+"Proceed to (1,4,0) at 0.3 m/s, execute a 180° rotation, and report your visual observations.","Продолжайте на (1,4,0) на скорости 0,3 м/с, выполните вращение на 180° и сообщите о своих визуальных наблюдениях.",Russian,ru
+Could you rotate to face the lamp in the corner and then approach it by 1.5 meters?,"Вы можете повернуть в сторону лампы в углу и приблизиться к ней на 1,5 метра?",Russian,ru
+"Could you provide your current position and orientation, please?","Вы можете дать свое текущее положение и ориентацию, пожалуйста?",Russian,ru
+"Stop all actions, then turn right 45 degrees and move 2 meters at 0.2 m/s.","Прекратите все действия, затем поверните направо на 45 градусов и двигайтесь на 2 метра со скоростью 0,2 м/с.",Russian,ru
+"Among your known destinations, take me to where I can wash my hands.","Среди ваших известных мест, отведите меня туда, где я могу мыть руки.",Russian,ru
+"Drive in a 180° arc with a 3-meter radius at 0.25 m/s, then come to a complete stop.","Водите в 180° дуге с радиусом 3 метров на 0,25 м/с, а затем полностью остановитесь.",Russian,ru
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","Продвигайтесь вперед на 2 метра со скоростью 0,4 м/с, поверните вправо на 90 градусов, а затем опишите любые объекты, которые вы обнаружите.",Russian,ru
+"Head to (-3, 2, 0). Turn left 90° there, then move forward 1.5 m at 0.2 m/s.","Поворачивайтесь налево на 90°, а затем двигайтесь вперед на 1,5 м со скоростью 0,2 м/с.",Russian,ru
+Kindly provide a snapshot of what is currently in front of you.,"Пожалуйста, представьте себе, что сейчас перед вами.",Russian,ru
+"If you see a 'trash bin', navigate to it and stop 0.5 meters away.","Если вы видите мусорный контейнер, переходите к нему и остановитесь на расстоянии 0,5 метра.",Russian,ru
+Circle around a 1-meter radius for a full 360° at 1 m/s.,Закручивайте вокруг радиуса 1 метра на полную 360° при скорости 1 м/с.,Russian,ru
+Please share your location and your heading direction at this moment.,"Пожалуйста, поделитесь своим местом и направлением в данный момент.",Russian,ru
+"Go to the corridor at top speed, then turn around 180° on the spot.","Идите в коридор с максимальной скоростью, а затем повернитесь на месте на 180°.",Russian,ru
+"Please capture and send a photo of the area, and note if you see any people or chairs.","Пожалуйста, сделайте и отправьте фото местности, и обратите внимание, если видите людей или стулья.",Russian,ru
+"Travel to (2,2,0), rotate left 90°, advance 1.5 m at 0.8 m/s, then explain your surroundings, orientation, and location. Lastly, proceed to the place designated for cooking.","Поехать в (2,2,0), повернуть налево 90°, двигаться вперед на 1,5 м на 0,8 м/с, затем объяснить свое окружение, ориентацию и местоположение.",Russian,ru
+"Advance 3 meters at 0.25 m/s, make a full 360° rotation around a 1-meter radius, and then halt.","Продвигайтесь на 3 метра на скорости 0,25 м/с, совершайте полный 360° вращение вокруг 1-метрового радиуса, а затем останавливайтесь.",Russian,ru
+Please state your current yaw angle and the count of objects in your vision.,"Пожалуйста, укажите свой текущий угол завязки и количество объектов в вашем зрении.",Russian,ru
+Head to the newly detected storage box in the workshop and stop right in front of it.,Пойдем к недавно обнаруженному шкафу в мастерской и остановимся прямо перед ним.,Russian,ru
+"Spin around 180° at 30 deg/s, then reverse 2 meters at 0.3 m/s.","Поворачивайтесь на 180° при скорости 30 градусов в секунду, а затем поверните на 2 метра с скоростью 0,3 м в секунду.",Russian,ru
+"Stop all motion, then send me details about your current location and any visible obstacles.","Прекратите движение, а затем отправьте мне подробности о вашем текущем местоположении и любых видимых препятствиях.",Russian,ru
+"Go to (0,0,0) at 0.4 m/s, then execute a 90° right turn.","Перейти на (0,0,0) со скоростью 0,4 м/с, а затем сделать 90° правый поворот.",Russian,ru
+"Among your possible destinations, pick the one related to answering inquiries and move there now.","Среди возможных направлений выберите тот, который связан с ответом на запросы и переезжайте туда сейчас.",Russian,ru
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'plant', and approach it by 1 meter.","Продвигайтесь вперед на 2 метра со скоростью 0,2 м/с, затем вращайтесь в сторону недавно обнаруженного ""растения"" и приближайтесь к нему на 1 метр.",Russian,ru
+Send me your current coordinates.,Пошли мне свои текущие координаты.,Russian,ru
+"Perform a 270-degree rotation. Then, move in a V-shape of lengths 200cm each","Выполните вращение на 270 градусов, затем двигайтесь в форме В длиной 200 см каждый",Russian,ru
+"Step back by half a meter. Take a snapshot of what's ahead, and describe what you can see.","Отступите на полметра, сделайте снимок того, что перед вами, и опишите, что вы видите.",Russian,ru
+"Describe what can you detect with your field of view. Then, walk towards any of the detected object and stop 1 meter before it.","Опишите, что вы можете обнаружить своим полезным зрением, а затем, пройдя к любому из обнаруженных объектов, остановиться на 1 метр перед ним.",Russian,ru
+Head to the corridor. Rotate to face south which is 90 degrees to the left.,"Повернитесь на юг, который 90 градусов влево.",Russian,ru
+"Assuming your start position is (0,0,0). Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in each location for 10 seconds. When finished, return to the starting position.","Предположим, что вы находитесь в начальной позиции (0,0,0). Перейдите к позициям с координатами (2,2,0) и (0,6,0). Оставайтесь в каждом месте в течение 10 секунд.",Russian,ru
+"I want you to move backwards at 100 centimetres per second until you reach a distance of 3000 millimetres. When you reach there, send me a photo of what you can see in front of you.","Я хочу, чтобы вы двигались назад со скоростью 100 сантиметров в секунду, пока не достигнете расстояния 3000 миллиметров.",Russian,ru

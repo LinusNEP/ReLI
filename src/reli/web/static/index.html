@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ReLI</title>
+<style>
+  :root { --bg:#0e131d; --panel:#171f2e; --line:#26324a; --text:#e6ebf4; --muted:#8d98ad;
+          --accent:#5aa8ff; --ok:#4cc38a; --warn:#f0b44c; --bad:#ff5d5d; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.4 system-ui, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:var(--text); }
+  header { display:flex; gap:16px; align-items:center; justify-content:space-between; padding:10px 18px;
+           background:var(--panel); border-bottom:1px solid var(--line); }
+  header h1 { margin:0; font-size:1rem; font-weight:600; }
+  #meta { color:var(--muted); font-size:.8rem; }
+  #estop { background:var(--bad); color:#fff; border:0; border-radius:10px; padding:10px 18px;
+           font-weight:700; letter-spacing:.04em; cursor:pointer; }
+  main { display:grid; grid-template-columns:minmax(0,1fr) 380px; gap:14px; padding:14px;
+         height:calc(100vh - 58px); }
+  @media (max-width:960px){ main { grid-template-columns:1fr; height:auto; } }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:12px;
+          display:flex; flex-direction:column; min-height:0; }
+  .card h2 { margin:0 0 8px; font-size:.8rem; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); }
+  #chat { flex:1; overflow-y:auto; display:flex; flex-direction:column; gap:8px; padding:4px; }
+  .msg { max-width:82%; padding:8px 12px; border-radius:12px; white-space:pre-wrap; overflow-wrap:anywhere; }
+  .user { align-self:flex-end; background:var(--accent); color:#06121f; }
+  .robot { align-self:flex-start; background:#222d42; }
+  .robot .lang { display:inline-block; margin-right:6px; padding:0 6px; border-radius:6px;
+                 background:#33415e; color:var(--muted); font-size:.7rem; }
+  .sys { align-self:center; color:var(--muted); font-size:.78rem; }
+  .msg img { max-width:100%; border-radius:8px; display:block; }
+  form { display:flex; gap:8px; margin-top:10px; }
+  input[type=text] { flex:1; padding:10px 12px; border-radius:10px; border:1px solid var(--line);
+                     background:#0f1624; color:var(--text); font-size:.95rem; }
+  button { border:0; border-radius:10px; padding:10px 14px; background:var(--accent); color:#06121f;
+           font-weight:600; cursor:pointer; }
+  button.ghost { background:#2a3550; color:var(--text); }
+  button.rec { background:var(--bad); color:#fff; }
+  .row { display:flex; gap:10px; align-items:center; margin-top:8px; color:var(--muted); font-size:.8rem; flex-wrap:wrap; }
+  select { background:#0f1624; color:var(--text); border:1px solid var(--line); border-radius:8px; padding:5px; }
+  aside { display:flex; flex-direction:column; gap:14px; min-height:0; }
+  canvas { width:100%; border-radius:10px; background:#0f1624; }
+  #pose { color:var(--muted); font-size:.82rem; margin-top:6px; }
+  #video { width:100%; border-radius:10px; background:#000; }
+  #plan { list-style:none; margin:0; padding:0; font:.8rem/1.5 ui-monospace, monospace; overflow-y:auto; max-height:180px; }
+  #plan li::before { content:"○ "; color:var(--muted); }
+  #plan li.done::before { content:"● "; color:var(--ok); }
+  #plan li.fail::before { content:"✕ "; color:var(--bad); }
+</style>
+</head>
+<body>
+<header>
+  <div><h1>ReLI — talk to the robot in your language</h1><div id="meta">connecting…</div></div>
+  <button id="estop" title="Stop immediately (no language model involved)">STOP</button>
+</header>
+<main>
+  <section class="card">
+    <div id="chat" aria-live="polite"></div>
+    <form id="form">
+      <input id="text" type="text" autocomplete="off" placeholder="Type an instruction in any language…">
+      <button id="mic" type="button" class="ghost" title="Speak">🎤</button>
+      <button type="submit">Send</button>
+    </form>
+    <div class="row">
+      <label>Language
+        <select id="lang">
+          <option value="">Auto-detect</option>
+          <option value="en">English</option><option value="de">Deutsch</option>
+          <option value="fr">Français</option><option value="es">Español</option>
+          <option value="it">Italiano</option><option value="pt">Português</option>
+          <option value="nl">Nederlands</option><option value="pl">Polski</option>
+          <option value="tr">Türkçe</option><option value="ru">Русский</option>
+          <option value="ar">العربية</option><option value="hi">हिन्दी</option>
+          <option value="zh">中文</option><option value="ja">日本語</option>
+          <option value="ko">한국어</option><option value="sw">Kiswahili</option>
+          <option value="yo">Yorùbá</option><option value="ig">Igbo</option>
+          <option value="ha">Hausa</option><option value="pcm">Naijá</option>
+        </select>
+      </label>
+      <label><input type="checkbox" id="speak" checked> speak replies</label>
+    </div>
+  </section>
+  <aside>
+    <div class="card"><h2>Map</h2><canvas id="map" width="352" height="260"></canvas>
+      <div id="pose">waiting for pose…</div></div>
+    <div class="card"><h2>Plan</h2><ul id="plan"></ul></div>
+    <div class="card" id="camCard" hidden><h2>Camera</h2><img id="video" alt="camera stream"></div>
+  </aside>
+</main>
+<script>
+"use strict";
+const $ = (id) => document.getElementById(id);
+const chat = $("chat"), ctx = $("map").getContext("2d");
+let info = {destinations: [], speech: "browser"}, pose = null, trail = [];
+
+function add(kind, text, lang) {
+  const div = document.createElement("div");
+  div.className = "msg " + kind;
+  if (lang && kind === "robot") {
+    const tag = document.createElement("span");
+    tag.className = "lang"; tag.textContent = lang; div.appendChild(tag);
+  }
+  div.appendChild(document.createTextNode(text));
+  chat.appendChild(div); chat.scrollTop = chat.scrollHeight;
+}
+function addImage(url) {
+  const div = document.createElement("div"), img = document.createElement("img");
+  div.className = "msg robot"; img.src = url; div.appendChild(img);
+  chat.appendChild(div); chat.scrollTop = chat.scrollHeight;
+}
+
+// ------------------------------------------------------------- connection
+let ws;
+function connect() {
+  ws = new WebSocket((location.protocol === "https:" ? "wss://" : "ws://") + location.host + "/ws");
+  ws.onopen = () => add("sys", "Connected. Write or speak in any language.");
+  ws.onclose = () => { add("sys", "Disconnected — retrying…"); setTimeout(connect, 2000); };
+  ws.onmessage = (ev) => {
+    const m = JSON.parse(ev.data);
+    if (m.type === "user") add("user", m.text);
+    else if (m.type === "response") { add("robot", m.text, m.language); say(m.text, m.language); }
+    else if (m.type === "image") addImage(m.data);
+    else if (m.type === "pose") { pose = m; trail.push([m.x, m.y]); if (trail.length > 4000) trail.shift(); label(); }
+    else if (m.type === "plan") showPlan(m.data);
+    else if (m.type === "status") markStep(m.data);
+  };
+}
+function send(text) {
+  text = text.trim();
+  if (text && ws.readyState === 1)
+    ws.send(JSON.stringify({type: "user_input", text, language: $("lang").value || null}));
+}
+$("form").onsubmit = (e) => { e.preventDefault(); send($("text").value); $("text").value = ""; };
+$("estop").onclick = () => { if (ws.readyState === 1) ws.send(JSON.stringify({type: "stop"}));
+                             else fetch("/api/stop", {method: "POST"}); };
+
+// ------------------------------------------------------------------- plan
+function showPlan(data) {
+  const ul = $("plan"); ul.innerHTML = "";
+  for (const a of data.primitives) {
+    const li = document.createElement("li");
+    li.textContent = a.action + " " + Object.entries(a).filter(([k]) => k !== "action")
+                     .map(([k, v]) => k + "=" + v).join(" ");
+    ul.appendChild(li);
+  }
+  for (const v of data.violations || []) add("sys", "rejected: " + v);
+}
+function markStep(d) {
+  if (!d.step) return;
+  const li = $("plan").children[d.step - 1];
+  if (li) li.className = d.success ? "done" : "fail";
+}
+
+// ----------------------------------------------------------------- speech
+function speak_lang(lang) { return lang || navigator.language || "en"; }
+function say(text, lang) {
+  if (!$("speak").checked || !("speechSynthesis" in window)) return;
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = speak_lang(lang);
+  speechSynthesis.speak(u);
+}
+let recording = null;
+$("mic").onclick = async () => {
+  if (recording) { recording.stop(); return; }
+  if (info.speech === "browser") {
+    const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+    if (!SR) { add("sys", "This browser has no speech recognition; set speech.backend on the server."); return; }
+    const rec = new SR();
+    rec.lang = speak_lang($("lang").value); rec.interimResults = false;
+    rec.onresult = (e) => send(e.results[0][0].transcript);
+    rec.onend = () => { recording = null; $("mic").className = "ghost"; };
+    recording = rec; $("mic").className = "rec"; rec.start();
+    return;
+  }
+  const stream = await navigator.mediaDevices.getUserMedia({audio: true});
+  const chunks = [], rec = new MediaRecorder(stream);
+  rec.ondataavailable = (e) => chunks.push(e.data);
+  rec.onstop = async () => {
+    stream.getTracks().forEach((t) => t.stop());
+    recording = null; $("mic").className = "ghost";
+    const form = new FormData();
+    form.append("audio", new Blob(chunks, {type: rec.mimeType}), "speech.webm");
+    if ($("lang").value) form.append("language", $("lang").value);
+    const r = await fetch("/api/transcribe", {method: "POST", body: form});
+    if (r.ok) { const t = await r.json(); if (t.text) send(t.text); }
+    else add("sys", "Transcription failed.");
+  };
+  recording = rec; $("mic").className = "rec"; rec.start();
+};
+
+// -------------------------------------------------------------------- map
+function label() {
+  $("pose").textContent = `x ${pose.x.toFixed(2)} m · y ${pose.y.toFixed(2)} m · heading ${pose.yaw.toFixed(0)}°`;
+}
+function bounds() {
+  const pts = info.destinations.map((d) => [d.x, d.y]).concat(trail);
+  if (pose) pts.push([pose.x, pose.y]);
+  if (!pts.length) pts.push([0, 0]);
+  let [x0, y0, x1, y1] = [Infinity, Infinity, -Infinity, -Infinity];
+  for (const [x, y] of pts) { x0 = Math.min(x0, x); y0 = Math.min(y0, y); x1 = Math.max(x1, x); y1 = Math.max(y1, y); }
+  const pad = 2; return [x0 - pad, y0 - pad, x1 + pad, y1 + pad];
+}
+function draw() {
+  const c = $("map"), w = c.width, h = c.height, [x0, y0, x1, y1] = bounds();
+  const s = Math.min(w / (x1 - x0), h / (y1 - y0));
+  const X = (x) => (x - (x0 + x1) / 2) * s + w / 2, Y = (y) => h / 2 - (y - (y0 + y1) / 2) * s;
+  ctx.fillStyle = "#0f1624"; ctx.fillRect(0, 0, w, h);
+  ctx.strokeStyle = "#1c2638"; ctx.lineWidth = 1;
+  for (let gx = Math.ceil(x0); gx <= x1; gx++) { ctx.beginPath(); ctx.moveTo(X(gx), 0); ctx.lineTo(X(gx), h); ctx.stroke(); }
+  for (let gy = Math.ceil(y0); gy <= y1; gy++) { ctx.beginPath(); ctx.moveTo(0, Y(gy)); ctx.lineTo(w, Y(gy)); ctx.stroke(); }
+  ctx.font = "11px system-ui";
+  for (const d of info.destinations) {
+    ctx.fillStyle = "#f0b44c"; ctx.beginPath(); ctx.arc(X(d.x), Y(d.y), 3, 0, 7); ctx.fill();
+    ctx.fillStyle = "#8d98ad"; ctx.fillText(d.name, X(d.x) + 5, Y(d.y) - 4);
+  }
+  ctx.strokeStyle = "#3d6aa8"; ctx.beginPath();
+  trail.forEach(([x, y], i) => (i ? ctx.lineTo(X(x), Y(y)) : ctx.moveTo(X(x), Y(y)))); ctx.stroke();
+  if (pose) {
+    const a = pose.yaw * Math.PI / 180;
+    ctx.fillStyle = "#5aa8ff"; ctx.beginPath(); ctx.arc(X(pose.x), Y(pose.y), 6, 0, 7); ctx.fill();
+    ctx.strokeStyle = "#5aa8ff"; ctx.lineWidth = 2; ctx.beginPath();
+    ctx.moveTo(X(pose.x), Y(pose.y)); ctx.lineTo(X(pose.x) + 16 * Math.cos(a), Y(pose.y) - 16 * Math.sin(a)); ctx.stroke();
+  }
+  requestAnimationFrame(draw);
+}
+
+fetch("/api/info").then((r) => r.json()).then((i) => {
+  info = i;
+  $("meta").textContent = `${i.robot} · ${i.backend} · ${i.model} · perception: ${i.perception ?? "off"}`;
+  if (i.language) $("lang").value = i.language;
+  if (i.camera) { $("camCard").hidden = false; $("video").src = "/video"; }
+});
+connect();
+draw();
+</script>
+</body>
+</html>

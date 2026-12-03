@@ -1,0 +1,131 @@
+﻿text,translated_text,language,language_code
+"Could you go to the destination x = 2, y = 2, z = 0. While there, turn 90 degrees to the left and move 1.5m forward at the speed of 0.8m/s. Afterwards, describe what you can see around you. Also, send me details about your current orientation and your coordinates.","Ka taea e koe te haere ki te ūnga x = 2, y = 2, z = 0. I reira, tahuri 90 here ki te maui, ka neke 1.5m i mua i te tere o 0.8m / s. I muri, whakaahua i te mea e taea e kite koe a tawhio noa koe. Ano hoki, tukua mai ki ahau taipitopito e pā ana ki to koutou arotahi o nāianei me o koutou whawhe.",Maori,mi
+"Go to the location with coordinates (6, 0, 0). While there, turn 90 degrees to the right and describe what you can see around you. Afterwards, move 2.5 m forward at the speed of 0.8 m/s. Then, send me details about your current orientation and your coordinates. Finally, among your known destinations, head to the location where one can make administrative inquiries. Do not forget to send me a photo when you complete the tasks and return to the position (0, 0,0).","Haere ki te wāhi ki ngā taurangi (6, 0, 0). I reira, tahuri 90 here ki matau, ka whakaahua i te mea e kite ana koe i a koe. I muri, neke 2.5 m i mua i te tere o 0.8 m / s. Na, tukua mai ki ahau ngā taipitopito e pā ana ki to koutou arotahi o nāianei me o koutou taurangi. I te mutunga, i roto i to koutou ūnga mohiotia, haere ki te wāhi e taea te hanga uiui whakahaere. Kaua e wareware ki te tuku mai i ahau he whakaahua ina oti koe te mahi, ka hoki ki te tūnga (0, 0,0).",Maori,mi
+"How long would it take you to travel between the locations (2, 2, 0) and (0, -6, 0) at the speed of 2.88km/hr?","Kia pehea te roa o te haere i waenganui i nga waahi (2, 2, 0) me (0, -6, 0) i te tere o te 2.88km/h?",Maori,mi
+"Go to (2, -1, 0) at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","Haere ki te (2, -1, 0) i te 0.5 m/s, ka hurihia 90 nekehanga ki te maui, ka neke atu ki mua 1 mita.",Maori,mi
+"Move 2 meters forward at speed 0.3 m/s, turn right 45 degrees, then move 1 meter backward.","Haere 2 mita ki mua i te tere 0.3 m/s, huri ki te matau 45 nekehanga, ka neke 1 mita ki muri.",Maori,mi
+"Where are you right now, and what is your orientation?","Kei hea koe i tēnei wā, he aha hoki to whakaaro?",Maori,mi
+Navigate to the newly detected chair close to you.,Haere ki te tūru i kitea tata atu ki a koe.,Maori,mi
+Head to the secretary's office without exceeding 0.4 m/s.,"Haere ki te tari o te kaitirotiro, kaua e neke atu i te 0.4 m/s.",Maori,mi
+"Rotate 180 degrees at radius 0.5 meters and speed 0.25 m/s, then stop all movement.","Whakatika 180 nekehanga i te raia o 0.5 mita me te tere 0.25 m / s, ka mutu nga nekehanga katoa.",Maori,mi
+What objects do you see in front of you currently?,He aha ngā ahanoa e kite nei koe i tō aroaro i tēnei wā?,Maori,mi
+"Drive forward 1 meter, then rotate to face any detected with the highest probabilitiy.","Haere ki mua 1 mita, ka huri ki te anga ki tetahi e kitea ana me te tino tupono.",Maori,mi
+"Move back. Pause for 10s, then move in a sqaure pattern of length 3.5m.","Hurihia, tūpatohia mō te 10s, ka neke i roto i te tauira sqaure o te roa 3.5m.",Maori,mi
+Please take a picture of your surroundings and send it to me.,"Tena koa tangohia he whakaahua o to taiao, ka tonoa mai ki ahau.",Maori,mi
+"Among your known destinations, take me to the place where I can handle administrative tasks.","I roto i ō ūnga mōhio, kawea ahau ki te wāhi e taea ai e au te whakatutuki i ngā mahi whakahaere.",Maori,mi
+"Move forward 1.2 meters at speed 0.2 m/s, then turn left 90 degrees, then move backward 2 meters.","Haere whakamua 1.2 mita i te tere 0.2 m/s, ka huri ki te maui 90 nekehanga, ka neke hoki ki muri 2 mita.",Maori,mi
+"Go to the location x:-1, y:3, z:0 at max speed, then describe everything you detect there.","Haere ki te wāhi x:-1, y:3, z:0 i te tere mōrahi, ka whakaahua i nga mea katoa e kitea e koe i reira.",Maori,mi
+"Which direction are you facing, and what is your yaw angle in degrees?","He aha te aronga e anga ai koe, he aha tō koki i roto i ngā tohu?",Maori,mi
+Move front and then navigate to the workshop.,"Haere ki mua, ka rere ki te whare mahi.",Maori,mi
+Please rotate 45 degrees to the left and move 2 meters at 0.3 m/s.,"Tena koa hurihia te 45 nekehanga ki te taha maui, me te neke 2 mita i te 0.3 m/s.",Maori,mi
+"What is your maximum movement speed, and how far can you travel at 0.5m/s?","He aha tō tere neke tino nui, ā, he aha te tawhiti e taea ai e koe te haere i te 0.5m/s?",Maori,mi
+"Send me a live image, then list any potential obstacles you detect.","Tukuna mai he whakaahua ora, ka whakarārangitia ngā ārai ā-roto e kitea ana e koe.",Maori,mi
+Move backward 1.5 meters at 0.5 m/s and then turn 180 degrees.,"Haere ki muri 1.5 mita ki te 0.5 m/s, ka huri 180 nekehanga.",Maori,mi
+"Take me to the place where I can cook meals, but keep your speed under 0.4 m/s.","Ka kawea ahau ki te wahi e taea ai e au te tunu kai, engari kia iti iho i te 0.4 m/s to koutou tere.",Maori,mi
+"Rotate to face any detected chair, then move forward 1 meter at 0.2 m/s towards it.","Whakatika ki te anga ki tetahi tuuru kitea, ka neke atu ki mua 1 mita ki te 0.2 m / s ki reira.",Maori,mi
+Describe any object in your field of view right now.,Whakaahuatia tētahi ahanoa i tō āpure tirohanga i tēnei wā.,Maori,mi
+"Move forward 2 meters, rotate 90 degrees with radius 1 meter, then proceed another 2 meters.","Haere ki mua 2 mita, hurihia 90 nekehanga ki te raiahi 1 mita, ka haere ano 2 mita.",Maori,mi
+"Head to x:5, y:-2, z:0, and if you see a person there, stop in front of them.","Haere ki x:5, y:-2, z:0, a ki te kite koe i tetahi tangata i reira, mutu i mua i a ratou.",Maori,mi
+Which tasks are you capable of performing right now?,He aha ngā mahi e taea ana e koe i tēnei wā?,Maori,mi
+"Go to the kitchen quickly, then describe your surroundings once you arrive.","Haere wawe ki te kīhini, ka whakaahua i tō taiao i te taenga mai.",Maori,mi
+"Move forward 1 meter, move backward 1 meter, then turn left 90 degrees at speed 20 deg/s.","Haere ki mua 1 mita, neke ki muri 1 mita, ka huri ki te taha maui 90 nekehanga i te tere 20 deg/s.",Maori,mi
+"Navigate to the location x:1, y:4, z:0 at 0.3 m/s, rotate 180 degrees, and describe what you see.","Haere ki te wāhi x:1, y:4, z:0 i te 0.3 m/s, hurihia te 180 nekehanga, me te whakaahua i taau e kite nei.",Maori,mi
+Could you rotate to face any detected person and then approach it by 1.5 meters?,"Ka taea e koe te huri ki te kanohi ki tetahi tangata e kitea ana, ka whakatata atu ki a ia i te 1.5 mita?",Maori,mi
+Tell me your current orientation and coordinates.,Korero mai ki ahau i to whakatakotoranga me nga taunga o te wā.,Maori,mi
+"Turn right 45 degrees, stop all actions for 8 seconds, and then move forward for 2 meters at 0.2 m/s.","Whakatika ki te taha matau 45 nekehanga, whakamutu i nga mahi katoa mo te 8 hēkona, ka haere ki mua mo te 2 mita i te 0.2 m/s.",Maori,mi
+"Among your known destinations, take me to where I can print documents or manage printing tasks.","I roto i ō ūnga rongonui, kawea mai ahau ki te wāhi e taea ai e au te tā tuhinga, te whakahaere i ngā mahi tā.",Maori,mi
+"Perform a semicircle drive with radius 3 m for 180 degrees at 0.25 m/s, then stop.","Whakamahia he taraiwa hauraro me te raiahi 3 m mo te 180 nekehanga i te 0.25 m / s, ka mutu.",Maori,mi
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","Haere ki mua 2 mita i te 0.4 m/s, huri ki te taha matau 90 nekehanga, ka whakaahua i ngā ahanoa e kitea ana e koe.",Maori,mi
+"Go to x:-3, y:2, z:0, then rotate 90 degrees left, then move 1.5 meters forward at 0.2 m/s.","Haere ki x:-3, y:2, z:0, ka hurihia 90 nekehanga ki te taha maui, ka neke atu ki te 1.5 mita ki mua i te 0.2 m/s.",Maori,mi
+Please show me an image of your front view now.,Tena koa whakaaturia mai ki ahau he whakaahua o to tirohanga o mua.,Maori,mi
+What company built you and what are your capabuilities?,"He aha te kamupene i hanga ai koe, he aha hoki ou kaha?",Maori,mi
+Drive in a circular path of radius 2 m for 360 degrees at speed 0.3 m/s.,Whakahaerehia i roto i te ara porowhita o te raia 2 m mo te 360 tohu i te tere 0.3 m/s.,Maori,mi
+"Where are you right now, and what direction are you facing?","Kei hea koe i tēnei wā, ā, he aha te huarahi kei te anga atu nei koe?",Maori,mi
+"Navigate to the corridor at your maximum speed, then rotate in place for 180 degrees.","Haere ki te ara i tō tere tino, ka hurihia ki te 180 nekehanga.",Maori,mi
+Send an image of your surroundings and list any humans or chairs you detect.,"Tukuna he whakaahua o tō taiao me te whakarārangi i ngā tāngata, i ngā tūru rānei e kitea ana e koe.",Maori,mi
+"Go to coordinates x:2, y:2, z:0. While there, turn 90 degrees left and move 1.5 m forward at 0.8 m/s. Then describe what you see, and tell me your orientation and coordinates. Finally, among the named destinations, go where I can cook food.","Haere ki ngā taurangi x:2, y:2, z:0. I reira, hurihia 90 nekehanga ki te taha maui, neke 1.5 m ki mua i te 0.8 m/s. Ka whakaahuahia e koe taau e kite nei, ka korero mai ki ahau i to whakatakotoranga me ō taurangi. Hei whakamutunga, i roto i nga waahi kua whakahuatia, haere ki te wahi ka taea e au te tunu kai.",Maori,mi
+"Move forward 3 meters at 0.25 m/s, rotate 360 degrees with radius 1 meter, then stop.","Haere ki mua 3 mita ki te 0.25 m/s, huri 360 nekehanga ki te irawhiti o te 1 mita, ka mutu.",Maori,mi
+"What is your yaw angle right now, and how many objects can you see?","He aha tō koki tākai i tēnei wā, ā, e hia ngā mea e kite ana koe?",Maori,mi
+Head to the workshop and describe what you can see there.,"Haere ki te whare mahi, me whakaahua i ngā mea e kitea ana e koe i reira.",Maori,mi
+"Rotate 180 degrees at speed 30 deg/s, then move backward 2 meters at 0.3 m/s.","Whakatika 180 nekehanga i te tere 30 deg/s, ka neke atu ki muri 2 mita i te 0.3 m/s.",Maori,mi
+"Stop all motion after moving right for 2m, then send me details about your current location and any visible obstacles.","Whakamutua te nekehanga katoa i muri i te neke tika mo te 2 mita, ka tuku mai ki ahau ngā taipitopito e pā ana ki to koutou wāhi o nāianei me ngā ārai kitea.",Maori,mi
+"Please navigate to x:0, y:0, z:0 at a speed of 0.4 m/s, then rotate 90 degrees to the right.","Tena koa haere ki x:0, y:0, z:0 i te tere o te 0.4 m/s, ka huri 90 nekehanga ki matau.",Maori,mi
+"Among your possible destinations, pick the one related to answering inquiries about administrative tasks and move there now.","I roto i ō ūnga e taea ana, tīpakohia te mea e pā ana ki te whakautu i ngā uiui e pā ana ki ngā mahi whakahaere, a neke atu ki reira i tēnei wā.",Maori,mi
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'person', and approach it by 1 meter.","Haere ki mua 2 mita ki te 0,2 m/s, ka huri ki te kanohi i te 'tangata' kua kitea tata nei, ka whakatata ki a ia i te 1 mita.",Maori,mi
+Tell me about yourself in Chinese. Which company built you and what can you do?,"Korero mai ki ahau mo koe i te reo Hainamana. He aha te kamupene i hanga i a koe, a he aha taau e taea ai?",Maori,mi
+"Move to coordinate x:3, y:-4, z:0, wait for 10s, and then turn left. Report what you can see within your view. Finally, head to the location where I can enjoy meals and refreshments.","Haere ki te whakatikatika x:3, y:-4, z:0, tatari ki te 10s, ka tahuri ki te maui. pūrongo e taea e koe te kite i roto i to koutou tirohanga. I te mutunga, te ara ki te wāhi e taea e ahau te oaoa i te kai me te whakawera.",Maori,mi
+There is network connection problem around here. Could you take me to where I can maintain the server equipment,He raruraru hononga whatunga kei konei.,Maori,mi
+"Go to coordinates (2,2,0), turn left 90°, walk forward 1.5 meters at 0.8 m/s. After that, please share your location, orientation, and describe any surroundings you observe.","Haere ki ngā taurangi (2,2,0), hurihia ki te taha maui 90°, haere ki mua 1.5 mita i te 0.8 m/s. Muri iho, tēnā, kōrerohia tō wāhi, te aronga, me te whakaahua i ngā taiao e kite ana koe.",Maori,mi
+Where can I get information about you?,Kei hea ahau e whiwhi ai i ngā mōhiohio mō koe?,Maori,mi
+Send me a photo of what you can see around you,Tukuna mai ki ahau he whakaahua o nga mea e kitea ana e koe i a koe,Maori,mi
+"Move in a rectangular pattern of length 4m and breath 2.5m. Pause for 10s after completion, then return to the location x = 0, y=0, and z = 0.","Haere i roto i te tauira tapatoru o te roa 4m me te manawa 2.5m. Pahu mo 10s i muri i te whakaoti, ka hoki ki te wāhi x = 0, y = 0, me z = 0.",Maori,mi
+"Go to the location (0,0,0)","Haere ki te wāhi (0,0,0)",Maori,mi
+Move forward 5 meters at a speed of 0.8 m/s.,Haere ki mua 5 mita i te tere o 0.8 m / s.,Maori,mi
+"Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in the locations for 10 seconds each. When finished, return to the starting position. I assume that you started at (0,0,0)","Haere ki nga waahi me nga taurangi (2,2,0) me (0,6,0). Noho ki nga waahi mo te 10 hēkona ia. Ka mutu, hoki ki te waahi tiimata.",Maori,mi
+Move backwards at a speed of 100 centimeters per second until you reach a distance of 3000 millimeters.,"Haere ki muri i te tere o te 100 sentimita i te rua, kia tae atu koe ki te tawhiti o te 3000 milimeta.",Maori,mi
+"Turn left and travel 0.04km with your maximum speed.  When finished, return to the location x:0,y:0,z:0.","Whakatika ki te maui, haere 0.04km ki to koutou tere tino.",Maori,mi
+"Among the destinations you can navigate to, take me to where I can cook food","I roto i nga waahi ka taea e koe te rere ki, kawea ahau ki te wahi ka taea e au te tunu kai",Maori,mi
+"Move diagonally at one meter per second for 3.5 meters, thereafter make a circular movement with a radius of 1.5 meters at your minimum speed.","Haere i te taha o te mita i te rua mō te 3.5 mita, muri i te mahi i te nekehanga porowhita ki te irawhiti o te 1.5 mita i tō tere iti rawa.",Maori,mi
+Rotate 360 degrees and move in a rectangular pattern of length 9.8ft and breadth 59 inches,"Whakatika 360 tohu, me te neke i roto i te tauira tapatoru o te roa 9.8ft me te whanui 59 inihi",Maori,mi
+"Turn left 45 degrees and proceed straight for 5 meters. Pause for 10 seconds, half of the distance","Whakatika ki te taha maui 45 nekehanga, haere tika mo te 5 mita.",Maori,mi
+"Could you please tell me your orientation? Also, tell me what direction are you facing?",Ka taea e koe te korero mai ki ahau i to whakaaro?,Maori,mi
+"Among you known destinations, take me to where I can attend meetings, presentations, or conferences","I roto i o koutou ūnga rongonui, kawea ahau ki te wahi e taea e ahau te haere ki ngā hui, whakaaturanga, ranei huihuinga",Maori,mi
+"Now it is my break time and I want to enjoy nature . Among your known destinations, could you take me to where I can do that, and then come back to your charge station (0,0,0)","Na ko toku wa okiokinga, me te hiahia ahau ki te oaoa. i roto i koutou ūnga mohiotia, taea e koe te kawea ahau ki te wahi e taea e ahau te mahi i taua, a ka hoki ki to koutouihana utu (0,0,0)",Maori,mi
+Is there a place among your known destinations that one can attend to personal hygiene?,He wahi rānei i roto i ō rātau ūnga e mōhiotia ana e taea ai te haere ki te horoi iho?,Maori,mi
+"Advance one and half meters, then rotate 90 degrees left.","Kia kotahi me te hawhe mita te tōmuri, ka hurihia 90 nekehanga ki te taha maui.",Maori,mi
+There are smokes coming from the kitchen. Could you go there and tell me what you can see. Do not forget to send me photo of the surrounding immediately you get there,"Kei te haere mai te rūma i te kīhini. Ka taea e koe te haere ki reira, ka korero ki ahau i te mea e taea e koe te kite. Kaua e wareware ki te tuku mai ki ahau whakaahua o te taiao i te wa e tae koe ki reira",Maori,mi
+"Go to x:2, y:-1, z:0 at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","Haere ki x:2, y:-1, z:0 i te 0.5 m/s, ka huri 90 nekehanga ki te maui, ka neke atu ki mua 1 mita.",Maori,mi
+"Advance 2 meters at 0.3 m/s, rotate 45° to the right, and then reverse for 1 meter.","Kia 2 mita te tere o te 0.3 m/s, hurihia te 45° ki te taha matau, ka hurihia te mita kotahi.",Maori,mi
+"Where are you right now, and what is your orientation?","Kei hea koe i tēnei wā, he aha hoki to whakaaro?",Maori,mi
+Navigate to the newly detected sofa in the living area.,Haere ki te sofa hou i kitea i roto i te wāhi noho.,Maori,mi
+Head to the secretary's office without exceeding 0.4 m/s.,"Haere ki te tari o te kaitirotiro, kaua e neke atu i te 0.4 m/s.",Maori,mi
+"Rotate 180 degrees at radius 2 meters and speed 0.25 m/s, then stop all movement.","Whakatika 180 nekehanga i te raia 2 mita me te tere 0.25 m / s, ka mutu nga nekehanga katoa.",Maori,mi
+Can you tell me which objects are directly in front of you now?,Ka taea e koe te korero mai ki ahau ko wai nga taonga kei to aroaro tonu i tenei wa?,Maori,mi
+"Drive forward 1 meter, then rotate to face the lamp you just detected.","Haere ki mua 1 mita, ka huri ki te rama i kitea e koe.",Maori,mi
+"Stop everything you are doing right now, and head to Prof.'s office.","Kati nga mea katoa e mahi nei koe, a haere ki te tari o te Purofesa.",Maori,mi
+Kindly capture an image of your current environment and send it over.,"Kia mau ki tētahi whakaahua o tō taiao o nāianei, ka tukuna atu.",Maori,mi
+"Among your known destinations, take me to the place where I can work on metal cutting task","I roto i o koutou ūnga mohiotia, kawea ahau ki te wahi e taea e ahau te mahi i runga i te mahi tapahi whakarewa",Maori,mi
+"Move forward 3 meters at speed 0.2 m/s, then turn left 90 degrees.","Haere ki mua 3 mita i te tere 0.2 m/s, ka huri ki te taha maui 90 nekehanga.",Maori,mi
+"Go to the location (-1,3,0) at max speed, then describe everything you detect there.","Haere ki te wāhi (-1,3,0) i te tere mōrahi, ka whakaahua i nga mea katoa e kitea ana e koe i reira.",Maori,mi
+"Which direction are you facing, and what is your yaw angle in degrees?","He aha te aronga e anga ai koe, he aha tō koki i roto i ngā tohu?",Maori,mi
+Please turn right and move 2 meters at 0.3 m/s,"Tena koa huri ki matau, me neke 2 mita ki te 0.3 m/s",Maori,mi
+What is your maximum movement speed?,He aha tō tere neke nui?,Maori,mi
+"Send me a live image, then list any potential obstacles you detect.","Tukuna mai he whakaahua ora, ka whakarārangitia ngā ārai ā-roto e kitea ana e koe.",Maori,mi
+"Reverse for four meters at 0.5 m/s, then rotate 180°.","Whakatikahia mo te wha mita i te 0.5 m/s, ka huri 180°.",Maori,mi
+"Rotate to face the newly detected chair, then move forward 1 meter at 0.2 m/s.","Whakatika ki te kanohi ki te tūru i kitea hou, ka neke atu ki mua 1 mita i te 0,2 m/s.",Maori,mi
+Describe any humans in your field of view right now.,Whakaahuatia tētahi tangata i tō tirohanga i tēnei wā.,Maori,mi
+"Travel ahead for 2 meters, turn 90° using a 1-meter radius arc, then continue forward 2 more meters.","Haere ki mua mō te 2 mita, huri 90° mā te whakamahi i te anga 1 mita, ka haere tonu ki mua 2 mita atu.",Maori,mi
+"Navigate to (5, -2, 0); upon detecting any person present, halt right in front of them.","Haere ki (5, -2, 0); ka kitea e koe he tangata kei reira, tū tonu ki mua i a ratou.",Maori,mi
+Please list your currently available abilities or tasks you can carry out.,"Tena koa whakarārangitia ō kaha e wātea ana i tēnei wā, ngā mahi rānei ka taea e koe te whakatutuki.",Maori,mi
+"Please hurry to the kitchen; once you've arrived, provide a description of what you see.","Tena koa kia tere ki te kīhini; ka tae koe, whakaaturia he whakaahua mo taau e kite nei.",Maori,mi
+"Go forward 1 meter, then reverse for 1 meter, and finally rotate left 90° at a rate of 20 deg/s.","Haere ki mua 1 mita, ka hurihia kia 1 mita, a, i te mutunga, hurihia ki te taha maui 90 ° i te tere o te 20 deg/s.",Maori,mi
+"Proceed to (1,4,0) at 0.3 m/s, execute a 180° rotation, and report your visual observations.","Haere ki te (1,4,0) ki te 0.3 m/s, mahia he hurihanga 180°, me te pūrongo i ō kitenga.",Maori,mi
+Could you rotate to face the lamp in the corner and then approach it by 1.5 meters?,"Ka taea e koe te huri ki te mata o te rama i te kokonga, ka whakatata atu ki a ia i te 1.5 mita?",Maori,mi
+"Could you provide your current position and orientation, please?","Ka taea e koe te whakarato i tō tūnga me tō aronga o nāianei, tēnā?",Maori,mi
+"Stop all actions, then turn right 45 degrees and move 2 meters at 0.2 m/s.","Whakamutua ngā mahi katoa, ka huri ki te taha matau 45 nekehanga, ka neke 2 mita i te 0.2 m/s.",Maori,mi
+"Among your known destinations, take me to where I can wash my hands.","I roto i o koutou ūnga rongonui, kawea ahau ki te wahi e taea e ahau horoi i oku ringa.",Maori,mi
+"Drive in a 180° arc with a 3-meter radius at 0.25 m/s, then come to a complete stop.","Haere i roto i te 180 ° aroka ki te 3 mita te raia o te 0.25 m / s, ka haere ki te mutu mutu.",Maori,mi
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","Haere ki mua 2 mita i te 0.4 m/s, huri ki te taha matau 90 nekehanga, ka whakaahua i ngā ahanoa e kitea ana e koe.",Maori,mi
+"Head to (-3, 2, 0). Turn left 90° there, then move forward 1.5 m at 0.2 m/s.","Te upoko ki (-3, 2, 0). tahuri ki te maui 90 ° i reira, ka neke atu ki mua 1.5 m i te 0.2 m / s.",Maori,mi
+Kindly provide a snapshot of what is currently in front of you.,Kia pai ki te whakaatu i te mea kei mua i a koe.,Maori,mi
+"If you see a 'trash bin', navigate to it and stop 0.5 meters away.","Mena ka kite koe i tētahi 'tōpaki paru', haere ki reira, ka mutu i te 0.5 mita te tawhiti.",Maori,mi
+Circle around a 1-meter radius for a full 360° at 1 m/s.,Whakatika a tawhio noa i te 1 mita te rawhiti mo te 360 ° tonu i te 1 m / s.,Maori,mi
+Please share your location and your heading direction at this moment.,Tena koa kia korerotia tō wāhi me tō aronga i tēnei wā.,Maori,mi
+"Go to the corridor at top speed, then turn around 180° on the spot.","Haere ki te ara i te tere tino tere, ka huri 180° i te wahi.",Maori,mi
+"Please capture and send a photo of the area, and note if you see any people or chairs.","Tena koa, mau ki te whakaahua, tuku hoki i tētahi whakaahua o te rohe, me te mōhio mēnā ka kite koe i ētahi tāngata, i ngā tūru rānei.",Maori,mi
+"Travel to (2,2,0), rotate left 90°, advance 1.5 m at 0.8 m/s, then explain your surroundings, orientation, and location. Lastly, proceed to the place designated for cooking.","Haere ki te (2,2,0), hurihia ki te taha maui 90°, haere ki mua 1.5 m ki te 0.8 m/s, ka whakamārama i to taiao, te aronga, me te wāhi.",Maori,mi
+"Advance 3 meters at 0.25 m/s, make a full 360° rotation around a 1-meter radius, and then halt.","Kia 3 mita te tere o te 0.25 m/s, kia 360° te huri huri huri noa i te rawhiti o te mita kotahi, ka mutu.",Maori,mi
+Please state your current yaw angle and the count of objects in your vision.,"Tena koa, whakaaturia tō koki whao o nāianei me te maha o ngā ahanoa i tō tirohanga.",Maori,mi
+Head to the newly detected storage box in the workshop and stop right in front of it.,"Haere ki te pouaka rokiroki hou i kitea i roto i te whare mahi, ka mutu i mua i a ia.",Maori,mi
+"Spin around 180° at 30 deg/s, then reverse 2 meters at 0.3 m/s.","Whakatika a tawhio noa 180 ° i te 30 deg/s, ka hurihia e 2 mita i te 0.3 m/s.",Maori,mi
+"Stop all motion, then send me details about your current location and any visible obstacles.","Whakamutua te nekehanga katoa, ka tuku mai ki ahau ngā taipitopito mō tō wāhi o nāianei me ngā ārai e kitea ana.",Maori,mi
+"Go to (0,0,0) at 0.4 m/s, then execute a 90° right turn.","Haere ki (0,0,0) ki te 0.4 m/s, ka whakahaere i te 90 ° huri ki matau.",Maori,mi
+"Among your possible destinations, pick the one related to answering inquiries and move there now.","I roto i ō wāhi e taea ana, tīpakohia te mea e pā ana ki te whakautu i ngā uiui, ka neke atu ki reira i tēnei wā.",Maori,mi
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'plant', and approach it by 1 meter.","Haere ki mua 2 mita ki te 0,2 m/s, ka huri ki te kanohi i te 'pū' i kitea tata nei, ka whakatata ki a ia i te 1 mita.",Maori,mi
+Send me your current coordinates.,Tukuna mai ki ahau ō ō ō ōrite ōrite.,Maori,mi
+"Perform a 270-degree rotation. Then, move in a V-shape of lengths 200cm each",Whakamahia he huringa 270-tuuru. Ka neke i roto i te V-taahua o roa 200cm ia,Maori,mi
+"Step back by half a meter. Take a snapshot of what's ahead, and describe what you can see.","Hurihia he mita te tawhiti, tangohia he whakaahua o te mea kei mua, me whakaahua i te mea e kitea ana e koe.",Maori,mi
+"Describe what can you detect with your field of view. Then, walk towards any of the detected object and stop 1 meter before it.","Whakaahuahia ngā mea ka kitea e koe mā tō āpure tirohanga, ka haere ki tētahi o ngā mea e kitea ana, ka mutu i te mita i mua i a ia.",Maori,mi
+Head to the corridor. Rotate to face south which is 90 degrees to the left.,"Haere ki te ara, huri ki te tonga, 90 nekehanga ki te taha maui.",Maori,mi
+"Assuming your start position is (0,0,0). Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in each location for 10 seconds. When finished, return to the starting position.","Kia whakaaro ko to waahi tiimata ko (0,0,0). Haere ki nga waahi me nga taatai (2,2,0) me (0,6,0). Noho i ia waahi mo te 10 hēkona. Ka mutu, hoki ki te waahi tiimata.",Maori,mi
+"I want you to move backwards at 100 centimetres per second until you reach a distance of 3000 millimetres. When you reach there, send me a photo of what you can see in front of you.",E hiahia ana ahau kia neke koe ki muri i te 100 sentimita ia tuarua kia tae koe ki te tawhiti o 3000 milimita.,Maori,mi

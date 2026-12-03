@@ -1,0 +1,81 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reli"
+dynamic = ["version"]
+description = "ReLI: cross-lingual language-to-action grounding for human-robot interaction"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [
+  { name = "Linus Nwankwo", email = "linus.nwankwo@unileoben.ac.at" },
+]
+keywords = ["robotics", "human-robot interaction", "multilingual", "LLM", "open-vocabulary perception", "ROS"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Operating System :: OS Independent",
+  "Intended Audience :: Science/Research",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+  "numpy>=1.24",
+  "pydantic>=2.6",
+  "pyyaml>=6.0",
+  "openai>=1.40",
+]
+
+[project.optional-dependencies]
+anthropic = ["anthropic>=0.40"]
+gemini = ["google-genai>=1.0"]
+# Open-vocabulary perception (SAM 3, Grounding DINO, OWLv2, CLIP/SigLIP 2, depth models)
+vision = ["torch>=2.3", "torchvision>=0.18", "transformers>=5.0", "pillow>=10", "opencv-python-headless>=4.9"]
+yolo = ["ultralytics>=8.3", "opencv-python-headless>=4.9"]
+realsense = ["pyrealsense2"]
+ros = ["roslibpy>=2.0"]
+web = ["fastapi>=0.110", "uvicorn[standard]>=0.29", "python-multipart>=0.0.9", "opencv-python-headless>=4.9"]
+speech = ["faster-whisper>=1.0"]
+embeddings = ["sentence-transformers>=3.0"]
+all = ["reli[anthropic,gemini,vision,ros,web,speech]"]
+dev = ["pytest>=8", "ruff>=0.6", "httpx>=0.27", "fastapi>=0.110", "python-multipart>=0.0.9"]
+docs = ["sphinx>=8.0", "sphinx-rtd-theme>=3.0", "myst-parser>=4.0", "sphinx-copybutton>=0.5"]
+
+[project.scripts]
+reli = "reli.cli:main"
+
+[project.urls]
+Homepage = "https://linusnep.github.io/ReLI/"
+Documentation = "https://linusnep.github.io/ReLI/"
+Repository = "https://github.com/LinusNEP/ReLI"
+Issues = "https://github.com/LinusNEP/ReLI/issues"
+Changelog = "https://github.com/LinusNEP/ReLI/blob/main/CHANGELOG.md"
+Paper = "https://arxiv.org/abs/2505.01862"
+
+[tool.setuptools.dynamic]
+version = { attr = "reli.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+reli = ["resources/*.yaml", "web/static/*", "configs/*.yaml", "benchmarks/*.jsonl", "benchmarks/*.jsonl.gz"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+src = ["src", "tests"]
+extend-exclude = ["docs/conf.py"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF"]
+ignore = ["RUF001", "RUF002", "RUF003", "SIM105"]

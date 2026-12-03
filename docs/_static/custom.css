@@ -1,0 +1,27 @@
+/* ReLI documentation */
+.wy-nav-content { max-width: 960px; }
+
+/* Side-by-side figures */
+.reli-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem;
+             margin: 1rem 0 1.5rem; }
+.reli-grid figure { margin: 0; }
+.reli-grid img { width: 100%; height: auto; border-radius: 6px; }
+.reli-grid figcaption, figure .caption { font-size: 0.9em; color: #555; text-align: center; }
+
+/* Videos */
+.reli-video-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+                   gap: 1rem; margin: 1rem 0 1.5rem; }
+.reli-video-grid figure { margin: 0; }
+.reli-video-grid figure:first-child { grid-column: 1 / -1; }
+.reli-video-grid iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 6px; background: #000; }
+.reli-video-grid figcaption { font-size: 0.9em; color: #555; text-align: center; }
+
+/* Headline numbers */
+.reli-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: .75rem;
+              margin: 1rem 0 1.5rem; }
+.reli-stats div { border: 1px solid #e1e4e5; border-radius: 6px; padding: .6rem .8rem; text-align: center; }
+.reli-stats b { display: block; font-size: 1.5em; color: #2980b9; }
+.reli-stats span { font-size: .85em; color: #555; }
+
+/* Badges row */
+.reli-badges img { margin: 0 .2rem .3rem 0; }

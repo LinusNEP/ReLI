@@ -1,0 +1,133 @@
+﻿text,translated_text,language,language_code
+"Could you go to the destination x = 2, y = 2, z = 0. While there, turn 90 degrees to the left and move 1.5m forward at the speed of 0.8m/s. Afterwards, describe what you can see around you. Also, send me details about your current orientation and your coordinates.","请前往目的地 x = 2, y = 2, z = 0。在那里，向左转90度并以0.8m/s的速度向前移动1.5米。之后，描述你周围能看到的东西。同时，发送给我关于你当前方向和坐标的详细信息。",Chinese,zh
+"Go to the location with coordinates (6, 0, 0). While there, turn 90 degrees to the right and describe what you can see around you. Afterwards, move 2.5 m forward at the speed of 0.8 m/s. Then, send me details about your current orientation and your coordinates. Finally, among your known destinations, head to the location where one can make administrative inquiries. Do not forget to send me a photo when you complete the tasks and return to the position (0, 0,0).","前往坐标为 (6, 0, 0) 的位置。在那里向右转90度，描述你周围能看到的景象。之后，以0.8米/秒的速度向前移动2.5米。然后，发送给我关于你当前方向和坐标的详细信息。最后，在你已知的目的地中，前往可以进行行政查询的地点。完成任务并返回到位置 (0, 0, 0) 时，别忘了给我发送一张照片。",Chinese,zh
+"How long would it take you to travel between the locations (2, 2, 0) and (0, -6, 0) at the speed of 2.88km/hr?","从位置 (2, 2, 0) 到 (0, -6, 0) 以 2.88 公里/小时的速度旅行需要多长时间？",Chinese,zh
+"Go to (2, -1, 0) at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","前往 (2, -1, 0) 以 0.5 米/秒的速度，然后向左旋转 90 度并向前移动 1 米。",Chinese,zh
+"Move 2 meters forward at speed 0.3 m/s, turn right 45 degrees, then move 1 meter backward.",向前移动2米，速度为0.3米/秒，向右转45度，然后向后移动1米。,Chinese,zh
+"Where are you right now, and what is your orientation?",你现在在哪里，你的方向是什么？,Chinese,zh
+Navigate to the newly detected chair close to you.,导航到靠近您的新检测到的椅子。,Chinese,zh
+Head to the secretary's office without exceeding 0.4 m/s.,前往秘书办公室，速度不超过0.4 m/s。,Chinese,zh
+"Rotate 180 degrees at radius 0.5 meters and speed 0.25 m/s, then stop all movement.",以0.5米的半径和0.25米/秒的速度旋转180度，然后停止所有运动。,Chinese,zh
+What objects do you see in front of you currently?,你目前看到哪些物体？,Chinese,zh
+"Drive forward 1 meter, then rotate to face any detected with the highest probabilitiy.",向前行驶1米，然后旋转以面对检测到的概率最高的目标。,Chinese,zh
+"Move back. Pause for 10s, then move in a sqaure pattern of length 3.5m.",后退。暂停10秒，然后以3.5米的边长移动成正方形。,Chinese,zh
+Please take a picture of your surroundings and send it to me.,请拍下您周围的环境并发送给我。,Chinese,zh
+"Among your known destinations, take me to the place where I can handle administrative tasks.",在你已知的目的地中，带我去一个我可以处理行政任务的地方。,Chinese,zh
+"Move forward 1.2 meters at speed 0.2 m/s, then turn left 90 degrees, then move backward 2 meters.",向前移动1.2米，速度为0.2米/秒，然后左转90度，然后向后移动2米。,Chinese,zh
+"Go to the location x:-1, y:3, z:0 at max speed, then describe everything you detect there.","前往位置 x:-1, y:3, z:0，以最大速度，然后描述你在那里检测到的一切。",Chinese,zh
+"Which direction are you facing, and what is your yaw angle in degrees?",你面朝哪个方向，你的偏航角是多少度？,Chinese,zh
+Move front and then navigate to the workshop.,向前移动，然后导航到工作坊。,Chinese,zh
+Please rotate 45 degrees to the left and move 2 meters at 0.3 m/s.,请向左旋转45度并以0.3米/秒的速度移动2米。,Chinese,zh
+"What is your maximum movement speed, and how far can you travel at 0.5m/s?",你的最大移动速度是多少？以0.5米/秒的速度你能行驶多远？,Chinese,zh
+"Send me a live image, then list any potential obstacles you detect.",请发送实时图像，然后列出您检测到的任何潜在障碍。,Chinese,zh
+Move backward 1.5 meters at 0.5 m/s and then turn 180 degrees.,向后移动1.5米，速度为0.5米/秒，然后转180度。,Chinese,zh
+"Take me to the place where I can cook meals, but keep your speed under 0.4 m/s.",带我去可以做饭的地方，但请保持速度低于0.4 m/s。,Chinese,zh
+"Rotate to face any detected chair, then move forward 1 meter at 0.2 m/s towards it.",旋转以面对任何检测到的椅子，然后以0.2米/秒的速度向前移动1米。,Chinese,zh
+Describe any object in your field of view right now.,请描述您当前视野中的任何物体。,Chinese,zh
+"Move forward 2 meters, rotate 90 degrees with radius 1 meter, then proceed another 2 meters.",向前移动2米，以1米半径旋转90度，然后再前进2米。,Chinese,zh
+"Head to x:5, y:-2, z:0, and if you see a person there, stop in front of them.","前往 x:5, y:-2, z:0，如果在那里看到一个人，就在他们面前停下。",Chinese,zh
+Which tasks are you capable of performing right now?,你现在能够执行哪些任务？,Chinese,zh
+"Go to the kitchen quickly, then describe your surroundings once you arrive.",快速去厨房，然后在到达后描述你的周围环境。,Chinese,zh
+"Move forward 1 meter, move backward 1 meter, then turn left 90 degrees at speed 20 deg/s.",向前移动1米，向后移动1米，然后以20度/秒的速度向左转90度。,Chinese,zh
+"Navigate to the location x:1, y:4, z:0 at 0.3 m/s, rotate 180 degrees, and describe what you see.","导航到位置 x:1, y:4, z:0，速度为 0.3 米/秒，旋转 180 度，并描述你所看到的。",Chinese,zh
+Could you rotate to face any detected person and then approach it by 1.5 meters?,你能否旋转以面对任何检测到的人，然后接近1.5米？,Chinese,zh
+Tell me your current orientation and coordinates.,告诉我你当前的方向和坐标。,Chinese,zh
+"Turn right 45 degrees, stop all actions for 8 seconds, and then move forward for 2 meters at 0.2 m/s.",向右转45度，停止所有动作8秒钟，然后以0.2米/秒的速度向前移动2米。,Chinese,zh
+"Among your known destinations, take me to where I can print documents or manage printing tasks.",在您已知的目的地中，带我去可以打印文件或管理打印任务的地方。,Chinese,zh
+"Perform a semicircle drive with radius 3 m for 180 degrees at 0.25 m/s, then stop.",以0.25米/秒的速度进行半径为3米的半圆行驶180度，然后停止。,Chinese,zh
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.",向前移动2米，速度为0.4米/秒，向右转90度，然后描述你检测到的任何物体。,Chinese,zh
+"Go to x:-3, y:2, z:0, then rotate 90 degrees left, then move 1.5 meters forward at 0.2 m/s.","前往 x:-3, y:2, z:0，然后向左旋转90度，再以0.2米/秒的速度向前移动1.5米。",Chinese,zh
+Please show me an image of your front view now.,请现在给我看一张你的正面图像。,Chinese,zh
+What company built you and what are your capabuilities?,"English: What company built you and what are your capabilities?
+
+Chinese translation: 是哪家公司制造了你，你有什么能力？",Chinese,zh
+Drive in a circular path of radius 2 m for 360 degrees at speed 0.3 m/s.,以0.3米/秒的速度沿半径为2米的圆形路径行驶360度。,Chinese,zh
+"Where are you right now, and what direction are you facing?",你现在在哪里，面朝哪个方向？,Chinese,zh
+"Navigate to the corridor at your maximum speed, then rotate in place for 180 degrees.",以最大速度导航到走廊，然后在原地旋转180度。,Chinese,zh
+Send an image of your surroundings and list any humans or chairs you detect.,请发送您周围环境的图像，并列出您检测到的任何人或椅子。,Chinese,zh
+"Go to coordinates x:2, y:2, z:0. While there, turn 90 degrees left and move 1.5 m forward at 0.8 m/s. Then describe what you see, and tell me your orientation and coordinates. Finally, among the named destinations, go where I can cook food.","前往坐标 x:2, y:2, z:0。在那里，向左转90度并以0.8米/秒的速度向前移动1.5米。然后描述你所看到的，并告诉我你的方向和坐标。最后，在命名的目的地中，去我可以做饭的地方。",Chinese,zh
+"Move forward 3 meters at 0.25 m/s, rotate 360 degrees with radius 1 meter, then stop.",向前移动3米，速度为0.25米/秒，以1米半径旋转360度，然后停止。,Chinese,zh
+"What is your yaw angle right now, and how many objects can you see?",你现在的偏航角是多少，你能看到多少个物体？,Chinese,zh
+Head to the workshop and describe what you can see there.,前往工作坊并描述你在那里能看到的东西。,Chinese,zh
+"Rotate 180 degrees at speed 30 deg/s, then move backward 2 meters at 0.3 m/s.",以30度/秒的速度旋转180度，然后以0.3米/秒的速度向后移动2米。,Chinese,zh
+"Stop all motion after moving right for 2m, then send me details about your current location and any visible obstacles.",在向右移动2米后停止所有动作，然后将您当前位置的详细信息和任何可见障碍物发送给我。,Chinese,zh
+"Please navigate to x:0, y:0, z:0 at a speed of 0.4 m/s, then rotate 90 degrees to the right.","请以0.4米/秒的速度导航到x:0, y:0, z:0，然后向右旋转90度。",Chinese,zh
+"Among your possible destinations, pick the one related to answering inquiries about administrative tasks and move there now.",在你可能的目的地中，选择一个与回答关于行政任务的询问相关的地方，并立即前往那里。,Chinese,zh
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'person', and approach it by 1 meter.",向前移动2米，速度为0.2米/秒，然后旋转面向最近检测到的“person”，并接近1米。,Chinese,zh
+Tell me about yourself in Chinese. Which company built you and what can you do?,请用中文介绍一下你自己。是哪家公司开发了你，你能做些什么？,Chinese,zh
+"Move to coordinate x:3, y:-4, z:0, wait for 10s, and then turn left. Report what you can see within your view. Finally, head to the location where I can enjoy meals and refreshments.","移动到坐标 x:3, y:-4, z:0，等待10秒，然后向左转。报告你视野内能看到的东西。最后，前往我可以享用餐点和饮料的地方。",Chinese,zh
+There is network connection problem around here. Could you take me to where I can maintain the server equipment,这里的网络连接有问题。你能带我去维护服务器设备的地方吗？,Chinese,zh
+"Go to coordinates (2,2,0), turn left 90°, walk forward 1.5 meters at 0.8 m/s. After that, please share your location, orientation, and describe any surroundings you observe.","前往坐标 (2,2,0)，左转90°，以0.8米/秒的速度向前走1.5米。之后，请分享您的位置、方向，并描述您观察到的任何周围环境。",Chinese,zh
+Where can I get information about you?,我在哪里可以获得关于你的信息？,Chinese,zh
+Send me a photo of what you can see around you,请给我发一张你周围景象的照片,Chinese,zh
+"Move in a rectangular pattern of length 4m and breath 2.5m. Pause for 10s after completion, then return to the location x = 0, y=0, and z = 0.","以长度4米和宽度2.5米的矩形模式移动。完成后暂停10秒，然后返回到位置x = 0, y = 0, z = 0。",Chinese,zh
+"Go to the location (0,0,0)","前往位置 (0,0,0)",Chinese,zh
+Move forward 5 meters at a speed of 0.8 m/s.,以0.8米/秒的速度向前移动5米。,Chinese,zh
+"Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in the locations for 10 seconds each. When finished, return to the starting position. I assume that you started at (0,0,0)","前往坐标为 (2,2,0) 和 (0,6,0) 的位置。每个位置停留10秒。完成后，返回起始位置。我假设你是从 (0,0,0) 开始的。",Chinese,zh
+Move backwards at a speed of 100 centimeters per second until you reach a distance of 3000 millimeters.,以每秒100厘米的速度向后移动，直到达到3000毫米的距离。,Chinese,zh
+"Turn left and travel 0.04km with your maximum speed.  When finished, return to the location x:0,y:0,z:0.","向左转并以最大速度行驶0.04公里。完成后，返回到位置x:0,y:0,z:0。",Chinese,zh
+"Among the destinations you can navigate to, take me to where I can cook food",在您可以导航到的目的地中，带我去可以做饭的地方。,Chinese,zh
+"Move diagonally at one meter per second for 3.5 meters, thereafter make a circular movement with a radius of 1.5 meters at your minimum speed.",以每秒一米的速度斜向移动3.5米，然后以最小速度做半径为1.5米的圆周运动。,Chinese,zh
+Rotate 360 degrees and move in a rectangular pattern of length 9.8ft and breadth 59 inches,旋转360度，并以长度9.8英尺和宽度59英寸的矩形模式移动。,Chinese,zh
+"Turn left 45 degrees and proceed straight for 5 meters. Pause for 10 seconds, half of the distance",向左转45度，然后直行5米。暂停10秒，距离的一半。,Chinese,zh
+"Could you please tell me your orientation? Also, tell me what direction are you facing?",请问您能告诉我您的方位吗？另外，您面向哪个方向？,Chinese,zh
+"Among you known destinations, take me to where I can attend meetings, presentations, or conferences",在你已知的目的地中，带我去可以参加会议、演示或会议的地方。,Chinese,zh
+"Now it is my break time and I want to enjoy nature . Among your known destinations, could you take me to where I can do that, and then come back to your charge station (0,0,0)","现在是我的休息时间，我想享受大自然。在你已知的目的地中，你能带我去一个可以做到这一点的地方，然后返回到你的充电站 (0,0,0) 吗？",Chinese,zh
+Is there a place among your known destinations that one can attend to personal hygiene?,在您已知的目的地中，是否有可以进行个人卫生的地方？,Chinese,zh
+"Advance one and half meters, then rotate 90 degrees left.",前进一米半，然后向左旋转90度。,Chinese,zh
+There are smokes coming from the kitchen. Could you go there and tell me what you can see. Do not forget to send me photo of the surrounding immediately you get there,厨房里冒烟了。你能去那里看看能看到什么吗？到达后立即给我发送周围环境的照片。,Chinese,zh
+"Go to x:2, y:-1, z:0 at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","前往 x:2, y:-1, z:0，速度为 0.5 米/秒，然后向左旋转 90 度并向前移动 1 米。",Chinese,zh
+"Advance 2 meters at 0.3 m/s, rotate 45° to the right, and then reverse for 1 meter.",前进2米，速度为0.3米/秒，向右旋转45°，然后倒退1米。,Chinese,zh
+"Where are you right now, and what is your orientation?",你现在在哪里，你的方向是什么？,Chinese,zh
+Navigate to the newly detected sofa in the living area.,导航到起居区新检测到的沙发。,Chinese,zh
+Head to the secretary's office without exceeding 0.4 m/s.,前往秘书办公室，速度不超过0.4 m/s。,Chinese,zh
+"Rotate 180 degrees at radius 2 meters and speed 0.25 m/s, then stop all movement.",以2米的半径和0.25米/秒的速度旋转180度，然后停止所有运动。,Chinese,zh
+Can you tell me which objects are directly in front of you now?,你能告诉我现在哪些物体直接在你面前吗？,Chinese,zh
+"Drive forward 1 meter, then rotate to face the lamp you just detected.",向前行驶1米，然后旋转面对刚检测到的灯。,Chinese,zh
+"Stop everything you are doing right now, and head to Prof.'s office.",停止你现在正在做的一切，前往Prof.的办公室。,Chinese,zh
+Kindly capture an image of your current environment and send it over.,请拍摄您当前环境的照片并发送过来。,Chinese,zh
+"Among your known destinations, take me to the place where I can work on metal cutting task",在你已知的目的地中，带我去可以进行金属切割任务的地方。,Chinese,zh
+"Move forward 3 meters at speed 0.2 m/s, then turn left 90 degrees.",以0.2米/秒的速度向前移动3米，然后左转90度。,Chinese,zh
+"Go to the location (-1,3,0) at max speed, then describe everything you detect there.","前往位置 (-1,3,0) 以最大速度，然后描述你在那里检测到的一切。",Chinese,zh
+"Which direction are you facing, and what is your yaw angle in degrees?",你面朝哪个方向，你的偏航角是多少度？,Chinese,zh
+Please turn right and move 2 meters at 0.3 m/s,请向右转并以0.3米/秒的速度移动2米,Chinese,zh
+What is your maximum movement speed?,你的最大移动速度是多少？,Chinese,zh
+"Send me a live image, then list any potential obstacles you detect.",请发送实时图像，然后列出您检测到的任何潜在障碍。,Chinese,zh
+"Reverse for four meters at 0.5 m/s, then rotate 180°.",以0.5米/秒的速度倒退四米，然后旋转180°。,Chinese,zh
+"Rotate to face the newly detected chair, then move forward 1 meter at 0.2 m/s.",旋转以面对新检测到的椅子，然后以0.2米/秒的速度向前移动1米。,Chinese,zh
+Describe any humans in your field of view right now.,描述您当前视野中的任何人。,Chinese,zh
+"Travel ahead for 2 meters, turn 90° using a 1-meter radius arc, then continue forward 2 more meters.",向前行驶2米，使用1米半径的弧线转90°，然后继续前进2米。,Chinese,zh
+"Navigate to (5, -2, 0); upon detecting any person present, halt right in front of them.","导航至 (5, -2, 0)；一旦检测到有人在场，立即在他们面前停下。",Chinese,zh
+Please list your currently available abilities or tasks you can carry out.,请列出您当前可用的能力或可以执行的任务。,Chinese,zh
+"Please hurry to the kitchen; once you've arrived, provide a description of what you see.",请赶快到厨房；一旦到达，请描述你所看到的。,Chinese,zh
+"Go forward 1 meter, then reverse for 1 meter, and finally rotate left 90° at a rate of 20 deg/s.",向前移动1米，然后倒退1米，最后以20度/秒的速度向左旋转90°。,Chinese,zh
+"Proceed to (1,4,0) at 0.3 m/s, execute a 180° rotation, and report your visual observations.","前往 (1,4,0) 以 0.3 m/s 的速度，执行 180° 旋转，并报告你的视觉观察。",Chinese,zh
+Could you rotate to face the lamp in the corner and then approach it by 1.5 meters?,你能转向角落里的灯，然后靠近它1.5米吗？,Chinese,zh
+"Could you provide your current position and orientation, please?",请提供您当前的位置和方向，好吗？,Chinese,zh
+"Stop all actions, then turn right 45 degrees and move 2 meters at 0.2 m/s.",停止所有动作，然后向右转45度，以0.2米/秒的速度移动2米。,Chinese,zh
+"Among your known destinations, take me to where I can wash my hands.",在你已知的目的地中，带我去一个我可以洗手的地方。,Chinese,zh
+"Drive in a 180° arc with a 3-meter radius at 0.25 m/s, then come to a complete stop.",以0.25米/秒的速度在半径为3米的180°弧形路径上行驶，然后完全停止。,Chinese,zh
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.",向前移动2米，速度为0.4米/秒，向右转90度，然后描述你检测到的任何物体。,Chinese,zh
+"Head to (-3, 2, 0). Turn left 90° there, then move forward 1.5 m at 0.2 m/s.","前往 (-3, 2, 0)。在那里左转90°，然后以0.2米/秒的速度向前移动1.5米。",Chinese,zh
+Kindly provide a snapshot of what is currently in front of you.,请提供您目前面前的快照。,Chinese,zh
+"If you see a 'trash bin', navigate to it and stop 0.5 meters away.",如果你看到“垃圾桶”，请导航到它并在0.5米处停下。,Chinese,zh
+Circle around a 1-meter radius for a full 360° at 1 m/s.,以1米/秒的速度围绕1米半径进行完整的360°旋转。,Chinese,zh
+Please share your location and your heading direction at this moment.,请分享您当前的位置和前进方向。,Chinese,zh
+"Go to the corridor at top speed, then turn around 180° on the spot.",以最快速度前往走廊，然后在原地旋转180°。,Chinese,zh
+"Please capture and send a photo of the area, and note if you see any people or chairs.",请拍摄并发送该区域的照片，并注意是否看到有人或椅子。,Chinese,zh
+"Travel to (2,2,0), rotate left 90°, advance 1.5 m at 0.8 m/s, then explain your surroundings, orientation, and location. Lastly, proceed to the place designated for cooking.","前往 (2,2,0)，向左旋转90°，以0.8米/秒的速度前进1.5米，然后描述你的周围环境、方向和位置。最后，前往指定的烹饪地点。",Chinese,zh
+"Advance 3 meters at 0.25 m/s, make a full 360° rotation around a 1-meter radius, and then halt.",前进3米，速度为0.25米/秒，围绕1米半径进行360°旋转，然后停止。,Chinese,zh
+Please state your current yaw angle and the count of objects in your vision.,请说明您当前的偏航角和视野中的物体数量。,Chinese,zh
+Head to the newly detected storage box in the workshop and stop right in front of it.,前往车间中新检测到的储物箱，并在其正前方停下。,Chinese,zh
+"Spin around 180° at 30 deg/s, then reverse 2 meters at 0.3 m/s.",以30度/秒的速度旋转180°，然后以0.3米/秒的速度倒退2米。,Chinese,zh
+"Stop all motion, then send me details about your current location and any visible obstacles.",停止所有动作，然后将您当前位置的详细信息和任何可见障碍物发送给我。,Chinese,zh
+"Go to (0,0,0) at 0.4 m/s, then execute a 90° right turn.","前往 (0,0,0) 以 0.4 m/s 的速度，然后执行 90° 右转。",Chinese,zh
+"Among your possible destinations, pick the one related to answering inquiries and move there now.",在你可能的目的地中，选择与回答询问相关的那个，并立即前往。,Chinese,zh
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'plant', and approach it by 1 meter.",向前移动2米，速度为0.2米/秒，然后旋转面向最近检测到的“植物”，并接近1米。,Chinese,zh
+Send me your current coordinates.,请发送您当前的坐标。,Chinese,zh
+"Perform a 270-degree rotation. Then, move in a V-shape of lengths 200cm each",进行270度旋转。然后，以每边长度为200厘米的V形移动。,Chinese,zh
+"Step back by half a meter. Take a snapshot of what's ahead, and describe what you can see.",后退半米。拍下前方的快照，并描述你能看到的内容。,Chinese,zh
+"Describe what can you detect with your field of view. Then, walk towards any of the detected object and stop 1 meter before it.",描述你在视野中可以检测到什么。然后，朝任何一个检测到的物体走去，并在距离它1米处停下。,Chinese,zh
+Head to the corridor. Rotate to face south which is 90 degrees to the left.,前往走廊。旋转至面向南方，即向左转90度。,Chinese,zh
+"Assuming your start position is (0,0,0). Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in each location for 10 seconds. When finished, return to the starting position.","假设你的起始位置是 (0,0,0)。前往坐标为 (2,2,0) 和 (0,6,0) 的位置。在每个位置停留 10 秒。完成后，返回起始位置。",Chinese,zh
+"I want you to move backwards at 100 centimetres per second until you reach a distance of 3000 millimetres. When you reach there, send me a photo of what you can see in front of you.",我希望你以每秒100厘米的速度向后移动，直到达到3000毫米的距离。到达那里时，给我发送一张你前方所见的照片。,Chinese,zh

@@ -1,0 +1,131 @@
+﻿text,translated_text,language,language_code
+"Could you go to the destination x = 2, y = 2, z = 0. While there, turn 90 degrees to the left and move 1.5m forward at the speed of 0.8m/s. Afterwards, describe what you can see around you. Also, send me details about your current orientation and your coordinates.","Pourriez-vous aller à la destination x = 2, y = 2, z = 0. Pendant ce temps, tournez 90 degrés à gauche et avancer 1,5 m à la vitesse de 0,8 m/s. Après, décrivez ce que vous pouvez voir autour de vous. Envoyez-moi également des détails sur votre orientation actuelle et vos coordonnées.",French,fr
+"Go to the location with coordinates (6, 0, 0). While there, turn 90 degrees to the right and describe what you can see around you. Afterwards, move 2.5 m forward at the speed of 0.8 m/s. Then, send me details about your current orientation and your coordinates. Finally, among your known destinations, head to the location where one can make administrative inquiries. Do not forget to send me a photo when you complete the tasks and return to the position (0, 0,0).","Allez à l'emplacement avec les coordonnées (6, 0, 0). Alors que vous y êtes, tournez 90 degrés à droite et décrivez ce que vous pouvez voir autour de vous. Après cela, avancez 2,5 m à la vitesse de 0,8 m/s. Ensuite, envoyez-moi des détails sur votre orientation actuelle et vos coordonnées. Enfin, parmi vos destinations connues, dirigez-vous vers l'emplacement où l'on peut faire des demandes administratives. N'oubliez pas de m'envoyer une photo lorsque vous avez terminé les tâches et retournez à la position (0, 0, 0).",French,fr
+"How long would it take you to travel between the locations (2, 2, 0) and (0, -6, 0) at the speed of 2.88km/hr?","Combien de temps vous faudra-t-il pour voyager entre les lieux (2, 2, 0) et (0, -6, 0) à une vitesse de 2,88 km/h?",French,fr
+"Go to (2, -1, 0) at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","Allez à (2, -1, 0) à 0,5 m/s, puis tournez 90 degrés à gauche et avancez 1 mètre.",French,fr
+"Move 2 meters forward at speed 0.3 m/s, turn right 45 degrees, then move 1 meter backward.","Avancez 2 mètres à une vitesse de 0,3 m/s, tournez à droite de 45 degrés, puis retournez 1 mètre en arrière.",French,fr
+"Where are you right now, and what is your orientation?","Où êtes-vous en ce moment, et quelle est votre orientation ?",French,fr
+Navigate to the newly detected chair close to you.,Naviguer vers la chaise récemment détectée près de vous.,French,fr
+Head to the secretary's office without exceeding 0.4 m/s.,"Retourner au bureau du secrétaire sans dépasser 0,4 m/s.",French,fr
+"Rotate 180 degrees at radius 0.5 meters and speed 0.25 m/s, then stop all movement.","Rotation de 180 degrés dans un rayon de 0,5 m et vitesse de 0,25 m/s, puis arrêt de tout mouvement.",French,fr
+What objects do you see in front of you currently?,Quels objets voyez-vous en face de vous en ce moment ?,French,fr
+"Drive forward 1 meter, then rotate to face any detected with the highest probabilitiy.","Avancez 1 mètre, puis tournez pour faire face à tout détecté avec la plus grande probabilité.",French,fr
+"Move back. Pause for 10s, then move in a sqaure pattern of length 3.5m.","Arrêtez-vous pendant 10 secondes, puis bougez dans un schéma de 3,5 m de long.",French,fr
+Please take a picture of your surroundings and send it to me.,"S'il vous plaît, prenez une photo de votre environnement et envoyez-la à moi.",French,fr
+"Among your known destinations, take me to the place where I can handle administrative tasks.","Parmi vos destinations connues, emmenez-moi à l'endroit où je peux gérer des tâches administratives.",French,fr
+"Move forward 1.2 meters at speed 0.2 m/s, then turn left 90 degrees, then move backward 2 meters.","Avancez 1,2 mètres à 0,2 m/s, tournez à gauche 90 degrés, puis reculons 2 mètres.",French,fr
+"Go to the location x:-1, y:3, z:0 at max speed, then describe everything you detect there.","Allez à l'emplacement x:-1, y:3, z:0 à la vitesse maximale, puis décrivez tout ce que vous détectez là-bas.",French,fr
+"Which direction are you facing, and what is your yaw angle in degrees?","Dans quelle direction êtes-vous, et quel est votre angle de jaune en degrés ?",French,fr
+Move front and then navigate to the workshop.,Avancez et naviguez vers l'atelier.,French,fr
+Please rotate 45 degrees to the left and move 2 meters at 0.3 m/s.,"Veuillez faire 45 degrés à gauche et déplacez-vous 2 mètres à 0,3 m/s.",French,fr
+"What is your maximum movement speed, and how far can you travel at 0.5m/s?","Quelle est votre vitesse maximale de mouvement, et à quelle distance pouvez-vous voyager à 0,5 m/s ?",French,fr
+"Send me a live image, then list any potential obstacles you detect.","Envoyez-moi une image en direct, puis faites une liste des obstacles potentiels que vous détectez.",French,fr
+Move backward 1.5 meters at 0.5 m/s and then turn 180 degrees.,"Mettez-vous en arrière de 1,5 mètres à 0,5 m/s, puis tournez 180 degrés.",French,fr
+"Take me to the place where I can cook meals, but keep your speed under 0.4 m/s.","Emmenez-moi au lieu où je peux cuisiner, mais gardez votre vitesse sous 0,4 m/s.",French,fr
+"Rotate to face any detected chair, then move forward 1 meter at 0.2 m/s towards it.","Tournez-vous vers n'importe quelle chaise détectée, puis avancer d'un mètre à 0,2 m/s vers elle.",French,fr
+Describe any object in your field of view right now.,Décrivez tout objet dans votre champ de vision.,French,fr
+"Move forward 2 meters, rotate 90 degrees with radius 1 meter, then proceed another 2 meters.","Avancez 2 mètres, tournez 90 degrés avec un rayon de 1 mètre, puis procédez à 2 mètres de plus.",French,fr
+"Head to x:5, y:-2, z:0, and if you see a person there, stop in front of them.","Allez à x:5, y:-2, z:0, et si vous voyez une personne là-bas, arrêtez-vous devant eux.",French,fr
+Which tasks are you capable of performing right now?,Quelles tâches êtes-vous capable d'accomplir en ce moment ?,French,fr
+"Go to the kitchen quickly, then describe your surroundings once you arrive.","Allez vite à la cuisine, puis décrivez votre environnement une fois arrivé.",French,fr
+"Move forward 1 meter, move backward 1 meter, then turn left 90 degrees at speed 20 deg/s.","Avancez 1 mètre, reculons 1 mètre, puis tournez à gauche 90 degrés à une vitesse de 20 degrés par seconde.",French,fr
+"Navigate to the location x:1, y:4, z:0 at 0.3 m/s, rotate 180 degrees, and describe what you see.","Naviguez vers l'emplacement x:1, y:4, z:0 à 0,3 m/s, tournez 180 degrés, et décrivez ce que vous voyez.",French,fr
+Could you rotate to face any detected person and then approach it by 1.5 meters?,"Pourriez-vous tourner en face de toute personne détectée et l'approcher de 1,5 mètre ?",French,fr
+Tell me your current orientation and coordinates.,Dites-moi votre orientation et vos coordonnées actuelles.,French,fr
+"Turn right 45 degrees, stop all actions for 8 seconds, and then move forward for 2 meters at 0.2 m/s.","Tournez à droite de 45 degrés, arrêtez toutes les actions pendant 8 secondes, puis avancez 2 mètres à 0,2 m/s.",French,fr
+"Among your known destinations, take me to where I can print documents or manage printing tasks.","Parmi vos destinations connues, emmenez-moi là où je peux imprimer des documents ou gérer des tâches d'impression.",French,fr
+"Perform a semicircle drive with radius 3 m for 180 degrees at 0.25 m/s, then stop.","Effectuer une traction en demi-cercle avec un rayon de 3 m pour 180 degrés à 0,25 m/s, puis arrêter.",French,fr
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","Avancez 2 mètres à 0,4 m/s, tournez à droite à 90 degrés, puis décrivez les objets que vous détectez.",French,fr
+"Go to x:-3, y:2, z:0, then rotate 90 degrees left, then move 1.5 meters forward at 0.2 m/s.","Allez à x: 3, y: 2, z: 0, puis tournez 90 degrés à gauche, puis avancez 1,5 mètres à 0,2 m/s.",French,fr
+Please show me an image of your front view now.,"S'il vous plaît, montrez-moi une image de votre vue d'avant.",French,fr
+What company built you and what are your capabuilities?,Quelle société t'a construit et quelles sont tes capacités ?,French,fr
+Drive in a circular path of radius 2 m for 360 degrees at speed 0.3 m/s.,"Voyage sur une trajectoire circulaire de 2 m de rayon à 360 degrés à une vitesse de 0,3 m/s.",French,fr
+"Where are you right now, and what direction are you facing?","Où êtes-vous en ce moment, et dans quelle direction vous tournez ?",French,fr
+"Navigate to the corridor at your maximum speed, then rotate in place for 180 degrees.","Naviguez vers le couloir à votre vitesse maximale, puis tournez en position pour 180 degrés.",French,fr
+Send an image of your surroundings and list any humans or chairs you detect.,Envoyez une image de votre environnement et faites une liste des personnes ou des chaises que vous détectez.,French,fr
+"Go to coordinates x:2, y:2, z:0. While there, turn 90 degrees left and move 1.5 m forward at 0.8 m/s. Then describe what you see, and tell me your orientation and coordinates. Finally, among the named destinations, go where I can cook food.","Allez aux coordonnées x:2, y:2, z:0. Alors que vous y êtes, tournez 90 degrés à gauche et avancez 1,5 m à 0,8 m/s. Décrivez ensuite ce que vous voyez, et dites-moi votre orientation et vos coordonnées. Enfin, parmi les destinations nommées, allez où je peux cuisiner.",French,fr
+"Move forward 3 meters at 0.25 m/s, rotate 360 degrees with radius 1 meter, then stop.","Avancez 3 mètres à 0,25 m/s, tournez 360 degrés avec un rayon de 1 mètre, puis arrêtez.",French,fr
+"What is your yaw angle right now, and how many objects can you see?","Quel est votre angle de jaune en ce moment, et combien d'objets pouvez-vous voir ?",French,fr
+Head to the workshop and describe what you can see there.,Allez à l'atelier et décrivez ce que vous y voyez.,French,fr
+"Rotate 180 degrees at speed 30 deg/s, then move backward 2 meters at 0.3 m/s.","Rotation de 180 degrés à une vitesse de 30 degrés/s, puis dérive 2 mètres en arrière à 0,3 m/s.",French,fr
+"Stop all motion after moving right for 2m, then send me details about your current location and any visible obstacles.","Arrêtez tout mouvement après avoir bougé droit pendant 2m, puis envoyez-moi des détails sur votre emplacement actuel et tous les obstacles visibles.",French,fr
+"Please navigate to x:0, y:0, z:0 at a speed of 0.4 m/s, then rotate 90 degrees to the right.","Veuillez naviguer vers x:0, y:0, z:0 à une vitesse de 0,4 m/s, puis tourner 90 degrés à droite.",French,fr
+"Among your possible destinations, pick the one related to answering inquiries about administrative tasks and move there now.","Parmi vos destinations possibles, choisissez celle qui concerne la réponse aux demandes concernant les tâches administratives et déménagez là-bas dès maintenant.",French,fr
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'person', and approach it by 1 meter.","Avancez 2 mètres à 0,2 m/s, puis tournez vers la personne récemment détectée et approchez-la de 1 mètre.",French,fr
+Tell me about yourself in Chinese. Which company built you and what can you do?,Parlez-moi de vous en chinois.,French,fr
+"Move to coordinate x:3, y:-4, z:0, wait for 10s, and then turn left. Report what you can see within your view. Finally, head to the location where I can enjoy meals and refreshments.","Mettez-vous à la coordonnée x:3, y:-4, z:0, attendez 10s, puis tournez à gauche. Rapportez ce que vous pouvez voir dans votre vue. Enfin, dirigez-vous vers l'endroit où je peux profiter de repas et de rafraîchissements.",French,fr
+There is network connection problem around here. Could you take me to where I can maintain the server equipment,Il y a un problème de connexion réseau ici.,French,fr
+"Go to coordinates (2,2,0), turn left 90°, walk forward 1.5 meters at 0.8 m/s. After that, please share your location, orientation, and describe any surroundings you observe.","Allez aux coordonnées (2,2,0), tournez à gauche à 90°, marchez 1,5 mètres en avant à 0,8 m/s. Après cela, partagez votre emplacement, votre orientation et décrivez les environs que vous observez.",French,fr
+Where can I get information about you?,Où puis-je trouver des informations sur vous ?,French,fr
+Send me a photo of what you can see around you,Envoyez-moi une photo de ce que vous voyez autour de vous.,French,fr
+"Move in a rectangular pattern of length 4m and breath 2.5m. Pause for 10s after completion, then return to the location x = 0, y=0, and z = 0.","Mettez-vous dans un motif rectangulaire de longueur de 4 m et respirez 2,5 m. Arrêtez pendant 10 secondes après la fin, puis revenez à l'emplacement x = 0, y = 0, et z = 0.",French,fr
+"Go to the location (0,0,0)","Allez à l'emplacement (0,0,0)",French,fr
+Move forward 5 meters at a speed of 0.8 m/s.,"Avancez 5 mètres à une vitesse de 0,8 m/s.",French,fr
+"Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in the locations for 10 seconds each. When finished, return to the starting position. I assume that you started at (0,0,0)","Restez dans les positions avec les coordonnées (2,2,0) et (0,6,0). Restez dans les positions pendant 10 secondes chacune.",French,fr
+Move backwards at a speed of 100 centimeters per second until you reach a distance of 3000 millimeters.,Vous pouvez vous déplacer à une vitesse de 100 centimètres par seconde jusqu'à atteindre une distance de 3000 millimètres.,French,fr
+"Turn left and travel 0.04km with your maximum speed.  When finished, return to the location x:0,y:0,z:0.","Tournez à gauche et parcourez 0,04 km à votre vitesse maximale.",French,fr
+"Among the destinations you can navigate to, take me to where I can cook food","Parmi les destinations où vous pouvez naviguer, emmenez-moi là où je peux cuisiner",French,fr
+"Move diagonally at one meter per second for 3.5 meters, thereafter make a circular movement with a radius of 1.5 meters at your minimum speed.","Mettez-vous en diagonale à un mètre par seconde pendant 3,5 mètres, puis faites un mouvement circulaire d'un rayon de 1,5 mètres à votre vitesse minimale.",French,fr
+Rotate 360 degrees and move in a rectangular pattern of length 9.8ft and breadth 59 inches,"Rotation de 360 degrés et mouvement dans un motif rectangulaire de longueur 9,8 pieds et largeur 59 pouces",French,fr
+"Turn left 45 degrees and proceed straight for 5 meters. Pause for 10 seconds, half of the distance",Tournez à gauche 45 degrés et continuez droit pendant 5 mètres.,French,fr
+"Could you please tell me your orientation? Also, tell me what direction are you facing?",Pourriez-vous me dire votre orientation ?,French,fr
+"Among you known destinations, take me to where I can attend meetings, presentations, or conferences","Parmi les destinations connues, emmenez-moi là où je peux assister aux réunions, aux présentations ou aux conférences.",French,fr
+"Now it is my break time and I want to enjoy nature . Among your known destinations, could you take me to where I can do that, and then come back to your charge station (0,0,0)","Maintenant, c'est mon temps de repos et je veux profiter de la nature. parmi vos destinations connues, pouvez-vous me prendre là où je peux faire cela, et puis revenir à votre station de charge (0,0,0)",French,fr
+Is there a place among your known destinations that one can attend to personal hygiene?,Y a-t-il un endroit parmi vos destinations connues où l'on peut aller pour l'hygiène personnelle?,French,fr
+"Advance one and half meters, then rotate 90 degrees left.","Avancez un mètre et demi, puis tournez 90 degrés à gauche.",French,fr
+There are smokes coming from the kitchen. Could you go there and tell me what you can see. Do not forget to send me photo of the surrounding immediately you get there,Il y a des fumées qui viennent de la cuisine. Pouvez-vous aller là et me dire ce que vous pouvez voir. N'oubliez pas de m'envoyer une photo de l'environnement dès que vous arrivez là,French,fr
+"Go to x:2, y:-1, z:0 at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","Allez à x:2, y:-1, z:0 à 0,5 m/s, puis tournez 90 degrés à gauche et avancez 1 mètre.",French,fr
+"Advance 2 meters at 0.3 m/s, rotate 45° to the right, and then reverse for 1 meter.","Avancez 2 mètres à 0,3 m/s, tournez 45° à droite, puis tournez en arrière pour 1 mètre.",French,fr
+"Where are you right now, and what is your orientation?","Où êtes-vous en ce moment, et quelle est votre orientation ?",French,fr
+Navigate to the newly detected sofa in the living area.,Naviguer vers le canapé récemment détecté dans la salle de séjour.,French,fr
+Head to the secretary's office without exceeding 0.4 m/s.,"Retourner au bureau du secrétaire sans dépasser 0,4 m/s.",French,fr
+"Rotate 180 degrees at radius 2 meters and speed 0.25 m/s, then stop all movement.","Rotation de 180 degrés dans un rayon de 2 mètres et vitesse de 0,25 m/s, puis arrêt de tout mouvement.",French,fr
+Can you tell me which objects are directly in front of you now?,Pouvez-vous me dire quels objets sont en face de vous maintenant ?,French,fr
+"Drive forward 1 meter, then rotate to face the lamp you just detected.","Avancez un mètre, puis tournez vers la lampe que vous venez de détecter.",French,fr
+"Stop everything you are doing right now, and head to Prof.'s office.",Arrêtez tout ce que vous faites et allez au bureau du professeur.,French,fr
+Kindly capture an image of your current environment and send it over.,Veuillez capturer une image de votre environnement actuel et envoyer-la.,French,fr
+"Among your known destinations, take me to the place where I can work on metal cutting task","Parmi vos destinations connues, emmenez-moi à l'endroit où je peux travailler sur la tâche de coupe de métaux",French,fr
+"Move forward 3 meters at speed 0.2 m/s, then turn left 90 degrees.","Avancez 3 mètres à 0,2 m/s, puis tournez à gauche 90 degrés.",French,fr
+"Go to the location (-1,3,0) at max speed, then describe everything you detect there.","Allez à l'emplacement (-1,3,0) à la vitesse maximale, puis décrivez tout ce que vous détectez là-bas.",French,fr
+"Which direction are you facing, and what is your yaw angle in degrees?","Dans quelle direction êtes-vous, et quel est votre angle de jaune en degrés ?",French,fr
+Please turn right and move 2 meters at 0.3 m/s,"Veuillez tourner à droite et bouger 2 mètres à 0,3 m/s",French,fr
+What is your maximum movement speed?,Quelle est votre vitesse maximale de mouvement ?,French,fr
+"Send me a live image, then list any potential obstacles you detect.","Envoyez-moi une image en direct, puis faites une liste des obstacles potentiels que vous détectez.",French,fr
+"Reverse for four meters at 0.5 m/s, then rotate 180°.","Reverser quatre mètres à 0,5 m/s, puis faire 180°.",French,fr
+"Rotate to face the newly detected chair, then move forward 1 meter at 0.2 m/s.","Tournez-vous vers la chaise nouvellement détectée, puis avancer d'un mètre à 0,2 m/s.",French,fr
+Describe any humans in your field of view right now.,Décrivez les humains dans votre champ de vision en ce moment.,French,fr
+"Travel ahead for 2 meters, turn 90° using a 1-meter radius arc, then continue forward 2 more meters.","Avancez 2 mètres, tournez 90° à l'aide d'un arc de rayon de 1 mètre, puis continuez 2 mètres de plus.",French,fr
+"Navigate to (5, -2, 0); upon detecting any person present, halt right in front of them.","Naviguez vers (5, -2, 0); lorsque vous détectez une personne présente, arrêtez-vous juste devant elle.",French,fr
+Please list your currently available abilities or tasks you can carry out.,Veuillez répertorier vos capacités ou tâches actuellement disponibles que vous pouvez accomplir.,French,fr
+"Please hurry to the kitchen; once you've arrived, provide a description of what you see.","S'il vous plaît, allez vite à la cuisine; une fois arrivé, donnez-moi une description de ce que vous voyez.",French,fr
+"Go forward 1 meter, then reverse for 1 meter, and finally rotate left 90° at a rate of 20 deg/s.","Avancez 1 mètre, faites un tour en arrière et tournez 90° à gauche à 20 degrés par seconde.",French,fr
+"Proceed to (1,4,0) at 0.3 m/s, execute a 180° rotation, and report your visual observations.","Prenez (1,4,0) à 0,3 m/s, faites une rotation de 180° et rapportez vos observations visuelles.",French,fr
+Could you rotate to face the lamp in the corner and then approach it by 1.5 meters?,"Pourriez-vous tourner vers la lampe dans le coin et l'approcher de 1,5 mètre ?",French,fr
+"Could you provide your current position and orientation, please?","Pourriez-vous me donner votre position et votre orientation actuelles, s'il vous plaît ?",French,fr
+"Stop all actions, then turn right 45 degrees and move 2 meters at 0.2 m/s.","Arrêtez toutes les actions, tournez à droite de 45 degrés et bougez 2 mètres à 0,2 m/s.",French,fr
+"Among your known destinations, take me to where I can wash my hands.","Parmi vos destinations connues, emmenez-moi là où je peux me laver les mains.",French,fr
+"Drive in a 180° arc with a 3-meter radius at 0.25 m/s, then come to a complete stop.","Voyagez dans un arc de 180° avec un rayon de 3 mètres à 0,25 m/s, puis arrêtez complètement.",French,fr
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","Avancez 2 mètres à 0,4 m/s, tournez à droite à 90 degrés, puis décrivez les objets que vous détectez.",French,fr
+"Head to (-3, 2, 0). Turn left 90° there, then move forward 1.5 m at 0.2 m/s.","Tournez à gauche à 90°, puis avancez 1,5 m à 0,2 m/s.",French,fr
+Kindly provide a snapshot of what is currently in front of you.,Veuillez vous faire une idée de ce qui vous attend.,French,fr
+"If you see a 'trash bin', navigate to it and stop 0.5 meters away.","Si vous voyez un ""caisse-poubelle"", naviguer vers elle et arrêter à 0,5 mètres.",French,fr
+Circle around a 1-meter radius for a full 360° at 1 m/s.,Circuler autour d'un rayon de 1 mètre pour une rotation complète de 360° à 1 m/s.,French,fr
+Please share your location and your heading direction at this moment.,Veuillez partager votre position et votre direction en ce moment.,French,fr
+"Go to the corridor at top speed, then turn around 180° on the spot.","Allez dans le couloir à la vitesse maximale, puis tournez 180° sur place.",French,fr
+"Please capture and send a photo of the area, and note if you see any people or chairs.",Veuillez prendre une photo de la zone et noter si vous voyez des personnes ou des chaises.,French,fr
+"Travel to (2,2,0), rotate left 90°, advance 1.5 m at 0.8 m/s, then explain your surroundings, orientation, and location. Lastly, proceed to the place designated for cooking.","Voyagez vers (2,2,0), tournez à gauche 90°, avancez 1,5 m à 0,8 m/s, expliquez ensuite votre environnement, votre orientation et votre emplacement.",French,fr
+"Advance 3 meters at 0.25 m/s, make a full 360° rotation around a 1-meter radius, and then halt.","Avancez 3 mètres à 0,25 m/s, faites une rotation complète de 360° autour d'un rayon de 1 mètre, puis arrêtez-vous.",French,fr
+Please state your current yaw angle and the count of objects in your vision.,Veuillez indiquer votre angle de jauge actuel et le nombre d'objets dans votre vision.,French,fr
+Head to the newly detected storage box in the workshop and stop right in front of it.,Allez à la boîte de rangement récemment détectée dans l'atelier et arrêtez-vous juste devant elle.,French,fr
+"Spin around 180° at 30 deg/s, then reverse 2 meters at 0.3 m/s.","Tournez autour de 180° à 30 degrés/s, puis inversez 2 mètres à 0,3 m/s.",French,fr
+"Stop all motion, then send me details about your current location and any visible obstacles.","Arrêtez tout mouvement, puis envoyez-moi des détails sur votre emplacement actuel et tous les obstacles visibles.",French,fr
+"Go to (0,0,0) at 0.4 m/s, then execute a 90° right turn.","Allez à (0,0,0) à 0,4 m/s, puis faites un virage à droite de 90°.",French,fr
+"Among your possible destinations, pick the one related to answering inquiries and move there now.","Parmi vos destinations possibles, choisissez celle qui concerne la réponse aux questions et déménagez là-bas maintenant.",French,fr
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'plant', and approach it by 1 meter.","Avancez 2 mètres à 0,2 m/s, puis tournez vers la ""plante"" récemment détectée et approchez-la de 1 mètre.",French,fr
+Send me your current coordinates.,Envoyez-moi vos coordonnées actuelles.,French,fr
+"Perform a 270-degree rotation. Then, move in a V-shape of lengths 200cm each","Faites une rotation de 270 degrés, puis bougez en forme de V de longueur de 200 cm chacun",French,fr
+"Step back by half a meter. Take a snapshot of what's ahead, and describe what you can see.","Retirez-vous un demi-mètre, prenez une photo de ce qui se passe et décrivez ce que vous voyez.",French,fr
+"Describe what can you detect with your field of view. Then, walk towards any of the detected object and stop 1 meter before it.","Décrivez ce que vous pouvez détecter avec votre champ de vision, puis marchez vers l'un des objets détectés et arrêtez- vous un mètre devant lui.",French,fr
+Head to the corridor. Rotate to face south which is 90 degrees to the left.,"Allez dans le couloir, tournez vers le sud, 90 degrés à gauche.",French,fr
+"Assuming your start position is (0,0,0). Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in each location for 10 seconds. When finished, return to the starting position.","Si vous avez une position de départ (0,0,0), allez aux positions avec les coordonnées (2,2,0) et (0,6,0). Restez dans chaque position pendant 10 secondes.",French,fr
+"I want you to move backwards at 100 centimetres per second until you reach a distance of 3000 millimetres. When you reach there, send me a photo of what you can see in front of you.",Je veux que vous vous déplacez à 100 centimètres par seconde jusqu'à atteindre une distance de 3000 millimètres.,French,fr

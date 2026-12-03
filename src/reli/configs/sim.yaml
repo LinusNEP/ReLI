@@ -1,0 +1,57 @@
+# ReLI in the kinematic simulator: no ROS, no camera, runs on any laptop.
+#   reli chat -c sim        (terminal)
+#   reli web  -c sim        (browser, http://127.0.0.1:8080)
+# Every option and its default:  reli config -c sim
+
+robot:
+  name: ReLI-Robo
+  description: >-
+    You are a wheeled differential-drive robot in an office building with eleven rooms
+    and a corridor.
+  backend: sim
+  sim:
+    realtime_factor: 2.0          # simulate twice as fast as real time
+    start_pose: {x: 0.0, y: 0.0, yaw_deg: 0.0}
+    # Ground-truth objects for simulated perception (perception.detector: sim).
+    objects:
+      - {label: chair, x: 2.5, y: 0.8, radius: 0.3}
+      - {label: table, x: 3.5, y: -1.5, radius: 0.6}
+      - {label: plant, x: -1.5, y: 2.0, radius: 0.25}
+      - {label: person, x: 5.0, y: -12.0, radius: 0.3}
+      - {label: person, x: 5.6, y: -2.6, radius: 0.3}
+      - {label: trash bin, x: -3.0, y: -4.0, radius: 0.2}
+      - {label: sofa, x: -2.5, y: -1.0, radius: 0.8}
+      - {label: lamp, x: 1.5, y: -2.5, radius: 0.15}
+      - {label: storage box, x: -11.4, y: 2.7, radius: 0.3}
+
+llm:
+  provider: openai               # openai | openai_compatible | anthropic | gemini
+  model: gpt-5.4-mini
+  # Local or other OpenAI-compatible servers (Ollama, vLLM, llama.cpp, LM Studio, ...):
+  #   provider: openai_compatible
+  #   base_url: http://localhost:11434/v1
+  #   model: qwen3:14b
+
+perception:
+  detector: sim
+
+safety:
+  workspace: {x_min: -25.0, x_max: 25.0, y_min: -25.0, y_max: 25.0}
+
+# Named places in the map frame (the office layout of the paper's experiments).
+destinations:
+  origin: {name: Origin, aliases: [start, starting position, home], x: 0.0, y: 0.0}
+  server_room: {name: Server Room, aliases: [IT room, servers], x: 6.41663, y: 1.83810}
+  corridor: {name: Corridor, aliases: [hallway, passage], x: -2.9519989, y: -4.6135330}
+  secretary_office: {name: Secretary Office, aliases: [secretary, admin office], x: -7.4880, y: -11.7599}
+  professor_office: {name: Professor Office, aliases: [professor], x: -1.8086, y: -12.5759}
+  postdoc_office: {name: Postdoc Office, aliases: [postdocs], x: -12.3221, y: -10.2211}
+  phd_office: {name: PhD Office, aliases: [doctoral researchers' office, PhD students], x: -18.2438, y: -11.7617}
+  printing_room: {name: Printing Room, aliases: [print room, printer], x: -15.81148, y: -4.734699}
+  workshop: {name: Workshop, x: -12.16810, y: 1.61361}
+  students_office: {name: Students Office, aliases: [students], x: -18.3597, y: 1.2639}
+  lab_assistant_office: {name: Lab Assistant Office, aliases: [lab assistant], x: -8.2274, y: 2.0348}
+  kitchen: {name: Kitchen, aliases: [canteen, tea kitchen], x: 5.3120069, y: -13.078762}
+  elevator: {name: Elevator, aliases: [lift], x: 11.79615, y: -11.28947}
+  toilet: {name: Toilet, aliases: [restroom, bathroom, WC], x: 14.8095, y: -2.67490}
+  tree: {name: Tree, x: 14.35371, y: -1.61223}

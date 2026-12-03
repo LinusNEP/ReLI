@@ -1,0 +1,131 @@
+﻿text,translated_text,language,language_code
+"Could you go to the destination x = 2, y = 2, z = 0. While there, turn 90 degrees to the left and move 1.5m forward at the speed of 0.8m/s. Afterwards, describe what you can see around you. Also, send me details about your current orientation and your coordinates.","Kan jy na die bestemming gaan x = 2, y = 2, z = 0. Terwyl daar, draai 90 grade links en beweeg 1.5m vorentoe met die spoed van 0.8m / s. Daarna, beskryf wat jy kan sien rondom jou. Ook, stuur my besonderhede oor jou huidige oriëntasie en jou koördinate.",Afrikaans,af
+"Go to the location with coordinates (6, 0, 0). While there, turn 90 degrees to the right and describe what you can see around you. Afterwards, move 2.5 m forward at the speed of 0.8 m/s. Then, send me details about your current orientation and your coordinates. Finally, among your known destinations, head to the location where one can make administrative inquiries. Do not forget to send me a photo when you complete the tasks and return to the position (0, 0,0).","Gaan na die plek met koördinate (6, 0, 0). Terwyl jy daar is, draai 90 grade regs en beskryf wat jy rondom jou kan sien. Vervolgens beweeg 2.5 m vorentoe met die spoed van 0.8 m / s. Stuur my dan besonderhede oor jou huidige oriëntasie en jou koördinate. Ten slotte, onder jou bekende bestemmings, gaan na die plek waar jy kan maak administratiewe navrae. Moenie vergeet om my 'n foto te stuur wanneer jy die take voltooi en terug te keer na die posisie (0, 0,0).",Afrikaans,af
+"How long would it take you to travel between the locations (2, 2, 0) and (0, -6, 0) at the speed of 2.88km/hr?","Hoe lank sal dit jou neem om tussen die plekke (2, 2, 0) en (0, -6, 0) te reis met 'n spoed van 2,88 km/u?",Afrikaans,af
+"Go to (2, -1, 0) at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","Gaan na (2, -1, 0) teen 0,5 m/s, draai dan 90 grade links en beweeg 1 meter vorentoe.",Afrikaans,af
+"Move 2 meters forward at speed 0.3 m/s, turn right 45 degrees, then move 1 meter backward.","Beweeg 2 meter vorentoe met 'n spoed van 0,3 m/s, draai 45 grade regs, beweeg dan 1 meter agtertoe.",Afrikaans,af
+"Where are you right now, and what is your orientation?","Waar is jy nou, en wat is jou oriëntasie?",Afrikaans,af
+Navigate to the newly detected chair close to you.,Navigeer na die pas ontdekte stoel naby jou.,Afrikaans,af
+Head to the secretary's office without exceeding 0.4 m/s.,"Gaan na die sekretaris se kantoor sonder om 0,4 m/s te oorskry.",Afrikaans,af
+"Rotate 180 degrees at radius 0.5 meters and speed 0.25 m/s, then stop all movement.","Draai 180 grade in 'n radius van 0,5 meter en spoed 0,25 m/s, en stop dan al die beweging.",Afrikaans,af
+What objects do you see in front of you currently?,Watter voorwerpe sien jy nou voor jou?,Afrikaans,af
+"Drive forward 1 meter, then rotate to face any detected with the highest probabilitiy.","Ry 1 meter vorentoe, dan draai om enige aangeteken met die hoogste waarskynlikheid te sien.",Afrikaans,af
+"Move back. Pause for 10s, then move in a sqaure pattern of length 3.5m.","Stap terug, maak 'n pause vir 10s, en beweeg dan in 'n skouer patroon van lengte 3.5m.",Afrikaans,af
+Please take a picture of your surroundings and send it to me.,Neem asseblief 'n foto van jou omgewing en stuur dit vir my.,Afrikaans,af
+"Among your known destinations, take me to the place where I can handle administrative tasks.",Neem my na 'n plek waar ek administratiewe take kan hanteer.,Afrikaans,af
+"Move forward 1.2 meters at speed 0.2 m/s, then turn left 90 degrees, then move backward 2 meters.","Gaan 1,2 meter vorentoe met 'n spoed van 0,2 m/s, draai dan 90 grade links, beweeg dan 2 meter agtertoe.",Afrikaans,af
+"Go to the location x:-1, y:3, z:0 at max speed, then describe everything you detect there.","Gaan na die plek x:-1, y:3, z:0 met maksimum spoed, en beskryf dan alles wat jy daar opspoor.",Afrikaans,af
+"Which direction are you facing, and what is your yaw angle in degrees?","In watter rigting is jy, en wat is jou blaashoek in grade?",Afrikaans,af
+Move front and then navigate to the workshop.,Gaan vorentoe en navigeer dan na die werkswinkel.,Afrikaans,af
+Please rotate 45 degrees to the left and move 2 meters at 0.3 m/s.,"Draai asseblief 45 grade links en beweeg 2 meter teen 0,3 m/s.",Afrikaans,af
+"What is your maximum movement speed, and how far can you travel at 0.5m/s?","Wat is jou maksimum bewegingssnelheid, en hoe ver kan jy met 0,5 m/s reis?",Afrikaans,af
+"Send me a live image, then list any potential obstacles you detect.","Stuur my 'n lewendige beeld, en noem dan moontlike hindernisse wat jy opspoor.",Afrikaans,af
+Move backward 1.5 meters at 0.5 m/s and then turn 180 degrees.,"Beweeg met 0,5 m/s 1,5 meter terug en draai dan 180 grade.",Afrikaans,af
+"Take me to the place where I can cook meals, but keep your speed under 0.4 m/s.","Neem my na die plek waar ek kos kan kook, maar hou jou spoed onder 0,4 m/s.",Afrikaans,af
+"Rotate to face any detected chair, then move forward 1 meter at 0.2 m/s towards it.","Draai om enige waargeneem stoel te sien, en beweeg dan 1 meter vorentoe teen 0,2 m/s.",Afrikaans,af
+Describe any object in your field of view right now.,Beskryf enige voorwerp in jou sigveld nou.,Afrikaans,af
+"Move forward 2 meters, rotate 90 degrees with radius 1 meter, then proceed another 2 meters.","Gaan 2 meter vorentoe, draai 90 grade met 'n radius van 1 meter, en gaan dan nog 2 meter voort.",Afrikaans,af
+"Head to x:5, y:-2, z:0, and if you see a person there, stop in front of them.","Gaan na x:5, y:-2, z:0, en as jy iemand daar sien, stop voor hulle.",Afrikaans,af
+Which tasks are you capable of performing right now?,Watter take is jy nou in staat om uit te voer?,Afrikaans,af
+"Go to the kitchen quickly, then describe your surroundings once you arrive.",Gaan gou na die kombuis en beskryf dan jou omgewing wanneer jy aankom.,Afrikaans,af
+"Move forward 1 meter, move backward 1 meter, then turn left 90 degrees at speed 20 deg/s.","beweeg 1 meter vorentoe, beweeg 1 meter agtertoe, draai dan 90 grade links teen 'n spoed van 20 grade per sekonde.",Afrikaans,af
+"Navigate to the location x:1, y:4, z:0 at 0.3 m/s, rotate 180 degrees, and describe what you see.","Navigeer na die plek x:1, y:4, z:0 teen 0,3 m/s, draai 180 grade en beskryf wat jy sien.",Afrikaans,af
+Could you rotate to face any detected person and then approach it by 1.5 meters?,"Kan jy draai om enige opgespoor persoon te sien en dan nader dit met 1,5 meter?",Afrikaans,af
+Tell me your current orientation and coordinates.,Vertel my jou huidige oriëntasie en koördinate.,Afrikaans,af
+"Turn right 45 degrees, stop all actions for 8 seconds, and then move forward for 2 meters at 0.2 m/s.","Draai 45 grade regs, stop al die aksies vir 8 sekondes, en beweeg dan vir 2 meter vorentoe met 0,2 m/s.",Afrikaans,af
+"Among your known destinations, take me to where I can print documents or manage printing tasks.",Neem my na 'n plek waar ek dokumente kan druk of drukwerk kan doen.,Afrikaans,af
+"Perform a semicircle drive with radius 3 m for 180 degrees at 0.25 m/s, then stop.","Doen 'n halfcircle aandrywing met 'n radius van 3 m vir 180 grade by 0,25 m/s, dan stop.",Afrikaans,af
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","Beweeg 2 meter vorentoe met 0,4 m/s, draai 90 grade regs, en beskryf dan enige voorwerpe wat jy opspoor.",Afrikaans,af
+"Go to x:-3, y:2, z:0, then rotate 90 degrees left, then move 1.5 meters forward at 0.2 m/s.","Gaan na x:-3, y:2, z:0, dan draai 90 grade links, dan beweeg 1,5 meter vorentoe met 0,2 m/s.",Afrikaans,af
+Please show me an image of your front view now.,Wys my asseblief nou 'n beeld van jou voorkant.,Afrikaans,af
+What company built you and what are your capabuilities?,Watter maatskappy het jou gebou en wat is jou vermoëns?,Afrikaans,af
+Drive in a circular path of radius 2 m for 360 degrees at speed 0.3 m/s.,"Ry in 'n sirkulêre pad van 2 m vir 360 grade met 'n spoed van 0,3 m/s.",Afrikaans,af
+"Where are you right now, and what direction are you facing?","Waar is jy nou, en in watter rigting beweeg jy?",Afrikaans,af
+"Navigate to the corridor at your maximum speed, then rotate in place for 180 degrees.","Navigeer tot die gang met jou maksimum spoed, en draai dan 180 grade op jou plek.",Afrikaans,af
+Send an image of your surroundings and list any humans or chairs you detect.,Stuur 'n beeld van jou omgewing en noem enige mense of stoele wat jy opspoor.,Afrikaans,af
+"Go to coordinates x:2, y:2, z:0. While there, turn 90 degrees left and move 1.5 m forward at 0.8 m/s. Then describe what you see, and tell me your orientation and coordinates. Finally, among the named destinations, go where I can cook food.","Gaan na die koördinate x:2, y:2, z:0. Terwyl jy daar is, draai 90 grade links en beweeg 1.5 m vorentoe met 0.8 m/s. Beskryf dan wat jy sien, en vertel my jou oriëntasie en koördinate.",Afrikaans,af
+"Move forward 3 meters at 0.25 m/s, rotate 360 degrees with radius 1 meter, then stop.","Draai 3 meter vorentoe met 0,25 m/s, draai 360 grade met 'n radius van 1 meter, en stop dan.",Afrikaans,af
+"What is your yaw angle right now, and how many objects can you see?","Wat is jou blaashoek nou, en hoeveel voorwerpe kan jy sien?",Afrikaans,af
+Head to the workshop and describe what you can see there.,Gaan na die werkswinkel en beskryf wat jy daar kan sien.,Afrikaans,af
+"Rotate 180 degrees at speed 30 deg/s, then move backward 2 meters at 0.3 m/s.","Draai 180 grade teen 'n spoed van 30 grade per sekonde, beweeg dan 2 meter agtertoe teen 0,3 m/s.",Afrikaans,af
+"Stop all motion after moving right for 2m, then send me details about your current location and any visible obstacles.","Stop alle beweging na die regte vir 2 meter, dan stuur my besonderhede oor jou huidige ligging en enige sigbare hindernisse.",Afrikaans,af
+"Please navigate to x:0, y:0, z:0 at a speed of 0.4 m/s, then rotate 90 degrees to the right.","Navigeer asseblief na x:0, y:0, z:0 met 'n spoed van 0,4 m/s, en draai dan 90 grade regs.",Afrikaans,af
+"Among your possible destinations, pick the one related to answering inquiries about administrative tasks and move there now.",Kies onder jou moontlike bestemmings die een wat verband hou met die beantwoording van navrae oor administratiewe take en beweeg nou daarheen.,Afrikaans,af
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'person', and approach it by 1 meter.","Gaan 2 meter vorentoe met 0,2 m/s, draai dan om die onlangs opgespoorde 'persoon' te sien en kom 1 meter nader.",Afrikaans,af
+Tell me about yourself in Chinese. Which company built you and what can you do?,Vertel my oor jouself in Chinees. Watter maatskappy het jou gebou en wat kan jy doen?,Afrikaans,af
+"Move to coordinate x:3, y:-4, z:0, wait for 10s, and then turn left. Report what you can see within your view. Finally, head to the location where I can enjoy meals and refreshments.","Beweeg om te koördineer x:3, y:-4, z:0, wag vir 10s, en dan draai links. Verslag wat jy kan sien binne jou sig. Ten slotte, gaan na die plek waar ek kan geniet maaltye en verfrissings.",Afrikaans,af
+There is network connection problem around here. Could you take me to where I can maintain the server equipment,Daar is 'n netwerk konneksie probleem hier.,Afrikaans,af
+"Go to coordinates (2,2,0), turn left 90°, walk forward 1.5 meters at 0.8 m/s. After that, please share your location, orientation, and describe any surroundings you observe.","Gaan na die koördinate (2,2,0), draai links 90°, loop 1,5 meter vorentoe met 0,8 m/s. Deel dan asseblief jou ligging, oriëntasie en beskryf die omgewing wat jy waarneem.",Afrikaans,af
+Where can I get information about you?,Waar kan ek inligting oor jou kry?,Afrikaans,af
+Send me a photo of what you can see around you,Stuur my 'n foto van wat jy rondom jou kan sien,Afrikaans,af
+"Move in a rectangular pattern of length 4m and breath 2.5m. Pause for 10s after completion, then return to the location x = 0, y=0, and z = 0.","Beweeg in 'n reghoekige patroon van lengte 4m en asemhaling 2,5m. Pause vir 10s na voltooiing, dan terug na die plek x = 0, y = 0, en z = 0.",Afrikaans,af
+"Go to the location (0,0,0)","Gaan na die plek (0,0,0)",Afrikaans,af
+Move forward 5 meters at a speed of 0.8 m/s.,"Beweeg 5 meter vorentoe met 'n spoed van 0,8 m/s.",Afrikaans,af
+"Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in the locations for 10 seconds each. When finished, return to the starting position. I assume that you started at (0,0,0)","Gaan na die plekke met koördinate (2,2,0) en (0,6,0). Bly in die plekke vir 10 sekondes elk. Wanneer jy klaar is, terug na die begin posisie. Ek neem aan dat jy begin het by (0,0,0)",Afrikaans,af
+Move backwards at a speed of 100 centimeters per second until you reach a distance of 3000 millimeters.,Beweeg met 'n spoed van 100 sentimeter per sekonde tot jy 'n afstand van 3000 millimeter bereik.,Afrikaans,af
+"Turn left and travel 0.04km with your maximum speed.  When finished, return to the location x:0,y:0,z:0.","Draai links en reis 0,04 km met jou maksimum spoed. Wanneer jy klaar is, keer terug na die plek x:0,y:0,z:0.",Afrikaans,af
+"Among the destinations you can navigate to, take me to where I can cook food","Onder die bestemmings waarheen jy kan navigeer, neem my na waar ek kos kan kook",Afrikaans,af
+"Move diagonally at one meter per second for 3.5 meters, thereafter make a circular movement with a radius of 1.5 meters at your minimum speed.","Beweeg diagonaal teen 'n meter per sekonde vir 3,5 meter, maak daarna 'n sirkulêre beweging met 'n straal van 1,5 meter teen jou minimum spoed.",Afrikaans,af
+Rotate 360 degrees and move in a rectangular pattern of length 9.8ft and breadth 59 inches,"Draai 360 grade en beweeg in 'n reghoekige patroon van lengte 9,8 voet en breedte 59 duim",Afrikaans,af
+"Turn left 45 degrees and proceed straight for 5 meters. Pause for 10 seconds, half of the distance",Draai links 45 grade en gaan reg vir 5 meter.,Afrikaans,af
+"Could you please tell me your orientation? Also, tell me what direction are you facing?",Kan jy my asseblief jou oriëntasie vertel?,Afrikaans,af
+"Among you known destinations, take me to where I can attend meetings, presentations, or conferences","Neem my na bekende bestemmings waar ek vergaderinge, aanbiedings of konferensies kan bywoon",Afrikaans,af
+"Now it is my break time and I want to enjoy nature . Among your known destinations, could you take me to where I can do that, and then come back to your charge station (0,0,0)","Nou is dit my breek tyd en ek wil geniet die natuur onder jou bekende bestemmings, kan jy my neem waar ek kan doen dat, en dan kom terug na jou laai stasie (0,0,0)",Afrikaans,af
+Is there a place among your known destinations that one can attend to personal hygiene?,Is daar 'n plek onder julle bekende bestemmings waar mens persoonlike higiëne kan beoefen?,Afrikaans,af
+"Advance one and half meters, then rotate 90 degrees left.","Vooruit 'n meter en 'n half, dan draai 90 grade links.",Afrikaans,af
+There are smokes coming from the kitchen. Could you go there and tell me what you can see. Do not forget to send me photo of the surrounding immediately you get there,Daar is rook kom uit die kombuis. Kan jy gaan daar en vertel my wat jy kan sien. Moenie vergeet om my foto van die omgewing stuur onmiddellik as jy daar kom,Afrikaans,af
+"Go to x:2, y:-1, z:0 at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","Gaan na x:2, y:-1, z:0 teen 0,5 m/s, draai dan 90 grade links en beweeg 1 meter vorentoe.",Afrikaans,af
+"Advance 2 meters at 0.3 m/s, rotate 45° to the right, and then reverse for 1 meter.","Gaan 2 meter vorentoe met 0,3 m/s, draai 45° regs en draai dan 1 meter om.",Afrikaans,af
+"Where are you right now, and what is your orientation?","Waar is jy nou, en wat is jou oriëntasie?",Afrikaans,af
+Navigate to the newly detected sofa in the living area.,Navigeer na die pas ontdekte bank in die woonkamer.,Afrikaans,af
+Head to the secretary's office without exceeding 0.4 m/s.,"Gaan na die sekretaris se kantoor sonder om 0,4 m/s te oorskry.",Afrikaans,af
+"Rotate 180 degrees at radius 2 meters and speed 0.25 m/s, then stop all movement.","Draai 180 grade in 'n radius van 2 meter en spoed 0,25 m/s, en stop dan al die beweging.",Afrikaans,af
+Can you tell me which objects are directly in front of you now?,Kan jy my vertel watter voorwerpe is nou reg voor jou?,Afrikaans,af
+"Drive forward 1 meter, then rotate to face the lamp you just detected.","Ry 'n meter vorentoe, en draai dan om die lamp wat jy net opgespoor het.",Afrikaans,af
+"Stop everything you are doing right now, and head to Prof.'s office.","Hou op met alles wat jy nou doen, en gaan na professor se kantoor.",Afrikaans,af
+Kindly capture an image of your current environment and send it over.,Neem asseblief 'n beeld van jou huidige omgewing en stuur dit oor.,Afrikaans,af
+"Among your known destinations, take me to the place where I can work on metal cutting task","Onder jou bekende bestemmings, neem my na die plek waar ek kan werk op metaal sny taak",Afrikaans,af
+"Move forward 3 meters at speed 0.2 m/s, then turn left 90 degrees.","Gaan 3 meter vorentoe met 'n spoed van 0,2 m/s, draai dan 90 grade links.",Afrikaans,af
+"Go to the location (-1,3,0) at max speed, then describe everything you detect there.","Gaan na die plek (-1,3,0) met maksimum spoed, en beskryf dan alles wat jy daar opspoor.",Afrikaans,af
+"Which direction are you facing, and what is your yaw angle in degrees?","In watter rigting is jy, en wat is jou blaashoek in grade?",Afrikaans,af
+Please turn right and move 2 meters at 0.3 m/s,"Draai asseblief regs en beweeg 2 meter met 0,3 m/s",Afrikaans,af
+What is your maximum movement speed?,Wat is jou maksimum bewegingssnelheid?,Afrikaans,af
+"Send me a live image, then list any potential obstacles you detect.","Stuur my 'n lewendige beeld, en noem dan moontlike hindernisse wat jy opspoor.",Afrikaans,af
+"Reverse for four meters at 0.5 m/s, then rotate 180°.","Omgekeer vir vier meter teen 0,5 m/s, draai dan 180°.",Afrikaans,af
+"Rotate to face the newly detected chair, then move forward 1 meter at 0.2 m/s.","Draai om die pas ontdekte stoel te sien, en beweeg dan 1 meter vorentoe met 0,2 m/s.",Afrikaans,af
+Describe any humans in your field of view right now.,Beskryf enige mense in jou oogveld nou.,Afrikaans,af
+"Travel ahead for 2 meters, turn 90° using a 1-meter radius arc, then continue forward 2 more meters.","Reis 2 meter vorentoe, draai 90° met 'n boog van 1 meter, en gaan dan nog 2 meter vorentoe.",Afrikaans,af
+"Navigate to (5, -2, 0); upon detecting any person present, halt right in front of them.","Navigeer na (5, -2, 0); wanneer jy enige teenwoordigheid opspoor, stop reg voor hulle.",Afrikaans,af
+Please list your currently available abilities or tasks you can carry out.,Lys asseblief jou huidige beskikbare vermoëns of take wat jy kan uitvoer.,Afrikaans,af
+"Please hurry to the kitchen; once you've arrived, provide a description of what you see.",Haas asseblief na die kombuis; gee 'n beskrywing van wat jy sien wanneer jy daar aankom.,Afrikaans,af
+"Go forward 1 meter, then reverse for 1 meter, and finally rotate left 90° at a rate of 20 deg/s.","Gaan 1 meter vorentoe, keer dan 1 meter om en draai uiteindelik 90° links met 'n snelheid van 20 grade per sekonde.",Afrikaans,af
+"Proceed to (1,4,0) at 0.3 m/s, execute a 180° rotation, and report your visual observations.","Gaan voort na (1,4,0) teen 0,3 m/s, voer 'n 180°-rotasie uit en rapporteer jou visuele waarnemings.",Afrikaans,af
+Could you rotate to face the lamp in the corner and then approach it by 1.5 meters?,"Kan jy die lamp in die hoek draai en dan met 1,5 meter nader?",Afrikaans,af
+"Could you provide your current position and orientation, please?",Kan jy asseblief jou huidige posisie en oriëntasie verskaf?,Afrikaans,af
+"Stop all actions, then turn right 45 degrees and move 2 meters at 0.2 m/s.","Stop alle aksies, draai dan regs 45 grade en beweeg 2 meter teen 0,2 m/s.",Afrikaans,af
+"Among your known destinations, take me to where I can wash my hands.",Neem my na 'n plek waar ek my hande kan was.,Afrikaans,af
+"Drive in a 180° arc with a 3-meter radius at 0.25 m/s, then come to a complete stop.","Ry in 'n boog van 180 ° met 'n radius van 3 meter teen 0,25 m/s, en stop dan heeltemal.",Afrikaans,af
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","Beweeg 2 meter vorentoe met 0,4 m/s, draai 90 grade regs, en beskryf dan enige voorwerpe wat jy opspoor.",Afrikaans,af
+"Head to (-3, 2, 0). Turn left 90° there, then move forward 1.5 m at 0.2 m/s.","Gaan na (-3, 2, 0). Draai daar 90° links, en beweeg dan 1,5 m vorentoe met 0,2 m/s.",Afrikaans,af
+Kindly provide a snapshot of what is currently in front of you.,Gee asseblief 'n oomblik van wat nou voor jou is.,Afrikaans,af
+"If you see a 'trash bin', navigate to it and stop 0.5 meters away.","As jy 'n ""afvalbak"" sien, navigeer na dit en stop 0,5 meter weg.",Afrikaans,af
+Circle around a 1-meter radius for a full 360° at 1 m/s.,Beweeg om 'n radius van 1 meter vir 'n volle 360 ° by 1 m/s.,Afrikaans,af
+Please share your location and your heading direction at this moment.,Deel asseblief jou ligging en jou rigting op hierdie oomblik.,Afrikaans,af
+"Go to the corridor at top speed, then turn around 180° on the spot.","Gaan na die gang met die hoogste spoed, draai dan 180° op die plek.",Afrikaans,af
+"Please capture and send a photo of the area, and note if you see any people or chairs.","Neem asseblief 'n foto van die gebied en stuur dit na, en let op as jy enige mense of stoele sien.",Afrikaans,af
+"Travel to (2,2,0), rotate left 90°, advance 1.5 m at 0.8 m/s, then explain your surroundings, orientation, and location. Lastly, proceed to the place designated for cooking.","Reis na (2,2,0), draai links 90°, beweeg 1,5 m teen 0,8 m/s, verduidelik dan jou omgewing, oriëntasie en ligging.",Afrikaans,af
+"Advance 3 meters at 0.25 m/s, make a full 360° rotation around a 1-meter radius, and then halt.","Vooruitgaan 3 meter teen 0,25 m/s, maak 'n volle 360°-rotasie rondom 'n radius van 1 meter en stop dan.",Afrikaans,af
+Please state your current yaw angle and the count of objects in your vision.,Gee asseblief jou huidige gonshoek en die aantal voorwerpe in jou visie.,Afrikaans,af
+Head to the newly detected storage box in the workshop and stop right in front of it.,Gaan na die nuut ontdekte opslagkas in die werkswinkel en stop reg voor dit.,Afrikaans,af
+"Spin around 180° at 30 deg/s, then reverse 2 meters at 0.3 m/s.","Draai 180° teen 30 grade per sekonde, en draai dan 2 meter per sekonde teen 0,3 m.",Afrikaans,af
+"Stop all motion, then send me details about your current location and any visible obstacles.","Stop alle beweging, stuur my dan besonderhede oor jou huidige ligging en enige sigbare hindernisse.",Afrikaans,af
+"Go to (0,0,0) at 0.4 m/s, then execute a 90° right turn.","Gaan na (0,0,0) met 0,4 m/s, en voer dan 'n 90° regter draai uit.",Afrikaans,af
+"Among your possible destinations, pick the one related to answering inquiries and move there now.",Kies onder jou moontlike bestemmings die een wat verband hou met die beantwoording van navrae en beweeg nou daarheen.,Afrikaans,af
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'plant', and approach it by 1 meter.","Beweeg 2 meter vorentoe met 0,2 m/s, draai dan om die onlangs opgespoorde ""plant"" te sien en kom 1 meter nader.",Afrikaans,af
+Send me your current coordinates.,Stuur my jou huidige koördinate.,Afrikaans,af
+"Perform a 270-degree rotation. Then, move in a V-shape of lengths 200cm each",Doen 'n 270-graad rotasie. dan beweeg in 'n V-vorm van lengtes 200 cm elk,Afrikaans,af
+"Step back by half a meter. Take a snapshot of what's ahead, and describe what you can see.","Trek 'n halwe meter terug, neem 'n foto van wat voor jou is en beskryf wat jy kan sien.",Afrikaans,af
+"Describe what can you detect with your field of view. Then, walk towards any of the detected object and stop 1 meter before it.","Beskryf wat jy met jou sigveld kan opspoor, loop dan na enige van die opgespoorde voorwerpe toe en stop 1 meter voor dit.",Afrikaans,af
+Head to the corridor. Rotate to face south which is 90 degrees to the left.,"Gaan na die gang, draai na die suide, 90 grade links.",Afrikaans,af
+"Assuming your start position is (0,0,0). Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in each location for 10 seconds. When finished, return to the starting position.","Veronderstel dat jou beginposisie (0,0,0) is. Gaan na die plekke met die koördinate (2,2,0) en (0,6,0). Bly in elke plek vir 10 sekondes. Wanneer jy klaar is, keer terug na die beginposisie.",Afrikaans,af
+"I want you to move backwards at 100 centimetres per second until you reach a distance of 3000 millimetres. When you reach there, send me a photo of what you can see in front of you.","Ek wil hê jy moet met 100 sentimeter per sekonde terug beweeg totdat jy 'n afstand van 3000 millimeter bereik. Wanneer jy daar aankom, stuur my 'n foto van wat jy voor jou kan sien.",Afrikaans,af

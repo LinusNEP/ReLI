@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Documentation build
+docs/_build/
+docs/_generated/
+
+# ReLI run artefacts (interaction logs may contain what users said)
+runs/
+results*.jsonl
+
+# Model weights and caches
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# Local secrets and editor files
+.env
+*.local.yaml
+.idea/
+.vscode/
+.DS_Store
+
+# Paper reproduction output
+paper/figures/
+
+# Demonstration videos embedded from YouTube (docs/videos.yaml)
+*.mp4

@@ -1,0 +1,131 @@
+﻿text,translated_text,language,language_code
+"Could you go to the destination x = 2, y = 2, z = 0. While there, turn 90 degrees to the left and move 1.5m forward at the speed of 0.8m/s. Afterwards, describe what you can see around you. Also, send me details about your current orientation and your coordinates.","আপনি কি গন্তব্যস্থল x = 2, y = 2, z = 0 এ যেতে পারেন? সেখানে পৌঁছে ৯০ ডিগ্রি বামে ঘুরুন এবং ০.৮ মিটার/সেকেন্ড গতিতে ১.৫ মিটার সামনে এগিয়ে যান। এরপর, আপনার চারপাশে যা দেখতে পাচ্ছেন তা বর্ণনা করুন। এছাড়াও, আপনার বর্তমান অবস্থান এবং আপনার স্থানাঙ্ক সম্পর্কে আমাকে বিস্তারিত জানান।",Bengali,bn
+"Go to the location with coordinates (6, 0, 0). While there, turn 90 degrees to the right and describe what you can see around you. Afterwards, move 2.5 m forward at the speed of 0.8 m/s. Then, send me details about your current orientation and your coordinates. Finally, among your known destinations, head to the location where one can make administrative inquiries. Do not forget to send me a photo when you complete the tasks and return to the position (0, 0,0).","স্থানাঙ্ক (6, 0, 0) সহ অবস্থানে যান। সেখানে থাকাকালীন, ডানদিকে ৯০ ডিগ্রি ঘুরুন এবং আপনার চারপাশে যা দেখতে পাচ্ছেন তা বর্ণনা করুন। এরপর, ০.৮ মি/সেকেন্ড গতিতে ২.৫ মিটার সামনে এগিয়ে যান। তারপর, আপনার বর্তমান অভিমুখ এবং আপনার স্থানাঙ্ক সম্পর্কে আমাকে বিস্তারিত জানান। অবশেষে, আপনার পরিচিত গন্তব্যগুলির মধ্যে, সেই স্থানে যান যেখানে প্রশাসনিক অনুসন্ধান করা যায়। কাজগুলি সম্পন্ন করে এবং অবস্থান (0, 0, 0) এ ফিরে আসার পর আমাকে একটি ছবি পাঠাতে ভুলবেন না।",Bengali,bn
+"How long would it take you to travel between the locations (2, 2, 0) and (0, -6, 0) at the speed of 2.88km/hr?","আপনি 2.88 কিমি/ঘণ্টা গতিতে অবস্থান (2, 2, 0) এবং (0, -6, 0) এর মধ্যে ভ্রমণ করতে কতক্ষণ সময় নেবেন?",Bengali,bn
+"Go to (2, -1, 0) at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","(২, -১, ০) এ ০.৫ মি/সে গতিতে যান, তারপর বামে ৯০ ডিগ্রি ঘুরুন এবং ১ মিটার সামনে এগিয়ে যান।",Bengali,bn
+"Move 2 meters forward at speed 0.3 m/s, turn right 45 degrees, then move 1 meter backward.","২ মিটার সামনে ০.৩ মি/সেকেন্ড গতিতে এগিয়ে যান, ৪৫ ডিগ্রি ডানে ঘুরুন, তারপর ১ মিটার পেছনে যান।",Bengali,bn
+"Where are you right now, and what is your orientation?","আপনি এখন কোথায় আছেন, এবং আপনার অবস্থান কী?",Bengali,bn
+Navigate to the newly detected chair close to you.,নতুন সনাক্তকৃত চেয়ারটির কাছে যান।,Bengali,bn
+Head to the secretary's office without exceeding 0.4 m/s.,সচিবের অফিসে যান ০.৪ মি/সে এর বেশি গতি না করে।,Bengali,bn
+"Rotate 180 degrees at radius 0.5 meters and speed 0.25 m/s, then stop all movement.","রেডিয়াস 0.5 মিটার এবং গতি 0.25 মি/সেকেন্ডে 180 ডিগ্রি ঘোরান, তারপর সমস্ত গতি বন্ধ করুন।",Bengali,bn
+What objects do you see in front of you currently?,আপনি বর্তমানে আপনার সামনে কী কী বস্তু দেখতে পাচ্ছেন?,Bengali,bn
+"Drive forward 1 meter, then rotate to face any detected with the highest probabilitiy.","১ মিটার সামনে এগিয়ে যান, তারপর সর্বোচ্চ সম্ভাবনায় সনাক্তকৃত যেকোনো কিছুর দিকে ঘুরুন।",Bengali,bn
+"Move back. Pause for 10s, then move in a sqaure pattern of length 3.5m.","পিছনে সরে যান। ১০ সেকেন্ডের জন্য বিরতি দিন, তারপর ৩.৫ মিটার দৈর্ঘ্যের একটি বর্গাকার প্যাটার্নে চলুন।",Bengali,bn
+Please take a picture of your surroundings and send it to me.,আপনার চারপাশের একটি ছবি তুলে আমাকে পাঠান।,Bengali,bn
+"Among your known destinations, take me to the place where I can handle administrative tasks.","আপনার পরিচিত গন্তব্যগুলির মধ্যে, আমাকে সেই স্থানে নিয়ে যান যেখানে আমি প্রশাসনিক কাজগুলি পরিচালনা করতে পারি।",Bengali,bn
+"Move forward 1.2 meters at speed 0.2 m/s, then turn left 90 degrees, then move backward 2 meters.","১.২ মিটার ০.২ মি/সেকেন্ড গতিতে সামনে এগিয়ে যান, তারপর ৯০ ডিগ্রি বামে ঘুরুন, তারপর ২ মিটার পেছনে যান।",Bengali,bn
+"Go to the location x:-1, y:3, z:0 at max speed, then describe everything you detect there.","অবস্থান x:-1, y:3, z:0 এ সর্বোচ্চ গতিতে যান, তারপর সেখানে আপনি যা কিছু সনাক্ত করেন তা বর্ণনা করুন।",Bengali,bn
+"Which direction are you facing, and what is your yaw angle in degrees?","আপনি কোন দিকে মুখ করে আছেন, এবং আপনার ইয়াও কোণ কত ডিগ্রি?",Bengali,bn
+Move front and then navigate to the workshop.,সামনে যান এবং তারপর কর্মশালায় নেভিগেট করুন।,Bengali,bn
+Please rotate 45 degrees to the left and move 2 meters at 0.3 m/s.,অনুগ্রহ করে ৪৫ ডিগ্রি বামে ঘুরুন এবং ০.৩ মি/সে গতিতে ২ মিটার সরুন।,Bengali,bn
+"What is your maximum movement speed, and how far can you travel at 0.5m/s?","আপনার সর্বাধিক গতি কত, এবং আপনি ০.৫মি/সেকেন্ড গতিতে কত দূর ভ্রমণ করতে পারেন?",Bengali,bn
+"Send me a live image, then list any potential obstacles you detect.","আমাকে একটি লাইভ ইমেজ পাঠান, তারপর আপনি যে কোনো সম্ভাব্য বাধা শনাক্ত করেন তা তালিকাভুক্ত করুন।",Bengali,bn
+Move backward 1.5 meters at 0.5 m/s and then turn 180 degrees.,১.৫ মিটার পেছনে ০.৫ মি/সেকেন্ড গতিতে যান এবং তারপর ১৮০ ডিগ্রি ঘুরুন।,Bengali,bn
+"Take me to the place where I can cook meals, but keep your speed under 0.4 m/s.","আমাকে সেই স্থানে নিয়ে চল যেখানে আমি খাবার রান্না করতে পারি, কিন্তু তোমার গতি ০.৪ মি/সেকেন্ড এর নিচে রাখো।",Bengali,bn
+"Rotate to face any detected chair, then move forward 1 meter at 0.2 m/s towards it.","সনাক্তকৃত যে কোনো চেয়ারের দিকে ঘুরুন, তারপর এর দিকে ০.২ মি/সে গতিতে ১ মিটার এগিয়ে যান।",Bengali,bn
+Describe any object in your field of view right now.,আপনার দৃষ্টিসীমায় থাকা যেকোনো বস্তু বর্ণনা করুন।,Bengali,bn
+"Move forward 2 meters, rotate 90 degrees with radius 1 meter, then proceed another 2 meters.","২ মিটার সামনে এগিয়ে যান, ১ মিটার ব্যাসার্ধে ৯০ ডিগ্রি ঘুরুন, তারপর আরও ২ মিটার এগিয়ে যান।",Bengali,bn
+"Head to x:5, y:-2, z:0, and if you see a person there, stop in front of them.","x:5, y:-2, z:0 এ যান, এবং সেখানে কোনো ব্যক্তি থাকলে, তাদের সামনে থামুন।",Bengali,bn
+Which tasks are you capable of performing right now?,আপনি এই মুহূর্তে কোন কাজগুলি সম্পাদন করতে সক্ষম?,Bengali,bn
+"Go to the kitchen quickly, then describe your surroundings once you arrive.","রান্নাঘরে দ্রুত যাও, তারপর সেখানে পৌঁছানোর পর তোমার চারপাশের বর্ণনা দাও।",Bengali,bn
+"Move forward 1 meter, move backward 1 meter, then turn left 90 degrees at speed 20 deg/s.","১ মিটার সামনে এগিয়ে যান, ১ মিটার পেছনে যান, তারপর ২০ ডিগ্রি/সেকেন্ড গতিতে ৯০ ডিগ্রি বামে ঘুরুন।",Bengali,bn
+"Navigate to the location x:1, y:4, z:0 at 0.3 m/s, rotate 180 degrees, and describe what you see.","অবস্থান x:1, y:4, z:0 এ 0.3 মি/সেকেন্ড গতিতে যান, ১৮০ ডিগ্রি ঘুরুন, এবং আপনি যা দেখছেন তা বর্ণনা করুন।",Bengali,bn
+Could you rotate to face any detected person and then approach it by 1.5 meters?,আপনি কি সনাক্তকৃত ব্যক্তির দিকে ঘুরে দাঁড়াতে পারেন এবং তারপর তার দিকে ১.৫ মিটার এগিয়ে যেতে পারেন?,Bengali,bn
+Tell me your current orientation and coordinates.,আপনার বর্তমান অভিমুখ এবং স্থানাঙ্ক বলুন।,Bengali,bn
+"Turn right 45 degrees, stop all actions for 8 seconds, and then move forward for 2 meters at 0.2 m/s.","ডান দিকে ৪৫ ডিগ্রি ঘুরুন, সব কার্যক্রম ৮ সেকেন্ডের জন্য বন্ধ করুন, তারপর ০.২ মি/সেকেন্ড গতিতে ২ মিটার এগিয়ে যান।",Bengali,bn
+"Among your known destinations, take me to where I can print documents or manage printing tasks.","আপনার পরিচিত গন্তব্যগুলোর মধ্যে, আমাকে সেখানে নিয়ে যান যেখানে আমি নথি মুদ্রণ করতে পারি বা মুদ্রণ কাজগুলি পরিচালনা করতে পারি।",Bengali,bn
+"Perform a semicircle drive with radius 3 m for 180 degrees at 0.25 m/s, then stop.","৩ মি ব্যাসার্ধের একটি অর্ধবৃত্তাকার ড্রাইভ ১৮০ ডিগ্রি কোণে ০.২৫ মি/সেকেন্ড গতিতে সম্পন্ন করুন, তারপর থামুন।",Bengali,bn
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","২ মিটার এগিয়ে যান ০.৪ মি/সে গতিতে, ৯০ ডিগ্রি ডানে ঘুরুন, তারপর আপনি যে কোনো বস্তু সনাক্ত করেন তা বর্ণনা করুন।",Bengali,bn
+"Go to x:-3, y:2, z:0, then rotate 90 degrees left, then move 1.5 meters forward at 0.2 m/s.","x:-3, y:2, z:0 এ যান, তারপর ৯০ ডিগ্রি বামে ঘুরুন, তারপর ০.২ মি/সে গতিতে ১.৫ মিটার সামনে এগিয়ে যান।",Bengali,bn
+Please show me an image of your front view now.,অনুগ্রহ করে এখন আপনার সামনের দৃশ্যের একটি ছবি দেখান।,Bengali,bn
+What company built you and what are your capabuilities?,কোন কোম্পানি আপনাকে তৈরি করেছে এবং আপনার ক্ষমতাগুলি কী কী?,Bengali,bn
+Drive in a circular path of radius 2 m for 360 degrees at speed 0.3 m/s.,2 মিটার ব্যাসার্ধের বৃত্তাকার পথে 360 ডিগ্রি ঘুরে 0.3 মি/সেকেন্ড গতিতে চালান।,Bengali,bn
+"Where are you right now, and what direction are you facing?","আপনি এখন কোথায় আছেন, এবং কোন দিকে মুখ করে আছেন?",Bengali,bn
+"Navigate to the corridor at your maximum speed, then rotate in place for 180 degrees.","করিডোরে আপনার সর্বোচ্চ গতিতে যান, তারপর স্থানে ১৮০ ডিগ্রি ঘুরুন।",Bengali,bn
+Send an image of your surroundings and list any humans or chairs you detect.,আপনার আশেপাশের একটি ছবির পাঠান এবং আপনি যে কোনো মানুষ বা চেয়ার শনাক্ত করলে তার তালিকা দিন।,Bengali,bn
+"Go to coordinates x:2, y:2, z:0. While there, turn 90 degrees left and move 1.5 m forward at 0.8 m/s. Then describe what you see, and tell me your orientation and coordinates. Finally, among the named destinations, go where I can cook food.","কোঅর্ডিনেট x:2, y:2, z:0 এ যান। সেখানে থাকাকালীন, ৯০ ডিগ্রি বামে ঘুরুন এবং ০.৮ মি/সে গতিতে ১.৫ মিটার সামনে এগিয়ে যান। তারপর আপনি যা দেখছেন তা বর্ণনা করুন এবং আপনার অবস্থান ও কোঅর্ডিনেট আমাকে বলুন। শেষ পর্যন্ত, নামকৃত গন্তব্যগুলির মধ্যে, সেখানে যান যেখানে আমি খাবার রান্না করতে পারি।",Bengali,bn
+"Move forward 3 meters at 0.25 m/s, rotate 360 degrees with radius 1 meter, then stop.","৩ মিটার এগিয়ে যান ০.২৫ মি/সেকেন্ড গতিতে, ১ মিটার ব্যাসার্ধে ৩৬০ ডিগ্রি ঘুরুন, তারপর থামুন।",Bengali,bn
+"What is your yaw angle right now, and how many objects can you see?","আপনার বর্তমান ইয়aw কোণ কত, এবং আপনি কতটি বস্তু দেখতে পাচ্ছেন?",Bengali,bn
+Head to the workshop and describe what you can see there.,ওয়ার্কশপে যান এবং সেখানে আপনি যা দেখতে পাচ্ছেন তা বর্ণনা করুন।,Bengali,bn
+"Rotate 180 degrees at speed 30 deg/s, then move backward 2 meters at 0.3 m/s.","১৮০ ডিগ্রি ঘুরুন ৩০ ডিগ্রি/সেকেন্ড গতিতে, তারপর ০.৩ মি/সেকেন্ড গতিতে ২ মিটার পেছনে যান।",Bengali,bn
+"Stop all motion after moving right for 2m, then send me details about your current location and any visible obstacles.","ডান দিকে ২ মিটার চলার পর সমস্ত গতি বন্ধ করুন, তারপর আপনার বর্তমান অবস্থান এবং যে কোনো দৃশ্যমান বাধা সম্পর্কে আমাকে বিস্তারিত জানান।",Bengali,bn
+"Please navigate to x:0, y:0, z:0 at a speed of 0.4 m/s, then rotate 90 degrees to the right.","x:0, y:0, z:0 অবস্থানে 0.4 মি/সেকেন্ড গতিতে যান, তারপর ডানদিকে ৯০ ডিগ্রি ঘুরুন।",Bengali,bn
+"Among your possible destinations, pick the one related to answering inquiries about administrative tasks and move there now.","আপনার সম্ভাব্য গন্তব্যগুলির মধ্যে, প্রশাসনিক কাজ সম্পর্কিত প্রশ্নের উত্তর দেওয়ার সাথে সম্পর্কিত যেটি, সেটি বেছে নিন এবং এখনই সেখানে যান।",Bengali,bn
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'person', and approach it by 1 meter.","২ মিটার এগিয়ে যান ০.২ মি/সে গতিতে, তারপর সাম্প্রতিক সনাক্তকৃত 'person' এর দিকে ঘুরুন, এবং তার কাছে ১ মিটার এগিয়ে যান।",Bengali,bn
+Tell me about yourself in Chinese. Which company built you and what can you do?,আমাকে চীনা ভাষায় আপনার সম্পর্কে বলুন। কোন কোম্পানি আপনাকে তৈরি করেছে এবং আপনি কী করতে পারেন?,Bengali,bn
+"Move to coordinate x:3, y:-4, z:0, wait for 10s, and then turn left. Report what you can see within your view. Finally, head to the location where I can enjoy meals and refreshments.","কোঅর্ডিনেট x:3, y:-4, z:0 এ যান, ১০ সেকেন্ড অপেক্ষা করুন, তারপর বামে ঘুরুন। আপনার দৃষ্টিসীমার মধ্যে যা দেখতে পাচ্ছেন তা রিপোর্ট করুন। শেষমেশ, সেই স্থানে যান যেখানে আমি খাবার এবং পানীয় উপভোগ করতে পারি।",Bengali,bn
+There is network connection problem around here. Could you take me to where I can maintain the server equipment,এখানে নেটওয়ার্ক সংযোগের সমস্যা রয়েছে। আপনি কি আমাকে সেখানে নিয়ে যেতে পারেন যেখানে আমি সার্ভার সরঞ্জাম রক্ষণাবেক্ষণ করতে পারি?,Bengali,bn
+"Go to coordinates (2,2,0), turn left 90°, walk forward 1.5 meters at 0.8 m/s. After that, please share your location, orientation, and describe any surroundings you observe.","কোঅর্ডিনেটস (2,2,0) এ যান, বাম দিকে ৯০° ঘুরুন, ০.৮ মি/সে গতিতে ১.৫ মিটার সামনে হাঁটুন। এর পরে, অনুগ্রহ করে আপনার অবস্থান, অভিমুখ এবং আপনি যে কোনো আশেপাশের পরিবেশ লক্ষ্য করেন তা বর্ণনা করুন।",Bengali,bn
+Where can I get information about you?,আপনার সম্পর্কে তথ্য কোথায় পেতে পারি?,Bengali,bn
+Send me a photo of what you can see around you,তোমার চারপাশে যা দেখতে পাচ্ছো তার একটি ছবি আমাকে পাঠাও।,Bengali,bn
+"Move in a rectangular pattern of length 4m and breath 2.5m. Pause for 10s after completion, then return to the location x = 0, y=0, and z = 0.","৪ মিটার দৈর্ঘ্য এবং ২.৫ মিটার প্রস্থের আয়তাকার প্যাটার্নে চলুন। সম্পন্ন হওয়ার পর ১০ সেকেন্ড বিরতি নিন, তারপর অবস্থান x = 0, y = 0, এবং z = 0 এ ফিরে যান।",Bengali,bn
+"Go to the location (0,0,0)","অবস্থান (0,0,0)-এ যান",Bengali,bn
+Move forward 5 meters at a speed of 0.8 m/s.,৫ মিটার এগিয়ে যান ০.৮ মি/সে গতিতে।,Bengali,bn
+"Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in the locations for 10 seconds each. When finished, return to the starting position. I assume that you started at (0,0,0)","স্থানাঙ্ক (2,2,0) এবং (0,6,0) সহ অবস্থানগুলিতে যান। প্রতিটি অবস্থানে ১০ সেকেন্ড থাকুন। শেষ হলে, শুরুর অবস্থানে ফিরে আসুন। আমি ধরে নিচ্ছি আপনি (0,0,0) থেকে শুরু করেছিলেন।",Bengali,bn
+Move backwards at a speed of 100 centimeters per second until you reach a distance of 3000 millimeters.,১০০ সেন্টিমিটার প্রতি সেকেন্ড গতিতে পিছনের দিকে চলুন যতক্ষণ না আপনি ৩০০০ মিলিমিটার দূরত্বে পৌঁছান।,Bengali,bn
+"Turn left and travel 0.04km with your maximum speed.  When finished, return to the location x:0,y:0,z:0.","বাঁ দিকে ঘুরুন এবং আপনার সর্বোচ্চ গতিতে ০.০৪ কিমি ভ্রমণ করুন। শেষ হলে, অবস্থান x:0,y:0,z:0 এ ফিরে আসুন।",Bengali,bn
+"Among the destinations you can navigate to, take me to where I can cook food","গন্তব্যগুলোর মধ্যে যেখানে আপনি যেতে পারেন, আমাকে সেখানে নিয়ে যান যেখানে আমি খাবার রান্না করতে পারি।",Bengali,bn
+"Move diagonally at one meter per second for 3.5 meters, thereafter make a circular movement with a radius of 1.5 meters at your minimum speed.","প্রতি সেকেন্ডে এক মিটার গতিতে ৩.৫ মিটার পর্যন্ত তির্যকভাবে চলুন, এরপর আপনার সর্বনিম্ন গতিতে ১.৫ মিটার ব্যাসার্ধের একটি বৃত্তাকার গতি করুন।",Bengali,bn
+Rotate 360 degrees and move in a rectangular pattern of length 9.8ft and breadth 59 inches,৩৬০ ডিগ্রি ঘুরুন এবং ৯.৮ ফুট দৈর্ঘ্য ও ৫৯ ইঞ্চি প্রস্থের আয়তাকার প্যাটার্নে চলুন।,Bengali,bn
+"Turn left 45 degrees and proceed straight for 5 meters. Pause for 10 seconds, half of the distance","বাঁ দিকে ৪৫ ডিগ্রি ঘুরুন এবং ৫ মিটার সোজা এগিয়ে যান। ১০ সেকেন্ডের জন্য থামুন, দূরত্বের অর্ধেক পথে।",Bengali,bn
+"Could you please tell me your orientation? Also, tell me what direction are you facing?","আপনি কি দয়া করে আপনার অভিমুখ সম্পর্কে বলতে পারেন? এছাড়াও, আপনি কোন দিকে মুখ করে আছেন তা বলুন।",Bengali,bn
+"Among you known destinations, take me to where I can attend meetings, presentations, or conferences","আপনার পরিচিত গন্তব্যগুলির মধ্যে, আমাকে সেখানে নিয়ে যান যেখানে আমি মিটিং, প্রেজেন্টেশন বা কনফারেন্সে অংশগ্রহণ করতে পারি।",Bengali,bn
+"Now it is my break time and I want to enjoy nature . Among your known destinations, could you take me to where I can do that, and then come back to your charge station (0,0,0)","এখন আমার বিরতির সময় এবং আমি প্রকৃতি উপভোগ করতে চাই। আপনার পরিচিত গন্তব্যগুলির মধ্যে, আপনি কি আমাকে সেখানে নিয়ে যেতে পারেন যেখানে আমি তা করতে পারি, এবং তারপর আপনার চার্জ স্টেশনে (0,0,0) ফিরে আসতে পারেন?",Bengali,bn
+Is there a place among your known destinations that one can attend to personal hygiene?,আপনার পরিচিত গন্তব্যগুলোর মধ্যে কি এমন কোনো স্থান আছে যেখানে ব্যক্তিগত পরিচ্ছন্নতা রক্ষা করা যায়?,Bengali,bn
+"Advance one and half meters, then rotate 90 degrees left.","দেড় মিটার অগ্রসর হন, তারপর ৯০ ডিগ্রি বামে ঘুরুন।",Bengali,bn
+There are smokes coming from the kitchen. Could you go there and tell me what you can see. Do not forget to send me photo of the surrounding immediately you get there,রান্নাঘর থেকে ধোঁয়া আসছে। তুমি কি সেখানে গিয়ে দেখতে পারো কী দেখতে পাচ্ছো। সেখানে পৌঁছানোর সাথে সাথে আশেপাশের একটি ছবি আমাকে পাঠাতে ভুলবে না।,Bengali,bn
+"Go to x:2, y:-1, z:0 at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","x:2, y:-1, z:0 এ 0.5 মি/সেকেন্ড গতিতে যান, তারপর বামে ৯০ ডিগ্রি ঘুরুন এবং ১ মিটার সামনে এগিয়ে যান।",Bengali,bn
+"Advance 2 meters at 0.3 m/s, rotate 45° to the right, and then reverse for 1 meter.","২ মিটার ০.৩ মি/সে গতিতে অগ্রসর হন, ডানদিকে ৪৫° ঘুরুন, এবং তারপর ১ মিটার পেছনে যান।",Bengali,bn
+"Where are you right now, and what is your orientation?","আপনি এখন কোথায় আছেন, এবং আপনার অবস্থান কী?",Bengali,bn
+Navigate to the newly detected sofa in the living area.,নেভিগেট করুন লিভিং এরিয়ায় নতুনভাবে সনাক্তকৃত সোফায়।,Bengali,bn
+Head to the secretary's office without exceeding 0.4 m/s.,সচিবের অফিসে যান 0.4 মি/সেকেন্ডের বেশি গতি না করে।,Bengali,bn
+"Rotate 180 degrees at radius 2 meters and speed 0.25 m/s, then stop all movement.","রেডিয়াস ২ মিটার এবং গতি ০.২৫ মি/সেকেন্ডে ১৮০ ডিগ্রি ঘোরান, তারপর সমস্ত গতি বন্ধ করুন।",Bengali,bn
+Can you tell me which objects are directly in front of you now?,আপনি কি বলতে পারেন কোন বস্তুগুলি এখন আপনার সরাসরি সামনে রয়েছে?,Bengali,bn
+"Drive forward 1 meter, then rotate to face the lamp you just detected.","১ মিটার সামনে এগিয়ে যান, তারপর আপনি যে বাতিটি সনাক্ত করেছেন তার দিকে ঘুরুন।",Bengali,bn
+"Stop everything you are doing right now, and head to Prof.'s office.","আপনি এখন যা করছেন সবকিছু থামান, এবং Prof.'র অফিসে যান।",Bengali,bn
+Kindly capture an image of your current environment and send it over.,আপনার বর্তমান পরিবেশের একটি ছবি তুলে পাঠিয়ে দিন।,Bengali,bn
+"Among your known destinations, take me to the place where I can work on metal cutting task","আপনার পরিচিত গন্তব্যগুলির মধ্যে, আমাকে সেই স্থানে নিয়ে যান যেখানে আমি ধাতু কাটার কাজ করতে পারি।",Bengali,bn
+"Move forward 3 meters at speed 0.2 m/s, then turn left 90 degrees.","৩ মিটার এগিয়ে যান ০.২ মি/সেকেন্ড গতিতে, তারপর বাম দিকে ৯০ ডিগ্রি ঘুরুন।",Bengali,bn
+"Go to the location (-1,3,0) at max speed, then describe everything you detect there.","অধিকতম গতিতে অবস্থান (-1,3,0)-এ যান, তারপর সেখানে আপনি যা কিছু সনাক্ত করেন তা বর্ণনা করুন।",Bengali,bn
+"Which direction are you facing, and what is your yaw angle in degrees?","আপনি কোন দিকে মুখ করে আছেন, এবং আপনার ইয়াও কোণ কত ডিগ্রি?",Bengali,bn
+Please turn right and move 2 meters at 0.3 m/s,দয়া করে ডান দিকে ঘুরুন এবং ০.৩ মি/সে গতিতে ২ মিটার এগিয়ে যান।,Bengali,bn
+What is your maximum movement speed?,আপনার সর্বোচ্চ গতি কত?,Bengali,bn
+"Send me a live image, then list any potential obstacles you detect.","আমাকে একটি লাইভ ইমেজ পাঠাও, তারপর তুমি যে কোনো সম্ভাব্য বাধা শনাক্ত করো।",Bengali,bn
+"Reverse for four meters at 0.5 m/s, then rotate 180°.","চার মিটার পিছনে যান ০.৫ মি/সে গতিতে, তারপর ১৮০° ঘুরুন।",Bengali,bn
+"Rotate to face the newly detected chair, then move forward 1 meter at 0.2 m/s.","নতুন সনাক্তকৃত চেয়ারের দিকে ঘুরুন, তারপর ০.২ মি/সে গতিতে ১ মিটার সামনে এগিয়ে যান।",Bengali,bn
+Describe any humans in your field of view right now.,আপনার দৃষ্টিসীমায় বর্তমানে থাকা যে কোনো মানুষের বর্ণনা করুন।,Bengali,bn
+"Travel ahead for 2 meters, turn 90° using a 1-meter radius arc, then continue forward 2 more meters.","২ মিটার সামনে এগিয়ে যান, ১ মিটার ব্যাসার্ধের আর্ক ব্যবহার করে ৯০° ঘুরুন, তারপর আরও ২ মিটার সামনে এগিয়ে যান।",Bengali,bn
+"Navigate to (5, -2, 0); upon detecting any person present, halt right in front of them.","(৫, -২, ০) এ নেভিগেট করুন; কোনো ব্যক্তি উপস্থিত থাকলে, তাদের ঠিক সামনে থামুন।",Bengali,bn
+Please list your currently available abilities or tasks you can carry out.,অনুগ্রহ করে আপনার বর্তমানে উপলব্ধ ক্ষমতা বা আপনি যে কাজগুলি সম্পন্ন করতে পারেন সেগুলি তালিকাভুক্ত করুন।,Bengali,bn
+"Please hurry to the kitchen; once you've arrived, provide a description of what you see.","দয়া করে তাড়াতাড়ি রান্নাঘরে যান; আপনি পৌঁছানোর পর, আপনি যা দেখছেন তার একটি বর্ণনা দিন।",Bengali,bn
+"Go forward 1 meter, then reverse for 1 meter, and finally rotate left 90° at a rate of 20 deg/s.","১ মিটার সামনে যান, তারপর ১ মিটার পেছনে যান, এবং শেষে ২০ ডিগ্রি/সেকেন্ড হারে বাম দিকে ৯০° ঘুরুন।",Bengali,bn
+"Proceed to (1,4,0) at 0.3 m/s, execute a 180° rotation, and report your visual observations.","(১,৪,০) এ ০.৩ মি/সে গতিতে এগিয়ে যান, ১৮০° ঘূর্ণন সম্পন্ন করুন, এবং আপনার দৃশ্যমান পর্যবেক্ষণগুলি রিপোর্ট করুন।",Bengali,bn
+Could you rotate to face the lamp in the corner and then approach it by 1.5 meters?,আপনি কি কোণার বাতির দিকে মুখ ঘুরিয়ে তারপর ১.৫ মিটার কাছে যেতে পারেন?,Bengali,bn
+"Could you provide your current position and orientation, please?","আপনি কি আপনার বর্তমান অবস্থান এবং অভিমুখ প্রদান করতে পারেন, অনুগ্রহ করে?",Bengali,bn
+"Stop all actions, then turn right 45 degrees and move 2 meters at 0.2 m/s.","সমস্ত কার্যক্রম বন্ধ করুন, তারপর ডানদিকে ৪৫ ডিগ্রি ঘুরুন এবং ০.২ মি/সে গতিতে ২ মিটার এগিয়ে যান।",Bengali,bn
+"Among your known destinations, take me to where I can wash my hands.","আপনার পরিচিত গন্তব্যগুলোর মধ্যে, আমাকে সেখানে নিয়ে যান যেখানে আমি আমার হাত ধুতে পারি।",Bengali,bn
+"Drive in a 180° arc with a 3-meter radius at 0.25 m/s, then come to a complete stop.","৩-মিটার ব্যাসার্ধে ১৮০° আর্কে ০.২৫ মি/সে গতিতে চালান, তারপর সম্পূর্ণ থেমে যান।",Bengali,bn
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","২ মিটার এগিয়ে যান ০.৪ মি/সে গতিতে, ৯০ ডিগ্রি ডানে ঘুরুন, তারপর আপনি যে কোনো বস্তু সনাক্ত করেন তা বর্ণনা করুন।",Bengali,bn
+"Head to (-3, 2, 0). Turn left 90° there, then move forward 1.5 m at 0.2 m/s.","(-3, 2, 0) এ যান। সেখানে ৯০° বামে ঘুরুন, তারপর ০.২ মি/সে গতিতে ১.৫ মি সামনে এগিয়ে যান।",Bengali,bn
+Kindly provide a snapshot of what is currently in front of you.,দয়া করে আপনার সামনে বর্তমানে যা আছে তার একটি স্ন্যাপশট প্রদান করুন।,Bengali,bn
+"If you see a 'trash bin', navigate to it and stop 0.5 meters away.","যদি আপনি একটি 'trash bin' দেখেন, তাহলে তার দিকে যান এবং ০.৫ মিটার দূরে থামুন।",Bengali,bn
+Circle around a 1-meter radius for a full 360° at 1 m/s.,১ মিটার ব্যাসার্ধের চারপাশে ১ মি/সে গতিতে সম্পূর্ণ ৩৬০° ঘুরুন।,Bengali,bn
+Please share your location and your heading direction at this moment.,অনুগ্রহ করে এই মুহূর্তে আপনার অবস্থান এবং আপনার গন্তব্যের দিকটি শেয়ার করুন।,Bengali,bn
+"Go to the corridor at top speed, then turn around 180° on the spot.","করিডোরে সর্বোচ্চ গতিতে যান, তারপর সেখানেই ১৮০° ঘুরে দাঁড়ান।",Bengali,bn
+"Please capture and send a photo of the area, and note if you see any people or chairs.",অনুগ্রহ করে এলাকার একটি ছবি তুলে পাঠান এবং আপনি যদি কোনো মানুষ বা চেয়ার দেখতে পান তবে তা নোট করুন।,Bengali,bn
+"Travel to (2,2,0), rotate left 90°, advance 1.5 m at 0.8 m/s, then explain your surroundings, orientation, and location. Lastly, proceed to the place designated for cooking.","(2,2,0) এ ভ্রমণ করুন, বাম দিকে ৯০° ঘুরুন, ০.৮ মি/সেকেন্ড গতিতে ১.৫ মি এগিয়ে যান, তারপর আপনার চারপাশ, অভিমুখ এবং অবস্থান ব্যাখ্যা করুন। সর্বশেষে, রান্নার জন্য নির্ধারিত স্থানে যান।",Bengali,bn
+"Advance 3 meters at 0.25 m/s, make a full 360° rotation around a 1-meter radius, and then halt.","৩ মিটার অগ্রসর হন ০.২৫ মি/সে গতিতে, ১ মিটার ব্যাসার্ধে সম্পূর্ণ ৩৬০° ঘূর্ণন করুন, তারপর থামুন।",Bengali,bn
+Please state your current yaw angle and the count of objects in your vision.,আপনার বর্তমান ইয়াও কোণ এবং আপনার দৃষ্টিতে থাকা বস্তুগুলির সংখ্যা উল্লেখ করুন।,Bengali,bn
+Head to the newly detected storage box in the workshop and stop right in front of it.,নতুনভাবে সনাক্ত করা স্টোরেজ বক্সের দিকে ওয়ার্কশপে যান এবং এর ঠিক সামনে থামুন।,Bengali,bn
+"Spin around 180° at 30 deg/s, then reverse 2 meters at 0.3 m/s.","১৮০° ঘুরুন ৩০ ডিগ্রি/সেকেন্ডে, তারপর ০.৩ মি/সেকেন্ডে ২ মিটার বিপরীত দিকে যান।",Bengali,bn
+"Stop all motion, then send me details about your current location and any visible obstacles.","সমস্ত গতি বন্ধ করুন, তারপর আপনার বর্তমান অবস্থান এবং যে কোনো দৃশ্যমান বাধা সম্পর্কে আমাকে বিস্তারিত পাঠান।",Bengali,bn
+"Go to (0,0,0) at 0.4 m/s, then execute a 90° right turn.","(0,0,0) এ 0.4 মি/সেকেন্ড গতিতে যান, তারপর 90° ডান দিকে ঘুরুন।",Bengali,bn
+"Among your possible destinations, pick the one related to answering inquiries and move there now.","আপনার সম্ভাব্য গন্তব্যগুলির মধ্যে, যেটি প্রশ্নের উত্তর দেওয়ার সাথে সম্পর্কিত, সেটি বেছে নিন এবং এখনই সেখানে যান।",Bengali,bn
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'plant', and approach it by 1 meter.","২ মিটার এগিয়ে যান ০.২ মি/সে গতিতে, তারপর সাম্প্রতিক সনাক্তকৃত 'plant' এর দিকে ঘুরুন, এবং তার কাছে ১ মিটার এগিয়ে যান।",Bengali,bn
+Send me your current coordinates.,আমাকে তোমার বর্তমান স্থানাঙ্ক পাঠাও।,Bengali,bn
+"Perform a 270-degree rotation. Then, move in a V-shape of lengths 200cm each","২৭০-ডিগ্রি ঘূর্ণন সম্পন্ন করুন। তারপর, প্রতিটি ২০০ সেমি দৈর্ঘ্যের V-আকৃতিতে সরুন।",Bengali,bn
+"Step back by half a meter. Take a snapshot of what's ahead, and describe what you can see.",অর্ধ মিটার পেছনে যান। সামনে যা আছে তার একটি স্ন্যাপশট নিন এবং আপনি যা দেখতে পাচ্ছেন তা বর্ণনা করুন।,Bengali,bn
+"Describe what can you detect with your field of view. Then, walk towards any of the detected object and stop 1 meter before it.","আপনার দৃষ্টিসীমায় আপনি কী সনাক্ত করতে পারেন তা বর্ণনা করুন। তারপর, সনাক্তকৃত যে কোনো বস্তুর দিকে হাঁটুন এবং তার ১ মিটার আগে থামুন।",Bengali,bn
+Head to the corridor. Rotate to face south which is 90 degrees to the left.,"করিডোরের দিকে যান। দক্ষিণের দিকে মুখ করার জন্য ঘুরুন, যা বাম দিকে ৯০ ডিগ্রি।",Bengali,bn
+"Assuming your start position is (0,0,0). Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in each location for 10 seconds. When finished, return to the starting position.","ধরা যাক আপনার শুরুর অবস্থান (0,0,0)। স্থানাঙ্ক (2,2,0) এবং (0,6,0) সহ অবস্থানগুলিতে যান। প্রতিটি স্থানে 10 সেকেন্ড থাকুন। শেষ হলে, শুরুর অবস্থানে ফিরে আসুন।",Bengali,bn
+"I want you to move backwards at 100 centimetres per second until you reach a distance of 3000 millimetres. When you reach there, send me a photo of what you can see in front of you.","আমি চাই তুমি প্রতি সেকেন্ডে ১০০ সেন্টিমিটার গতিতে পিছনের দিকে যাও যতক্ষণ না তুমি ৩০০০ মিলিমিটার দূরত্বে পৌঁছাও। সেখানে পৌঁছালে, তোমার সামনে যা দেখতে পাচ্ছো তার একটি ছবি আমাকে পাঠাও।",Bengali,bn

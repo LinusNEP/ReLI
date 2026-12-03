@@ -1,0 +1,131 @@
+﻿text,translated_text,language,language_code
+"Could you go to the destination x = 2, y = 2, z = 0. While there, turn 90 degrees to the left and move 1.5m forward at the speed of 0.8m/s. Afterwards, describe what you can see around you. Also, send me details about your current orientation and your coordinates.",هل يمكنك الذهاب إلى الوجهة x = 2، y = 2، z = 0. بينما أنت هناك، اتجه 90 درجة إلى اليسار وتحرك 1.5 متر إلى الأمام بسرعة 0.8 متر/ثانية. بعد ذلك، اصف ما يمكنك رؤيته حولك. أيضا، أرسل لي تفاصيل عن توجهك الحالي وإحداثياتك.,Arabic,ar
+"Go to the location with coordinates (6, 0, 0). While there, turn 90 degrees to the right and describe what you can see around you. Afterwards, move 2.5 m forward at the speed of 0.8 m/s. Then, send me details about your current orientation and your coordinates. Finally, among your known destinations, head to the location where one can make administrative inquiries. Do not forget to send me a photo when you complete the tasks and return to the position (0, 0,0).",انتقل إلى الموقع ذو الإحداثيات (6، 0، 0). بينما أنت هناك، قم بالتدوير 90 درجة إلى اليمين وصف ما يمكنك رؤيته حولك. بعد ذلك، تحرك 2.5 متر إلى الأمام بسرعة 0.8 متر/ثانية. ثم، أرسل لي تفاصيل عن توجهك الحالي وإحداثياتك. أخيرًا، من بين وجهاتك المعروفة، انتقل إلى الموقع الذي يمكن فيه القيام بالاستفسارات الإدارية. لا تنسى أن ترسل لي صورة عندما تكمل المهام وتعود إلى الموقع (0، 0، 0).,Arabic,ar
+"How long would it take you to travel between the locations (2, 2, 0) and (0, -6, 0) at the speed of 2.88km/hr?",كم من الوقت سيستغرقك السفر بين المواقع (2، 2، 0) و (0، -6، 0) بسرعة 2.88 كم/ساعة؟,Arabic,ar
+"Go to (2, -1, 0) at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.",انتقل إلى (2، -1، 0) بسرعة 0.5 متر/ثانية، ثم قم بالدوران 90 درجة إلى اليسار وتقدم 1 متر للأمام.,Arabic,ar
+"Move 2 meters forward at speed 0.3 m/s, turn right 45 degrees, then move 1 meter backward.",تحرك للأمام مسافة 2 متر بسرعة 0.3 م/ث، ثم اتجه يمينا بزاوية 45 درجة، ثم تحرك متر واحد للخلف.,Arabic,ar
+"Where are you right now, and what is your orientation?",أين أنت الآن، وما هو توجهك؟,Arabic,ar
+Navigate to the newly detected chair close to you.,انتقل إلى الكرسي الذي تم اكتشافه حديثًا بالقرب منك.,Arabic,ar
+Head to the secretary's office without exceeding 0.4 m/s.,اتجه إلى مكتب السكرتير دون تجاوز 0.4 م / ث.,Arabic,ar
+"Rotate 180 degrees at radius 0.5 meters and speed 0.25 m/s, then stop all movement.",قم بالدوران 180 درجة عند نصف متر كنصف قطر وبسرعة 0.25 متر/ثانية، ثم أوقف كل الحركة.,Arabic,ar
+What objects do you see in front of you currently?,ما هي الأشياء التي تراها أمامك حاليا؟,Arabic,ar
+"Drive forward 1 meter, then rotate to face any detected with the highest probabilitiy.",قم بالقيادة للأمام متر واحد، ثم قم بالدوران لمواجهة أي شيء تم اكتشافه بأعلى احتمالية.,Arabic,ar
+"Move back. Pause for 10s, then move in a sqaure pattern of length 3.5m.",ابتعد للخلف. قم بالتوقف لمدة 10 ثوانٍ، ثم اتجه بنمط مربع بطول 3.5 متر.,Arabic,ar
+Please take a picture of your surroundings and send it to me.,يرجى التقاط صورة لمحيطك وإرسالها إلي.,Arabic,ar
+"Among your known destinations, take me to the place where I can handle administrative tasks.",من بين وجهاتك المعروفة، أخذني إلى المكان الذي يمكنني فيه التعامل مع المهام الإدارية.,Arabic,ar
+"Move forward 1.2 meters at speed 0.2 m/s, then turn left 90 degrees, then move backward 2 meters.",تقدم للأمام 1.2 متر بسرعة 0.2 م/ث، ثم اتجه يساراً 90 درجة، ثم اتجه للخلف 2 متر.,Arabic,ar
+"Go to the location x:-1, y:3, z:0 at max speed, then describe everything you detect there.",انتقل إلى الموقع x: -1، y: 3، z: 0 بأقصى سرعة، ثم اصف كل ما تكتشفه هناك.,Arabic,ar
+"Which direction are you facing, and what is your yaw angle in degrees?",في أي اتجاه أنت تواجه، وما هو زاوية الإلتفاف لديك بالدرجات؟,Arabic,ar
+Move front and then navigate to the workshop.,انتقل إلى الأمام ثم توجه إلى الورشة.,Arabic,ar
+Please rotate 45 degrees to the left and move 2 meters at 0.3 m/s.,يرجى التدوير 45 درجة إلى اليسار والتحرك 2 متر بسرعة 0.3 م/ث.,Arabic,ar
+"What is your maximum movement speed, and how far can you travel at 0.5m/s?",ما هي السرعة القصوى لحركتك، وكم يمكنك السفر بسرعة 0.5 متر/ثانية؟,Arabic,ar
+"Send me a live image, then list any potential obstacles you detect.",أرسل لي صورة مباشرة، ثم اذكر أي عوائق محتملة تكتشفها.,Arabic,ar
+Move backward 1.5 meters at 0.5 m/s and then turn 180 degrees.,تحرك للخلف 1.5 متر بسرعة 0.5 م/ث ثم ادر 180 درجة.,Arabic,ar
+"Take me to the place where I can cook meals, but keep your speed under 0.4 m/s.",خذني إلى المكان الذي يمكنني فيه طهي الوجبات، ولكن حافظ على سرعتك أقل من 0.4 م/ث.,Arabic,ar
+"Rotate to face any detected chair, then move forward 1 meter at 0.2 m/s towards it.",قم بالدوران لمواجهة أي كرسي تم اكتشافه، ثم تحرك للأمام متر واحد بسرعة 0.2 م/ث نحوه.,Arabic,ar
+Describe any object in your field of view right now.,وصف أي كائن في مجال رؤيتك الآن.,Arabic,ar
+"Move forward 2 meters, rotate 90 degrees with radius 1 meter, then proceed another 2 meters.",تقدم للأمام مترين، قم بالدوران 90 درجة بنصف قطر متر واحد، ثم تابع التقدم مترين آخرين.,Arabic,ar
+"Head to x:5, y:-2, z:0, and if you see a person there, stop in front of them.",اتجه إلى x:5، y:-2، z:0، وإذا رأيت شخصًا هناك، توقف أمامهم.,Arabic,ar
+Which tasks are you capable of performing right now?,ما هي المهام التي تستطيع أن تقوم بها الآن؟,Arabic,ar
+"Go to the kitchen quickly, then describe your surroundings once you arrive.",اذهب إلى المطبخ بسرعة، ثم اصف محيطك بمجرد وصولك.,Arabic,ar
+"Move forward 1 meter, move backward 1 meter, then turn left 90 degrees at speed 20 deg/s.",تقدم للأمام متر واحد، ارجع للخلف متر واحد، ثم اتجه يساراً 90 درجة بسرعة 20 درجة/ثانية.,Arabic,ar
+"Navigate to the location x:1, y:4, z:0 at 0.3 m/s, rotate 180 degrees, and describe what you see.",انتقل إلى الموقع x:1، y:4، z:0 بسرعة 0.3 م/ث، قم بالدوران 180 درجة، وصف ما تراه.,Arabic,ar
+Could you rotate to face any detected person and then approach it by 1.5 meters?,هل يمكنك التدوير لمواجهة أي شخص تم اكتشافه ثم الاقتراب منه بمقدار 1.5 متر؟,Arabic,ar
+Tell me your current orientation and coordinates.,أخبرني باتجاهك الحالي وإحداثياتك.,Arabic,ar
+"Turn right 45 degrees, stop all actions for 8 seconds, and then move forward for 2 meters at 0.2 m/s.",استدر يميناً 45 درجة، أوقف جميع الأفعال لمدة 8 ثوانٍ، ثم تقدم لمسافة 2 متر بسرعة 0.2 م/ث.,Arabic,ar
+"Among your known destinations, take me to where I can print documents or manage printing tasks.",من بين وجهاتك المعروفة، قدّمني إلى المكان الذي يمكنني فيه طباعة الوثائق أو إدارة مهام الطباعة.,Arabic,ar
+"Perform a semicircle drive with radius 3 m for 180 degrees at 0.25 m/s, then stop.",قم بالقيادة بشكل نصف دائري بنصف قطر 3 متر لمدى 180 درجة بسرعة 0.25 متر/ثانية، ثم توقف.,Arabic,ar
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.",تقدم للأمام مترين بسرعة 0.4 م/ث، ثم اتجه يميناً 90 درجة، ثم اصف أي أشياء تكتشفها.,Arabic,ar
+"Go to x:-3, y:2, z:0, then rotate 90 degrees left, then move 1.5 meters forward at 0.2 m/s.",انتقل إلى x: -3، y: 2، z: 0، ثم قم بالدوران 90 درجة إلى اليسار، ثم اتجه 1.5 متر إلى الأمام بسرعة 0.2 م/ث.,Arabic,ar
+Please show me an image of your front view now.,من فضلك، أرني صورة للواجهة الأمامية لديك الآن.,Arabic,ar
+What company built you and what are your capabuilities?,ما هي الشركة التي قامت ببنائك وما هي قدراتك؟,Arabic,ar
+Drive in a circular path of radius 2 m for 360 degrees at speed 0.3 m/s.,قد بمسار دائري بنصف قطر 2 متر لمدة 360 درجة بسرعة 0.3 متر/ثانية.,Arabic,ar
+"Where are you right now, and what direction are you facing?",أين أنت الآن، وفي أي اتجاه تواجه؟,Arabic,ar
+"Navigate to the corridor at your maximum speed, then rotate in place for 180 degrees.",انتقل إلى الممر بأقصى سرعة لديك، ثم قم بالدوران في مكانك لمدى 180 درجة.,Arabic,ar
+Send an image of your surroundings and list any humans or chairs you detect.,أرسل صورة لمحيطك وقم بتسجيل أي بشر أو كراسي تكتشفها.,Arabic,ar
+"Go to coordinates x:2, y:2, z:0. While there, turn 90 degrees left and move 1.5 m forward at 0.8 m/s. Then describe what you see, and tell me your orientation and coordinates. Finally, among the named destinations, go where I can cook food.",انتقل إلى الإحداثيات x:2، y:2، z:0. بينما أنت هناك، اتجه 90 درجة إلى اليسار وتحرك 1.5 متر إلى الأمام بسرعة 0.8 متر/ثانية. ثم اصف ما تراه، وأخبرني عن توجهك وإحداثياتك. وأخيراً، من بين الوجهات المسماة، اذهب إلى المكان الذي يمكنني فيه طهي الطعام.,Arabic,ar
+"Move forward 3 meters at 0.25 m/s, rotate 360 degrees with radius 1 meter, then stop.",تقدم 3 أمتار بسرعة 0.25 م / ث، ثم قم بالدوران 360 درجة بنصف قطر 1 متر، ثم توقف.,Arabic,ar
+"What is your yaw angle right now, and how many objects can you see?",ما هو زاوية الإنحراف لديك الآن، وكم عدد الأشياء التي يمكنك رؤيتها؟,Arabic,ar
+Head to the workshop and describe what you can see there.,اتجه إلى ورشة العمل وصف ما يمكنك رؤيته هناك.,Arabic,ar
+"Rotate 180 degrees at speed 30 deg/s, then move backward 2 meters at 0.3 m/s.",قم بالدوران 180 درجة بسرعة 30 درجة/ثانية، ثم اتجه للخلف 2 متر بسرعة 0.3 متر/ثانية.,Arabic,ar
+"Stop all motion after moving right for 2m, then send me details about your current location and any visible obstacles.",أوقف كل حركة بعد التحرك يمينا لمسافة 2 متر، ثم أرسل لي تفاصيل عن موقعك الحالي وأي عوائق مرئية.,Arabic,ar
+"Please navigate to x:0, y:0, z:0 at a speed of 0.4 m/s, then rotate 90 degrees to the right.",يرجى التوجيه إلى x:0، y:0، z:0 بسرعة 0.4 م/ث، ثم قم بالدوران 90 درجة إلى اليمين.,Arabic,ar
+"Among your possible destinations, pick the one related to answering inquiries about administrative tasks and move there now.",من بين وجهاتك المحتملة، اختر الواحدة المتعلقة بالرد على الاستفسارات حول المهام الإدارية وانتقل إليها الآن.,Arabic,ar
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'person', and approach it by 1 meter.",تقدم للأمام مترين بسرعة 0.2 م/ث، ثم قم بالدوران لمواجهة 'الشخص' الذي تم اكتشافه مؤخرًا، واقترب منه بمتر واحد.,Arabic,ar
+Tell me about yourself in Chinese. Which company built you and what can you do?,أخبرني عن نفسك بالصينية. أي شركة قامت ببنائك وما الذي يمكنك القيام به؟,Arabic,ar
+"Move to coordinate x:3, y:-4, z:0, wait for 10s, and then turn left. Report what you can see within your view. Finally, head to the location where I can enjoy meals and refreshments.",انتقل إلى الإحداثيات x:3، y:-4، z:0، انتظر لمدة 10 ثوانٍ، ثم اتجه إلى اليسار. أبلغ عما يمكنك رؤيته ضمن مجال رؤيتك. وأخيرًا، اتجه إلى المكان الذي يمكنني فيه الاستمتاع بالوجبات والمرطبات.,Arabic,ar
+There is network connection problem around here. Could you take me to where I can maintain the server equipment,هناك مشكلة في اتصال الشبكة حول هذا المكان. هل يمكنك أن تأخذني إلى المكان الذي يمكنني فيه صيانة معدات الخادم؟,Arabic,ar
+"Go to coordinates (2,2,0), turn left 90°, walk forward 1.5 meters at 0.8 m/s. After that, please share your location, orientation, and describe any surroundings you observe.","انتقل إلى الإحداثيات (2,2,0)، ثم اتجه يسارًا 90°، وتقدم للأمام 1.5 متر بسرعة 0.8 م/ث. بعد ذلك، يرجى مشاركة موقعك، واتجاهك، ووصف أي محيط تلاحظه.",Arabic,ar
+Where can I get information about you?,أين يمكنني الحصول على معلومات عنك؟,Arabic,ar
+Send me a photo of what you can see around you,أرسل لي صورة لما تستطيع رؤيته حولك,Arabic,ar
+"Move in a rectangular pattern of length 4m and breath 2.5m. Pause for 10s after completion, then return to the location x = 0, y=0, and z = 0.",تحرك بنمط مستطيل بطول 4 متر وعرض 2.5 متر. قم بالتوقف لمدة 10 ثوانٍ بعد الانتهاء، ثم عد إلى الموقع x = 0، y = 0، وz = 0.,Arabic,ar
+"Go to the location (0,0,0)","اذهب إلى الموقع (0,0,0)",Arabic,ar
+Move forward 5 meters at a speed of 0.8 m/s.,تقدم للأمام 5 أمتار بسرعة 0.8 م/ث.,Arabic,ar
+"Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in the locations for 10 seconds each. When finished, return to the starting position. I assume that you started at (0,0,0)","انتقل إلى المواقع ذات الإحداثيات (2,2,0) و(0,6,0). قم بالبقاء في كل موقع لمدة 10 ثوانٍ. عند الانتهاء، عُد إلى نقطة البداية. أفترض أنك بدأت في (0,0,0)",Arabic,ar
+Move backwards at a speed of 100 centimeters per second until you reach a distance of 3000 millimeters.,تحرك للخلف بسرعة 100 سنتيمتر في الثانية حتى تصل إلى مسافة 3000 مليمتر.,Arabic,ar
+"Turn left and travel 0.04km with your maximum speed.  When finished, return to the location x:0,y:0,z:0.",استدر إلى اليسار وسافر مسافة 0.04 كم بأقصى سرعة لديك. عند الانتهاء، عُد إلى الموقع x:0،y:0،z:0.,Arabic,ar
+"Among the destinations you can navigate to, take me to where I can cook food",من بين الوجهات التي يمكنك التوجيه إليها، خذني إلى المكان الذي يمكنني فيه طهي الطعام,Arabic,ar
+"Move diagonally at one meter per second for 3.5 meters, thereafter make a circular movement with a radius of 1.5 meters at your minimum speed.",تحرك بشكل قطري بسرعة متر واحد في الثانية لمسافة 3.5 أمتار، بعد ذلك قم بحركة دائرية بنصف قطر 1.5 متر بأقل سرعة لديك.,Arabic,ar
+Rotate 360 degrees and move in a rectangular pattern of length 9.8ft and breadth 59 inches,قم بالدوران 360 درجة وتحرك بنمط مستطيل بطول 9.8 قدم وعرض 59 بوصة,Arabic,ar
+"Turn left 45 degrees and proceed straight for 5 meters. Pause for 10 seconds, half of the distance",استدر لليسار 45 درجة وتقدم مباشرة لمسافة 5 أمتار. قم بالتوقف لمدة 10 ثوانٍ، نصف المسافة,Arabic,ar
+"Could you please tell me your orientation? Also, tell me what direction are you facing?",هل يمكنك من فضلك أن تخبرني باتجاهك؟ كما أود أن تخبرني، في أي اتجاه تواجه؟,Arabic,ar
+"Among you known destinations, take me to where I can attend meetings, presentations, or conferences",من بين الوجهات المعروفة لديك، أرجو أن تأخذني إلى المكان الذي يمكنني فيه حضور الاجتماعات، العروض التقديمية، أو المؤتمرات,Arabic,ar
+"Now it is my break time and I want to enjoy nature . Among your known destinations, could you take me to where I can do that, and then come back to your charge station (0,0,0)","الآن هو وقت استراحتي وأرغب في الاستمتاع بالطبيعة. من بين الوجهات المعروفة لديك، هل يمكنك أن تأخذني إلى المكان الذي يمكنني فيه القيام بذلك، ثم العودة إلى محطة الشحن الخاصة بك (0,0,0)",Arabic,ar
+Is there a place among your known destinations that one can attend to personal hygiene?,هل يوجد مكان بين وجهاتكم المعروفة يمكن أن يقوم الشخص فيه بالعناية بالنظافة الشخصية؟,Arabic,ar
+"Advance one and half meters, then rotate 90 degrees left.",تقدم متر ونصف، ثم ادر 90 درجة إلى اليسار.,Arabic,ar
+There are smokes coming from the kitchen. Could you go there and tell me what you can see. Do not forget to send me photo of the surrounding immediately you get there,هناك دخان يخرج من المطبخ. هل يمكنك الذهاب هناك وإخباري بما تستطيع رؤيته. لا تنسى أن ترسل لي صورة للمحيط فور وصولك هناك.,Arabic,ar
+"Go to x:2, y:-1, z:0 at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.",انتقل إلى x:2، y:-1، z:0 بسرعة 0.5 م/ث، ثم قم بالدوران 90 درجة إلى اليسار وتقدم 1 متر.,Arabic,ar
+"Advance 2 meters at 0.3 m/s, rotate 45° to the right, and then reverse for 1 meter.",تقدم 2 متر بسرعة 0.3 م/ث، ثم ادر 45° إلى اليمين، وبعدها ارجع للخلف متر واحد.,Arabic,ar
+"Where are you right now, and what is your orientation?",أين أنت الآن، وما هو توجهك؟,Arabic,ar
+Navigate to the newly detected sofa in the living area.,انتقل إلى الأريكة التي تم اكتشافها حديثًا في منطقة المعيشة.,Arabic,ar
+Head to the secretary's office without exceeding 0.4 m/s.,اتجه إلى مكتب السكرتير دون تجاوز 0.4 م/ث.,Arabic,ar
+"Rotate 180 degrees at radius 2 meters and speed 0.25 m/s, then stop all movement.",قم بالدوران 180 درجة عند نصف قطر 2 متر وبسرعة 0.25 م/ث، ثم أوقف كل الحركة.,Arabic,ar
+Can you tell me which objects are directly in front of you now?,هل يمكنك أن تخبرني أي الأشياء مباشرة أمامك الآن؟,Arabic,ar
+"Drive forward 1 meter, then rotate to face the lamp you just detected.",قد قدماً لمتر واحد، ثم قم بالدوران لتواجه اللمبة التي اكتشفتها للتو.,Arabic,ar
+"Stop everything you are doing right now, and head to Prof.'s office.",أوقف كل ما تقوم به الآن، وتوجه إلى مكتب البروفيسور.,Arabic,ar
+Kindly capture an image of your current environment and send it over.,يرجى التقاط صورة للبيئة المحيطة بك حاليا وإرسالها.,Arabic,ar
+"Among your known destinations, take me to the place where I can work on metal cutting task",من بين وجهاتك المعروفة، أخذني إلى المكان الذي يمكنني فيه العمل على مهمة قطع المعادن,Arabic,ar
+"Move forward 3 meters at speed 0.2 m/s, then turn left 90 degrees.",تقدم للأمام 3 أمتار بسرعة 0.2 م/ث، ثم اتجه يساراً 90 درجة.,Arabic,ar
+"Go to the location (-1,3,0) at max speed, then describe everything you detect there.","انتقل إلى الموقع (-1,3,0) بأقصى سرعة، ثم اصف كل ما تكتشفه هناك.",Arabic,ar
+"Which direction are you facing, and what is your yaw angle in degrees?",في أي اتجاه أنت تواجه، وما هو زاوية الإلتواء لديك بالدرجات؟,Arabic,ar
+Please turn right and move 2 meters at 0.3 m/s,يرجى التحول يمينا والتحرك مترين بسرعة 0.3 م/ث,Arabic,ar
+What is your maximum movement speed?,ما هي أقصى سرعة حركة لديك؟,Arabic,ar
+"Send me a live image, then list any potential obstacles you detect.",أرسل لي صورة مباشرة، ثم اذكر أي عوائق محتملة تكتشفها.,Arabic,ar
+"Reverse for four meters at 0.5 m/s, then rotate 180°.",الرجوع لمسافة أربعة أمتار بسرعة 0.5 م/ث، ثم الدوران 180 درجة.,Arabic,ar
+"Rotate to face the newly detected chair, then move forward 1 meter at 0.2 m/s.",قم بالدوران لمواجهة الكرسي الذي تم اكتشافه حديثًا، ثم اتجه إلى الأمام متر واحد بسرعة 0.2 م/ث.,Arabic,ar
+Describe any humans in your field of view right now.,وصف أي بشر في مجال رؤيتك الآن.,Arabic,ar
+"Travel ahead for 2 meters, turn 90° using a 1-meter radius arc, then continue forward 2 more meters.",تابع السير لمسافة 2 متر، ثم اتجه 90° باستخدام قوس بنصف قطر 1 متر، ثم استمر في السير لمسافة 2 متر أخرى.,Arabic,ar
+"Navigate to (5, -2, 0); upon detecting any person present, halt right in front of them.",انتقل إلى (5، -2، 0)؛ عند اكتشاف أي شخص موجود، توقف مباشرة أمامهم.,Arabic,ar
+Please list your currently available abilities or tasks you can carry out.,يرجى سرد القدرات المتاحة لك حالياً أو المهام التي يمكنك القيام بها.,Arabic,ar
+"Please hurry to the kitchen; once you've arrived, provide a description of what you see.",يرجى الاستعجال إلى المطبخ؛ بمجرد وصولك، قدم وصفًا لما تراه.,Arabic,ar
+"Go forward 1 meter, then reverse for 1 meter, and finally rotate left 90° at a rate of 20 deg/s.",تقدم للأمام متر واحد، ثم ارجع للخلف متر واحد، وأخيراً قم بالدوران إلى اليسار 90° بمعدل 20 درجة/ثانية.,Arabic,ar
+"Proceed to (1,4,0) at 0.3 m/s, execute a 180° rotation, and report your visual observations.","توجه إلى (1,4,0) بسرعة 0.3 م/ث، قم بتنفيذ دوران 180°، وأبلغ عن ملاحظاتك البصرية.",Arabic,ar
+Could you rotate to face the lamp in the corner and then approach it by 1.5 meters?,هل يمكنك التدوير لتواجه المصباح في الزاوية ثم الاقتراب منه بمقدار 1.5 متر؟,Arabic,ar
+"Could you provide your current position and orientation, please?",هل يمكنك تقديم موقعك الحالي واتجاهك، من فضلك؟,Arabic,ar
+"Stop all actions, then turn right 45 degrees and move 2 meters at 0.2 m/s.",أوقف جميع الأفعال، ثم اتجه يمينا بزاوية 45 درجة وتحرك مترين بسرعة 0.2 م/ث.,Arabic,ar
+"Among your known destinations, take me to where I can wash my hands.",من بين وجهاتك المعروفة، أخذني إلى المكان الذي يمكنني فيه غسل يدي.,Arabic,ar
+"Drive in a 180° arc with a 3-meter radius at 0.25 m/s, then come to a complete stop.",قد بزاوية قوس 180 درجة بنصف قطر 3 أمتار بسرعة 0.25 متر/ثانية، ثم توقف تماما.,Arabic,ar
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.",تقدم للأمام مترين بسرعة 0.4 م/ث، ثم اتجه يميناً 90 درجة، ثم اصف أي أشياء تكتشفها.,Arabic,ar
+"Head to (-3, 2, 0). Turn left 90° there, then move forward 1.5 m at 0.2 m/s.",اتجه إلى (-3، 2، 0). انعطف يسارًا 90° هناك، ثم تقدم للأمام 1.5 م بسرعة 0.2 م/ث.,Arabic,ar
+Kindly provide a snapshot of what is currently in front of you.,يرجى تقديم لقطة سريعة لما هو أمامك حاليًا.,Arabic,ar
+"If you see a 'trash bin', navigate to it and stop 0.5 meters away.","إذا رأيت ""سلة المهملات""، اتجه إليها وتوقف عند مسافة 0.5 متر.",Arabic,ar
+Circle around a 1-meter radius for a full 360° at 1 m/s.,دور حول نصف قطر يبلغ متر واحد لمدة 360° بسرعة 1 متر/ثانية.,Arabic,ar
+Please share your location and your heading direction at this moment.,يرجى مشاركة موقعك الحالي واتجاهك في هذه اللحظة.,Arabic,ar
+"Go to the corridor at top speed, then turn around 180° on the spot.",اذهب إلى الممر بأقصى سرعة، ثم قم بالتحول 180° في المكان.,Arabic,ar
+"Please capture and send a photo of the area, and note if you see any people or chairs.",يرجى التقاط وإرسال صورة للمنطقة، ولاحظ إذا كنت ترى أي أشخاص أو كراسي.,Arabic,ar
+"Travel to (2,2,0), rotate left 90°, advance 1.5 m at 0.8 m/s, then explain your surroundings, orientation, and location. Lastly, proceed to the place designated for cooking.","السفر إلى (2,2,0)، قم بالدوران إلى اليسار 90°، تقدم 1.5 متر بسرعة 0.8 متر/ثانية، ثم اشرح محيطك، توجهك، وموقعك. أخيرًا، انتقل إلى المكان المخصص للطبخ.",Arabic,ar
+"Advance 3 meters at 0.25 m/s, make a full 360° rotation around a 1-meter radius, and then halt.",تقدم 3 أمتار بسرعة 0.25 م/ث، قم بدورة كاملة 360° حول نصف قطر يبلغ 1 متر، ثم توقف.,Arabic,ar
+Please state your current yaw angle and the count of objects in your vision.,يرجى ذكر زاوية الإنحراف الحالية لديك وعدد الأشياء الموجودة في مجال رؤيتك.,Arabic,ar
+Head to the newly detected storage box in the workshop and stop right in front of it.,اتجه إلى صندوق التخزين الجديد الذي تم اكتشافه في ورشة العمل وتوقف مباشرة أمامه.,Arabic,ar
+"Spin around 180° at 30 deg/s, then reverse 2 meters at 0.3 m/s.",أدر نفسك 180° بسرعة 30 درجة/ثانية، ثم ارجع للخلف 2 متر بسرعة 0.3 متر/ثانية.,Arabic,ar
+"Stop all motion, then send me details about your current location and any visible obstacles.",أوقف كل حركة، ثم أرسل لي تفاصيل عن موقعك الحالي وأي عوائق مرئية.,Arabic,ar
+"Go to (0,0,0) at 0.4 m/s, then execute a 90° right turn.","اذهب إلى (0,0,0) بسرعة 0.4 م/ث، ثم قم بتنفيذ دوران يميني بزاوية 90°.",Arabic,ar
+"Among your possible destinations, pick the one related to answering inquiries and move there now.",من بين وجهاتك المحتملة، اختر الواحدة المتعلقة بالرد على الاستفسارات وانتقل إليها الآن.,Arabic,ar
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'plant', and approach it by 1 meter.","تقدم للأمام مترين بسرعة 0.2 م/ث، ثم قم بالدوران لمواجهة ""النبتة"" التي تم اكتشافها مؤخرًا، واقترب منها بمتر واحد.",Arabic,ar
+Send me your current coordinates.,أرسل لي إحداثياتك الحالية.,Arabic,ar
+"Perform a 270-degree rotation. Then, move in a V-shape of lengths 200cm each",قم بعمل دوران بزاوية 270 درجة. ثم، اتجه بشكل V حيث يكون طول كل جانب 200 سم,Arabic,ar
+"Step back by half a meter. Take a snapshot of what's ahead, and describe what you can see.",ابتعد خطوة للخلف بمقدار نصف متر. التقط صورة لما هو أمامك، وصف ما يمكنك رؤيته.,Arabic,ar
+"Describe what can you detect with your field of view. Then, walk towards any of the detected object and stop 1 meter before it.",وصف ما يمكنك اكتشافه بمجال رؤيتك. ثم، اتجه نحو أي من الأشياء المكتشفة وتوقف عند متر واحد قبل الوصول إليها.,Arabic,ar
+Head to the corridor. Rotate to face south which is 90 degrees to the left.,اتجه إلى الممر. قم بالدوران لتواجه الجنوب الذي يكون 90 درجة إلى اليسار.,Arabic,ar
+"Assuming your start position is (0,0,0). Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in each location for 10 seconds. When finished, return to the starting position.","بالاعتبار أن موقع البداية الخاص بك هو (0,0,0). اذهب إلى المواقع ذات الإحداثيات (2,2,0) و(0,6,0). قم بالبقاء في كل موقع لمدة 10 ثوانٍ. عند الانتهاء، عُد إلى نقطة البداية.",Arabic,ar
+"I want you to move backwards at 100 centimetres per second until you reach a distance of 3000 millimetres. When you reach there, send me a photo of what you can see in front of you.",أريد منك أن تتحرك للخلف بمعدل 100 سنتيمتر في الثانية حتى تصل إلى مسافة 3000 ملليمتر. عندما تصل هناك، أرسل لي صورة لما يمكنك رؤيته أمامك.,Arabic,ar

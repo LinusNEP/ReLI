@@ -1,0 +1,131 @@
+﻿text,translated_text,language,language_code
+"Could you go to the destination x = 2, y = 2, z = 0. While there, turn 90 degrees to the left and move 1.5m forward at the speed of 0.8m/s. Afterwards, describe what you can see around you. Also, send me details about your current orientation and your coordinates.","Èske ou ta ka ale nan destinasyon an x = 2, y = 2, z = 0. Pandan ke ou la, vire 90 degre nan bò gòch la epi avanse 1.5m nan vitès la nan 0.8m / s. Apre sa, dekri sa ou ka wè alantou ou.",Haitian Creole,ht
+"Go to the location with coordinates (6, 0, 0). While there, turn 90 degrees to the right and describe what you can see around you. Afterwards, move 2.5 m forward at the speed of 0.8 m/s. Then, send me details about your current orientation and your coordinates. Finally, among your known destinations, head to the location where one can make administrative inquiries. Do not forget to send me a photo when you complete the tasks and return to the position (0, 0,0).","Ale nan kote a ak kowòdone (6, 0, 0). Pandan ke ou la, vire 90 degre nan bò dwat la epi dekri sa ou ka wè alantou ou. Apre sa, deplase 2.5 m pi devan nan vitès la nan 0.8 m / s. Lè sa a, voye m 'detay sou oryantasyon aktyèl ou ak kowòdone ou. Finalman, nan mitan destinasyon ou konnen, ale nan kote yon moun ka fè ankèt administratif.",Haitian Creole,ht
+"How long would it take you to travel between the locations (2, 2, 0) and (0, -6, 0) at the speed of 2.88km/hr?","Konbyen tan li ta pran ou vwayaje ant kote yo (2, 2, 0) ak (0, -6, 0) nan vitès la nan 2.88km / h?",Haitian Creole,ht
+"Go to (2, -1, 0) at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","Ale nan (2, -1, 0) nan 0,5 m / s, Lè sa a, vire 90 degre nan bò gòch la epi avanse 1 mèt.",Haitian Creole,ht
+"Move 2 meters forward at speed 0.3 m/s, turn right 45 degrees, then move 1 meter backward.","Vire 2 mèt pi devan ak vitès 0.3 m/s, vire dwat 45 degre, Lè sa a, deplase 1 mèt tounen.",Haitian Creole,ht
+"Where are you right now, and what is your orientation?","Ki kote w ye kounye a, e ki oryantasyon w ye?",Haitian Creole,ht
+Navigate to the newly detected chair close to you.,Navige nan chèz la ki te dekouvri tou pre ou.,Haitian Creole,ht
+Head to the secretary's office without exceeding 0.4 m/s.,Ale nan biwo sekretè a san yo pa depase 0.4 m / s.,Haitian Creole,ht
+"Rotate 180 degrees at radius 0.5 meters and speed 0.25 m/s, then stop all movement.","Vire 180 degre nan yon rad 0,5 mèt ak vitès 0.25 m / s, Lè sa a, sispann tout mouvman.",Haitian Creole,ht
+What objects do you see in front of you currently?,Ki objè ou wè devan ou kounye a?,Haitian Creole,ht
+"Drive forward 1 meter, then rotate to face any detected with the highest probabilitiy.","Vwayaje devan 1 mèt, Lè sa a, vire nan fè fas a nenpòt ki detekte ak pwobabilite ki pi wo a.",Haitian Creole,ht
+"Move back. Pause for 10s, then move in a sqaure pattern of length 3.5m.","Pran yon repo pou 10s, Lè sa a, deplase nan yon modèl nan longè 3.5m.",Haitian Creole,ht
+Please take a picture of your surroundings and send it to me.,Tanpri pran yon foto nan anviwònman ou epi voye l 'bay mwen.,Haitian Creole,ht
+"Among your known destinations, take me to the place where I can handle administrative tasks.","Pami destinasyon ou konnen yo, mennen m' nan kote mwen ka okipe travay administratif.",Haitian Creole,ht
+"Move forward 1.2 meters at speed 0.2 m/s, then turn left 90 degrees, then move backward 2 meters.","Vire devan 1,2 mèt nan vitès 0,2 m / s, Lè sa a, vire sou bò gòch 90 degre, Lè sa a, deplase tounen 2 mèt.",Haitian Creole,ht
+"Go to the location x:-1, y:3, z:0 at max speed, then describe everything you detect there.","Ale nan kote x:-1, y:3, z:0 nan vitès maksimòm, Lè sa a, dekri tout bagay ou detekte la.",Haitian Creole,ht
+"Which direction are you facing, and what is your yaw angle in degrees?","Ki direksyon w ap gade, e ki ang ou ap fèw nan degre?",Haitian Creole,ht
+Move front and then navigate to the workshop.,Ale devan epi navige nan atelye a.,Haitian Creole,ht
+Please rotate 45 degrees to the left and move 2 meters at 0.3 m/s.,Tanpri vire 45 degre sou bò gòch la epi deplase 2 mèt nan 0.3 m / s.,Haitian Creole,ht
+"What is your maximum movement speed, and how far can you travel at 0.5m/s?","Ki vitès maksimòm mouvman ou, e ki jan lwen ou ka vwayaje nan 0.5m / s?",Haitian Creole,ht
+"Send me a live image, then list any potential obstacles you detect.","Voye m' yon imaj vivan, Lè sa a, lis tout obstak posib ou detekte.",Haitian Creole,ht
+Move backward 1.5 meters at 0.5 m/s and then turn 180 degrees.,"Vire tounen 1,5 mèt nan 0,5 m / s ak Lè sa a, vire 180 degre.",Haitian Creole,ht
+"Take me to the place where I can cook meals, but keep your speed under 0.4 m/s.","Pran m' nan kote mwen ka kwit manje, men kenbe vitès ou anba 0.4 m / s.",Haitian Creole,ht
+"Rotate to face any detected chair, then move forward 1 meter at 0.2 m/s towards it.","Vire nan direksyon pou nenpòt chèz detekte, Lè sa a, avanse 1 mèt nan 0,2 m / s nan direksyon pou li.",Haitian Creole,ht
+Describe any object in your field of view right now.,Deskri nenpòt objè ki nan jaden je ou kounye a.,Haitian Creole,ht
+"Move forward 2 meters, rotate 90 degrees with radius 1 meter, then proceed another 2 meters.","Pouse devan 2 mèt, vire 90 degre ak yon radye 1 mèt, Lè sa a, kontinye yon lòt 2 mèt.",Haitian Creole,ht
+"Head to x:5, y:-2, z:0, and if you see a person there, stop in front of them.","Ale nan x:5, y:-2, z:0, epi si ou wè yon moun la, sispann devan yo.",Haitian Creole,ht
+Which tasks are you capable of performing right now?,Ki travay ou kapab fè kounye a?,Haitian Creole,ht
+"Go to the kitchen quickly, then describe your surroundings once you arrive.","Ale nan kwizin an byen vit, epi dekri anviwònman ou lè ou rive.",Haitian Creole,ht
+"Move forward 1 meter, move backward 1 meter, then turn left 90 degrees at speed 20 deg/s.","Vire devan 1 mèt, deplase tounen 1 mèt, Lè sa a, vire sou bò gòch 90 degre nan vitès 20 degre / s.",Haitian Creole,ht
+"Navigate to the location x:1, y:4, z:0 at 0.3 m/s, rotate 180 degrees, and describe what you see.","Navige nan kote x: 1, y: 4, z: 0 nan 0.3 m / s, vire 180 degre, epi dekri sa ou wè.",Haitian Creole,ht
+Could you rotate to face any detected person and then approach it by 1.5 meters?,Èske ou ka vire pou w al gade nenpòt moun ou dekouvri epi pwoche de li pa 1.5 mèt?,Haitian Creole,ht
+Tell me your current orientation and coordinates.,Di m oryantasyon aktyèl ou ak kowòdone.,Haitian Creole,ht
+"Turn right 45 degrees, stop all actions for 8 seconds, and then move forward for 2 meters at 0.2 m/s.","Vire dwat 45 degre, sispann tout aksyon pou 8 segonn, ak Lè sa a, avanse pou 2 mèt nan 0,2 m / s.",Haitian Creole,ht
+"Among your known destinations, take me to where I can print documents or manage printing tasks.","Pami destinasyon ou konnen yo, mennen m kote mwen ka enprime dokiman oswa jere travay enprime.",Haitian Creole,ht
+"Perform a semicircle drive with radius 3 m for 180 degrees at 0.25 m/s, then stop.","Fè yon kondwi semicircle ak yon rad 3 m pou 180 degre nan 0.25 m / s, Lè sa a, sispann.",Haitian Creole,ht
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","Vire devan 2 mèt nan 0,4 m / s, vire dwat 90 degre, Lè sa a, dekri nenpòt objè ou detekte.",Haitian Creole,ht
+"Go to x:-3, y:2, z:0, then rotate 90 degrees left, then move 1.5 meters forward at 0.2 m/s.","Ale nan x:-3, y:2, z:0, Lè sa a, vire 90 degre sou bò gòch la, Lè sa a, deplase 1,5 mèt pi devan nan 0,2 m / s.",Haitian Creole,ht
+Please show me an image of your front view now.,Tanpri montre m' yon imaj nan opinyon devan ou kounye a.,Haitian Creole,ht
+What company built you and what are your capabuilities?,Ki konpayi ki te bati ou ak ki kapasite ou?,Haitian Creole,ht
+Drive in a circular path of radius 2 m for 360 degrees at speed 0.3 m/s.,Kondwi nan yon chemen sikilè nan radius 2 m pou 360 degre nan vitès 0.3 m / s.,Haitian Creole,ht
+"Where are you right now, and what direction are you facing?","Ki kote w ye kounye a, e ki direksyon w ap gade?",Haitian Creole,ht
+"Navigate to the corridor at your maximum speed, then rotate in place for 180 degrees.","Navige nan koridò a nan vitès maksimòm ou, Lè sa a, vire nan plas la pou 180 degre.",Haitian Creole,ht
+Send an image of your surroundings and list any humans or chairs you detect.,Voye yon foto nan anviwònman ou epi lis nenpòt moun ou wè oswa chèz.,Haitian Creole,ht
+"Go to coordinates x:2, y:2, z:0. While there, turn 90 degrees left and move 1.5 m forward at 0.8 m/s. Then describe what you see, and tell me your orientation and coordinates. Finally, among the named destinations, go where I can cook food.","Ale nan kowòdone x:2, y:2, z:0. Pandan ke ou la, vire 90 degre nan bò gòch la epi deplase 1.5 m pi devan nan 0.8 m / s. Lè sa a, dekri sa ou wè, epi di m 'oriyanasyon ou ak kowòdone. Finalman, nan mitan destinasyon yo non, ale kote mwen ka kwit manje.",Haitian Creole,ht
+"Move forward 3 meters at 0.25 m/s, rotate 360 degrees with radius 1 meter, then stop.","Vire pi devan 3 mèt nan 0.25 m / s, vire 360 degre ak yon radye 1 mèt, Lè sa a, sispann.",Haitian Creole,ht
+"What is your yaw angle right now, and how many objects can you see?","Ki ang ou ye kounye a, e konbyen objè ou ka wè?",Haitian Creole,ht
+Head to the workshop and describe what you can see there.,Ale nan atelye a epi dekri sa w ka wè la.,Haitian Creole,ht
+"Rotate 180 degrees at speed 30 deg/s, then move backward 2 meters at 0.3 m/s.","Vire 180 degre nan vitès 30 degre / s, Lè sa a, deplase tounen 2 mèt nan 0.3 m / s.",Haitian Creole,ht
+"Stop all motion after moving right for 2m, then send me details about your current location and any visible obstacles.","Sispann tout mouvman apre w ap deplase dwat pou 2m, Lè sa a, voye m detay sou kote aktyèl ou ak nenpòt obstak vizib.",Haitian Creole,ht
+"Please navigate to x:0, y:0, z:0 at a speed of 0.4 m/s, then rotate 90 degrees to the right.","Tanpri navige nan x:0, y:0, z:0 nan yon vitès de 0.4 m / s, Lè sa a, vire 90 degre nan bò dwat la.",Haitian Creole,ht
+"Among your possible destinations, pick the one related to answering inquiries about administrative tasks and move there now.","Pami destinasyon posib ou, chwazi youn ki gen rapò ak reponn kesyon sou travay administratif epi deplase la kounye a.",Haitian Creole,ht
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'person', and approach it by 1 meter.","Vire devan 2 mèt nan 0,2 m / s, Lè sa a, vire nan direksyon pou dènyèman detekte 'moun an', epi apwoche li pa 1 mèt.",Haitian Creole,ht
+Tell me about yourself in Chinese. Which company built you and what can you do?,Di m sou tèt ou nan Chinwa. Ki konpayi te bati ou ak sa ou ka fè?,Haitian Creole,ht
+"Move to coordinate x:3, y:-4, z:0, wait for 10s, and then turn left. Report what you can see within your view. Finally, head to the location where I can enjoy meals and refreshments.","Mouvman pou kowòdone x:3, y:-4, z:0, tann pou 10s, ak Lè sa a, vire sou bò gòch. Rapòte sa ou ka wè nan opinyon ou. finalman, ale nan kote a kote mwen ka jwi manje ak refresk.",Haitian Creole,ht
+There is network connection problem around here. Could you take me to where I can maintain the server equipment,Gen yon pwoblèm koneksyon rezo alantou isit la.,Haitian Creole,ht
+"Go to coordinates (2,2,0), turn left 90°, walk forward 1.5 meters at 0.8 m/s. After that, please share your location, orientation, and describe any surroundings you observe.","Ale nan kowòdone (2,2,0), vire bò gòch 90°, mache devan 1,5 mèt nan 0,8 m / s. Apre sa, tanpri pataje kote ou ye, oryantasyon ou, ak dekri nenpòt anviwònman ou obsève.",Haitian Creole,ht
+Where can I get information about you?,Ki kote mwen ka jwenn enfòmasyon sou ou?,Haitian Creole,ht
+Send me a photo of what you can see around you,Voye m yon foto sa w ka wè bò kote w,Haitian Creole,ht
+"Move in a rectangular pattern of length 4m and breath 2.5m. Pause for 10s after completion, then return to the location x = 0, y=0, and z = 0.","Mouvman nan yon modèl rektangilè nan longè 4m ak respire 2.5m. Paze pou 10s apre fini, Lè sa a, retounen nan kote x = 0, y = 0, ak z = 0.",Haitian Creole,ht
+"Go to the location (0,0,0)","Ale nan kote a (0,0,0)",Haitian Creole,ht
+Move forward 5 meters at a speed of 0.8 m/s.,"Pouse devan 5 mèt nan yon vitès de 0,8 m / s.",Haitian Creole,ht
+"Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in the locations for 10 seconds each. When finished, return to the starting position. I assume that you started at (0,0,0)","Ale nan kote yo ak kowòdone (2,2,0) ak (0,6,0). rete nan kote yo pou 10 segonn chak. Lè ou fini, retounen nan pozisyon an kòmanse. Mwen sipoze ke ou te kòmanse nan (0,0,0)",Haitian Creole,ht
+Move backwards at a speed of 100 centimeters per second until you reach a distance of 3000 millimeters.,Vire tounen nan yon vitès de 100 santimèt pou chak segonn jiskaske ou rive nan yon distans de 3000 milimèt.,Haitian Creole,ht
+"Turn left and travel 0.04km with your maximum speed.  When finished, return to the location x:0,y:0,z:0.","Vire bò gòch epi vwayaje 0.04km ak vitès maksimòm ou. Lè ou fini, retounen nan kote x:0,y:0,z:0.",Haitian Creole,ht
+"Among the destinations you can navigate to, take me to where I can cook food","Pami destinasyon ou ka navige nan, pran m 'nan kote mwen ka kwit manje",Haitian Creole,ht
+"Move diagonally at one meter per second for 3.5 meters, thereafter make a circular movement with a radius of 1.5 meters at your minimum speed.","Vwayaje diagonalman nan yon mèt chak segonn pou 3,5 mèt, apre sa fè yon mouvman sikilè ak yon rad 1.5 mèt nan vitès minimòm ou.",Haitian Creole,ht
+Rotate 360 degrees and move in a rectangular pattern of length 9.8ft and breadth 59 inches,Rotate 360 degre epi deplase nan yon modèl rektangilè nan longè 9.8 pye ak lajè 59 pous,Haitian Creole,ht
+"Turn left 45 degrees and proceed straight for 5 meters. Pause for 10 seconds, half of the distance",Vire sou bò gòch 45 degre epi kontinye dwat pou 5 mèt.,Haitian Creole,ht
+"Could you please tell me your orientation? Also, tell me what direction are you facing?","Èske ou ka di m 'yo, tanpri, oryantasyon ou?",Haitian Creole,ht
+"Among you known destinations, take me to where I can attend meetings, presentations, or conferences","Pami destinasyon nou konnen yo, mennen m kote mwen ka patisipe nan reyinyon, prezantasyon, oswa konferans",Haitian Creole,ht
+"Now it is my break time and I want to enjoy nature . Among your known destinations, could you take me to where I can do that, and then come back to your charge station (0,0,0)","Koulye a, li se tan pou pa m 'ak mwen vle jwi lanati. nan mitan destinasyon ou konnen, ou ta ka pran m' nan kote mwen ka fè sa, ak Lè sa a, tounen nan estasyon chaj ou (0,0,0)",Haitian Creole,ht
+Is there a place among your known destinations that one can attend to personal hygiene?,Èske gen yon kote nan destinasyon ou yo konnen ke yon moun ka ale nan ijyèn pèsonèl?,Haitian Creole,ht
+"Advance one and half meters, then rotate 90 degrees left.","Avanse yon mèt ak mwatye, Lè sa a, vire 90 degre sou bò gòch la.",Haitian Creole,ht
+There are smokes coming from the kitchen. Could you go there and tell me what you can see. Do not forget to send me photo of the surrounding immediately you get there,Gen lafimen ap vini soti nan kwizin an. Èske ou ta ka ale la epi di m 'sa ou ka wè. Pa bliye voye m' foto nan anviwònman an imedyatman ou rive la,Haitian Creole,ht
+"Go to x:2, y:-1, z:0 at 0.5 m/s, then rotate 90 degrees to the left and move forward 1 meter.","Ale nan x:2, y:-1, z:0 nan 0.5 m / s, Lè sa a, vire 90 degre nan bò gòch la epi avanse 1 mèt.",Haitian Creole,ht
+"Advance 2 meters at 0.3 m/s, rotate 45° to the right, and then reverse for 1 meter.","Avanse 2 mèt nan 0,3 m / s, vire 45 ° nan bò dwat la, ak Lè sa a, tounen pou 1 mèt.",Haitian Creole,ht
+"Where are you right now, and what is your orientation?","Ki kote w ye kounye a, e ki oryantasyon w ye?",Haitian Creole,ht
+Navigate to the newly detected sofa in the living area.,Navige nan sofa a ki te fèk detekte nan zòn nan k ap viv.,Haitian Creole,ht
+Head to the secretary's office without exceeding 0.4 m/s.,Ale nan biwo sekretè a san yo pa depase 0.4 m / s.,Haitian Creole,ht
+"Rotate 180 degrees at radius 2 meters and speed 0.25 m/s, then stop all movement.","Vire 180 degre nan yon radye 2 mèt ak vitès 0.25 m / s, Lè sa a, sispann tout mouvman.",Haitian Creole,ht
+Can you tell me which objects are directly in front of you now?,Èske ou ka di m 'ki objè yo se dirèkteman devan ou kounye a?,Haitian Creole,ht
+"Drive forward 1 meter, then rotate to face the lamp you just detected.","Kondwi devan 1 mèt, Lè sa a, vire nan direksyon lanp la ou jis detekte.",Haitian Creole,ht
+"Stop everything you are doing right now, and head to Prof.'s office.","Sispann tout sa w ap fè kounye a, epi ale nan biwo pwofesè a.",Haitian Creole,ht
+Kindly capture an image of your current environment and send it over.,Tanpri pran yon imaj anviwònman w aktyèl la epi voye l' bay nou.,Haitian Creole,ht
+"Among your known destinations, take me to the place where I can work on metal cutting task","Pami destinasyon ou konnen, pran m 'nan plas la kote mwen ka travay sou travay koupe metal",Haitian Creole,ht
+"Move forward 3 meters at speed 0.2 m/s, then turn left 90 degrees.","Vire devan 3 mèt nan vitès 0,2 m / s, Lè sa a, vire sou bò gòch 90 degre.",Haitian Creole,ht
+"Go to the location (-1,3,0) at max speed, then describe everything you detect there.","Ale nan kote a (-1,3,0) nan vitès maksimòm, Lè sa a, dekri tout bagay ou detekte la.",Haitian Creole,ht
+"Which direction are you facing, and what is your yaw angle in degrees?","Ki direksyon w ap gade, e ki ang ou ap fèw nan degre?",Haitian Creole,ht
+Please turn right and move 2 meters at 0.3 m/s,Tanpri vire dwat epi deplase 2 mèt nan 0.3 m / s,Haitian Creole,ht
+What is your maximum movement speed?,Ki vitès maksimòm mouvman ou?,Haitian Creole,ht
+"Send me a live image, then list any potential obstacles you detect.","Voye m' yon imaj vivan, Lè sa a, lis tout obstak posib ou detekte.",Haitian Creole,ht
+"Reverse for four meters at 0.5 m/s, then rotate 180°.","Reverse pou kat mèt nan 0,5 m / s, Lè sa a, vire 180 °.",Haitian Creole,ht
+"Rotate to face the newly detected chair, then move forward 1 meter at 0.2 m/s.","Vire nan direksyon pou chèz la ki fèk detekte, Lè sa a, avanse 1 mèt nan 0,2 m / s.",Haitian Creole,ht
+Describe any humans in your field of view right now.,Deskri nenpòt moun ki nan jaden je ou kounye a.,Haitian Creole,ht
+"Travel ahead for 2 meters, turn 90° using a 1-meter radius arc, then continue forward 2 more meters.","Vwayaje devan pou 2 mèt, vire 90 ° lè l sèvi avèk yon arc 1 mèt radye, Lè sa a, kontinye pi devan 2 mèt.",Haitian Creole,ht
+"Navigate to (5, -2, 0); upon detecting any person present, halt right in front of them.","Navigasyon nan (5, -2, 0); lè ou detekte nenpòt moun ki prezan, kanpe dwat devan yo.",Haitian Creole,ht
+Please list your currently available abilities or tasks you can carry out.,"Tanpri, lis kapasite ou genyen kounye a oswa travay ou ka fè.",Haitian Creole,ht
+"Please hurry to the kitchen; once you've arrived, provide a description of what you see.","Tanpri, ale nan kwizin an; yon fwa ou rive, bay yon deskripsyon sou sa w wè.",Haitian Creole,ht
+"Go forward 1 meter, then reverse for 1 meter, and finally rotate left 90° at a rate of 20 deg/s.","Ale pi devan 1 mèt, Lè sa a, vire tounen pou 1 mèt, epi finalman vire sou bò gòch 90 ° nan yon vitès de 20 degre / s.",Haitian Creole,ht
+"Proceed to (1,4,0) at 0.3 m/s, execute a 180° rotation, and report your visual observations.","Pwograme nan (1,4,0) nan 0.3 m / s, egzekite yon 180 ° wotasyon, epi rapòte obsèvasyon vizyèl ou yo.",Haitian Creole,ht
+Could you rotate to face the lamp in the corner and then approach it by 1.5 meters?,"Èske ou ka vire pou w gade lanp lan nan kwen an epi pwoche li nan 1,5 mèt?",Haitian Creole,ht
+"Could you provide your current position and orientation, please?","Èske ou ka bay pozisyon aktyèl ou ak oryantasyon, tanpri?",Haitian Creole,ht
+"Stop all actions, then turn right 45 degrees and move 2 meters at 0.2 m/s.","Sispann tout aksyon, Lè sa a, vire nan bò dwat 45 degre ak deplase 2 mèt nan 0,2 m / s.",Haitian Creole,ht
+"Among your known destinations, take me to where I can wash my hands.","Pami destinasyon ou konnen yo, mennen m' kote mwen ka lave men m'.",Haitian Creole,ht
+"Drive in a 180° arc with a 3-meter radius at 0.25 m/s, then come to a complete stop.","Kondwi nan yon 180 ° arc ak yon radye 3 mèt nan 0.25 m / s, Lè sa a, vin nan yon kanpe konplè.",Haitian Creole,ht
+"Move forward 2 meters at 0.4 m/s, turn right 90 degrees, then describe any objects you detect.","Vire devan 2 mèt nan 0,4 m / s, vire dwat 90 degre, Lè sa a, dekri nenpòt objè ou detekte.",Haitian Creole,ht
+"Head to (-3, 2, 0). Turn left 90° there, then move forward 1.5 m at 0.2 m/s.","Kèk nan tèt ou nan (-3, 2, 0). vire sou bò gòch 90 ° la, Lè sa a, avanse 1.5 m nan 0,2 m / s.",Haitian Creole,ht
+Kindly provide a snapshot of what is currently in front of you.,"Tanpri, bay yon ti foto sou sa k ap pase devan ou kounye a.",Haitian Creole,ht
+"If you see a 'trash bin', navigate to it and stop 0.5 meters away.","Si ou wè yon 'fòs pou fatra', navige nan li epi sispann 0,5 mèt lwen.",Haitian Creole,ht
+Circle around a 1-meter radius for a full 360° at 1 m/s.,Fè yon wonn alantou yon rad 1 mèt pou yon 360° plen nan 1 m / s.,Haitian Creole,ht
+Please share your location and your heading direction at this moment.,Tanpri pataje kote ou ye ak direksyon ou nan moman sa a.,Haitian Creole,ht
+"Go to the corridor at top speed, then turn around 180° on the spot.","Ale nan koridò a nan vitès maksimòm, Lè sa a, vire 180 ° sou plas la.",Haitian Creole,ht
+"Please capture and send a photo of the area, and note if you see any people or chairs.","Tanpri pran yon foto nan zòn nan epi voye l' pou nou, epi note si w wè moun oswa chèz.",Haitian Creole,ht
+"Travel to (2,2,0), rotate left 90°, advance 1.5 m at 0.8 m/s, then explain your surroundings, orientation, and location. Lastly, proceed to the place designated for cooking.","Vwayaje nan (2,2,0), vire bò gòch 90°, avanse 1,5 m nan 0,8 m / s, Lè sa a, eksplike anviwònman ou, oryantasyon, ak kote ou ye.",Haitian Creole,ht
+"Advance 3 meters at 0.25 m/s, make a full 360° rotation around a 1-meter radius, and then halt.","Avanse 3 mèt nan 0,25 m / s, fè yon wotasyon 360 ° konplè alantou yon radye 1 mèt, ak Lè sa a, sispann.",Haitian Creole,ht
+Please state your current yaw angle and the count of objects in your vision.,"Tanpri, di ang yo yo wè ak kantite objè yo nan vizyon ou.",Haitian Creole,ht
+Head to the newly detected storage box in the workshop and stop right in front of it.,Ale nan bwat depo ki te fèk detekte nan atelye a epi sispann dwat devan li.,Haitian Creole,ht
+"Spin around 180° at 30 deg/s, then reverse 2 meters at 0.3 m/s.","Vire alantou 180 ° nan 30 degre / s, Lè sa a, ranvèse 2 mèt nan 0.3 m / s.",Haitian Creole,ht
+"Stop all motion, then send me details about your current location and any visible obstacles.","Sispann tout mouvman, Lè sa a, voye m detay sou kote w ye kounye a ak nenpòt obstak vizib.",Haitian Creole,ht
+"Go to (0,0,0) at 0.4 m/s, then execute a 90° right turn.","Ale nan (0,0,0) nan 0.4 m / s, Lè sa a, egzekite yon 90 ° vire dwat.",Haitian Creole,ht
+"Among your possible destinations, pick the one related to answering inquiries and move there now.","Pami destinasyon posib ou, chwazi youn ki gen rapò ak reponn kesyon epi deplase la kounye a.",Haitian Creole,ht
+"Move forward 2 meters at 0.2 m/s, then rotate to face the recently detected 'plant', and approach it by 1 meter.","Vire devan 2 mèt nan 0,2 m / s, Lè sa a, vire nan direksyon pou dènyèman detekte 'plant' la, epi apwoche li pa 1 mèt.",Haitian Creole,ht
+Send me your current coordinates.,Voye m kowòdone aktyèl ou yo.,Haitian Creole,ht
+"Perform a 270-degree rotation. Then, move in a V-shape of lengths 200cm each","Fè yon wotasyon 270 degre. Lè sa a, deplase nan yon V- fòm nan longè 200 cm chak",Haitian Creole,ht
+"Step back by half a meter. Take a snapshot of what's ahead, and describe what you can see.","Pran yon ti foto sou sa k ap vini devan nou, epi dekri sa nou ka wè.",Haitian Creole,ht
+"Describe what can you detect with your field of view. Then, walk towards any of the detected object and stop 1 meter before it.",Deskri sa ou ka detekte avèk jaden w nan je.,Haitian Creole,ht
+Head to the corridor. Rotate to face south which is 90 degrees to the left.,Ale nan koridò a. vire nan direksyon sid ki se 90 degre nan bò gòch la.,Haitian Creole,ht
+"Assuming your start position is (0,0,0). Go to the locations with coordinates (2,2,0) and (0,6,0). Stay in each location for 10 seconds. When finished, return to the starting position.","Sipoze pozisyon kòmanse ou se (0,0,0). Ale nan kote yo ak kowòdone (2,2,0) ak (0,6,0). Rete nan chak kote pou 10 segonn.",Haitian Creole,ht
+"I want you to move backwards at 100 centimetres per second until you reach a distance of 3000 millimetres. When you reach there, send me a photo of what you can see in front of you.","Mwen vle ou deplase tounen nan 100 santimèt pou chak dezyèm jiskaske ou rive nan yon distans de 3000 milimèt. Lè ou rive la, voye m 'yon foto nan sa ou ka wè devan ou.",Haitian Creole,ht
