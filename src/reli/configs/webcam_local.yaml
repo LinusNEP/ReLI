@@ -1,6 +1,6 @@
 # Simulated robot + your laptop webcam for real open-vocabulary perception.
 # Monocular metric depth estimates object distances.
-#   pip install 'reli[vision,web]'
+#   pip install 'reli-robot[vision,web]'
 #   reli web -c webcam_local
 
 extends: sim.yaml

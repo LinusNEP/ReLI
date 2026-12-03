@@ -30,7 +30,7 @@ def build_robot(cfg: ReLIConfig) -> RobotBundle:
     try:
         import roslibpy  # noqa: F401
     except ImportError as exc:  # pragma: no cover - depends on extras
-        raise ImportError("robot.backend 'rosbridge' needs: pip install 'reli[ros]'") from exc
+        raise ImportError("robot.backend 'rosbridge' needs: pip install 'reli-robot[ros]'") from exc
     from .rosbridge import RosbridgeCamera, RosbridgeConnection, RosbridgeRobot
 
     conn = RosbridgeConnection(cfg.robot.rosbridge)

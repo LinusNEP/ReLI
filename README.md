@@ -1,8 +1,8 @@
 # ReLI: Cross-Lingual Language-to-Action Grounding for Human-Robot Interaction
 
-[![PyPI](https://img.shields.io/pypi/v/reli.svg)](https://pypi.org/project/reli/)
-[![Python](https://img.shields.io/pypi/pyversions/reli.svg)](https://pypi.org/project/reli/)
-[![Docs](https://github.com/LinusNEP/ReLI/actions/workflows/docs.yml/badge.svg)](https://linusnep.github.io/ReLI/)
+[![PyPI](https://img.shields.io/pypi/v/reli-robot.svg)](https://pypi.org/project/reli-robot/)
+[![Python](https://img.shields.io/pypi/pyversions/reli-robot.svg)](https://pypi.org/project/reli-robot/)
+[![Documentation](https://img.shields.io/badge/docs-linusnep.github.io%2FReLI-2a7ae2.svg?logo=readthedocs&logoColor=white)](https://linusnep.github.io/ReLI/)
 [![CI](https://github.com/LinusNEP/ReLI/actions/workflows/ci.yml/badge.svg)](https://github.com/LinusNEP/ReLI/actions/workflows/ci.yml)
 [![arXiv](https://img.shields.io/badge/arXiv-2505.01862-b31b1b.svg)](https://arxiv.org/abs/2505.01862)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/LinusNEP/ReLI/blob/main/LICENSE)
@@ -31,8 +31,10 @@ ReLI requires Python ≥ 3.10; an NVIDIA GPU is recommended for perception.
 
 ```bash
 python3 -m venv ~/reli_env && source ~/reli_env/bin/activate
-pip install "reli[web]"                 # core + browser interface
+pip install "reli-robot[web]"                 # core + browser interface
 ```
+
+The package is published on PyPI as `reli-robot`; it is imported as `reli` and provides the `reli` command.
 
 From source: `git clone https://github.com/LinusNEP/ReLI.git && pip install -e "ReLI[dev,web]"`.
 
@@ -84,7 +86,7 @@ llm:
 
 `provider: anthropic` (with `ANTHROPIC_API_KEY`) and `provider: gemini` (with `GEMINI_API_KEY`) are also supported. Capabilities differ between servers, so the client adapts at run time. Models that reject `temperature` simply run without it.
 
-**Webcam perception.** `pip install "reli[vision,web]"` and `reli web -c webcam_local` combine the simulated robot with a webcam, SAM 3, and monocular metric depth.
+**Webcam perception.** `pip install "reli-robot[vision,web]"` and `reli web -c webcam_local` combine the simulated robot with a webcam, SAM 3, and monocular metric depth.
 
 ## Real robots (ROS 1 and ROS 2)
 

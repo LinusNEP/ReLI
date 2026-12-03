@@ -56,7 +56,7 @@ def cmd_web(args: argparse.Namespace) -> None:
     try:
         from .web.app import serve
     except ImportError as exc:
-        sys.exit(f"The web interface needs: pip install 'reli[web]' ({exc})")
+        sys.exit(f"The web interface needs: pip install 'reli-robot[web]' ({exc})")
 
     cfg = _config(args.config)
     if args.host:

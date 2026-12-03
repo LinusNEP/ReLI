@@ -2,8 +2,8 @@
 
 ```{raw} html
 <p class="reli-badges">
-  <a href="https://pypi.org/project/reli/"><img alt="PyPI" src="https://img.shields.io/pypi/v/reli.svg"></a>
-  <a href="https://pypi.org/project/reli/"><img alt="Python" src="https://img.shields.io/pypi/pyversions/reli.svg"></a>
+  <a href="https://pypi.org/project/reli-robot/"><img alt="PyPI" src="https://img.shields.io/pypi/v/reli-robot.svg"></a>
+  <a href="https://pypi.org/project/reli-robot/"><img alt="Python" src="https://img.shields.io/pypi/pyversions/reli-robot.svg"></a>
   <a href="https://arxiv.org/abs/2505.01862"><img alt="arXiv" src="https://img.shields.io/badge/arXiv-2505.01862-b31b1b.svg"></a>
   <a href="https://github.com/LinusNEP/ReLI/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/LinusNEP/ReLI/actions/workflows/ci.yml/badge.svg"></a>
   <a href="https://github.com/LinusNEP/ReLI/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/badge/License-MIT-blue.svg"></a>
@@ -11,7 +11,7 @@
 ```
 
 ```bash
-pip install reli
+pip install reli-robot
 ```
 
 ## Regardless of the Language of task Instructions
@@ -64,7 +64,7 @@ Several languages in one instruction
 Our simulator runs on any laptop. The first command needs no language model: it validates, expands, safety-checks and executes the plan.
 
 ```bash
-pip install "reli[web]"
+pip install "reli-robot[web]"
 reli simulate -c sim '[{"action": "POLYGON", "sides": 4, "side_length": 1.5}]'
 reli chat     -c sim   # talk in any language (needs an LLM API key or Ollama)
 reli web      -c sim   # browser interface with speech, map and camera
@@ -76,7 +76,7 @@ reli web      -c sim   # browser interface with speech, map and camera
 # Useful Links
 
 - Source code: [github.com/LinusNEP/ReLI](https://github.com/LinusNEP/ReLI)
-- Python package: [pypi.org/project/reli](https://pypi.org/project/reli/)
+- Python package: [pypi.org/project/reli-robot](https://pypi.org/project/reli-robot/)
 - Paper: [arXiv:2505.01862](https://arxiv.org/abs/2505.01862)
 - Project page: [sites.google.com/view/relimultlingual](https://sites.google.com/view/relimultlingual/overview)
 - Robot used in the experiments: [ROMR (ROS-Mobile-Robot)](https://github.com/LinusNEP/ROS-Mobile-Robot)

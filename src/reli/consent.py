@@ -73,7 +73,7 @@ class ConsentClassifier:
             from sentence_transformers import SentenceTransformer
         except ImportError as exc:
             raise ImportError(
-                "consent.method 'embedding' needs: pip install 'reli[embeddings]'"
+                "consent.method 'embedding' needs: pip install 'reli-robot[embeddings]'"
             ) from exc
         self._embedder = SentenceTransformer(self.cfg.embedding_model)
         pos = self._embed(self.cfg.positive_phrases).mean(axis=0)

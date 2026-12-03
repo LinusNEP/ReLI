@@ -13,7 +13,7 @@
 **Replies come back in the wrong language**
 : Very short replies such as "ok" keep the conversation's language. Set `language.fixed`, choose the language in the web interface, or pass `reli chat --language xx` to skip detection.
 
-**`perception.detector 'sam3' needs: pip install 'reli[vision]'`**
+**`perception.detector 'sam3' needs: pip install 'reli-robot[vision]'`**
 : Install the vision extra. For SAM 3, also accept the licence of `facebook/sam3` on Hugging Face and run `hf auth login`.
 
 **CUDA out of memory**

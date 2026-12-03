@@ -22,7 +22,7 @@ If the object is not in view, the robot turns in place in steps (`search.step_de
 | `sam3` | SAM 3 (`facebook/sam3`) | masks + boxes | default; text-prompted concept segmentation; gated on Hugging Face |
 | `grounding_dino` | Grounding DINO (`IDEA-Research/grounding-dino-base`) | boxes | strong open-vocabulary detector |
 | `owlv2` | OWLv2 (`google/owlv2-base-patch16-ensemble`) | boxes | lighter; good recall |
-| `yolo_world` | YOLO-World (`yolov8x-worldv2.pt`) | boxes | real time; `pip install "reli[yolo]"` |
+| `yolo_world` | YOLO-World (`yolov8x-worldv2.pt`) | boxes | real time; `pip install "reli-robot[yolo]"` |
 | `sim` | ground truth from `robot.sim.objects` | positions | simulator, no camera |
 
 Any compatible checkpoint can be set with `perception.model`.

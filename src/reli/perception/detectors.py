@@ -219,5 +219,5 @@ def build_detector(cfg: PerceptionConfig) -> Detector:
     except ImportError as exc:
         extra = "yolo" if cfg.detector == "yolo_world" else "vision"
         raise ImportError(
-            f"perception.detector '{cfg.detector}' needs: pip install 'reli[{extra}]' ({exc})"
+            f"perception.detector '{cfg.detector}' needs: pip install 'reli-robot[{extra}]' ({exc})"
         ) from exc

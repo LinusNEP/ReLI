@@ -24,11 +24,13 @@ pip install --upgrade pip
 For GPU inference, first install the PyTorch build that matches the local CUDA version ([pytorch.org](https://pytorch.org/get-started/locally/)), and then ReLI with the extras required by the setup:
 
 ```bash
-pip install reli                       # core: planning, safety, simulator, CLI
-pip install "reli[web]"                # + browser interface
-pip install "reli[web,vision,ros]"     # + perception and real robots
-pip install "reli[all]"                # everything except YOLO, RealSense and embeddings
+pip install reli-robot                       # core: planning, safety, simulator, CLI
+pip install "reli-robot[web]"                # + browser interface
+pip install "reli-robot[web,vision,ros]"     # + perception and real robots
+pip install "reli-robot[all]"                # everything except YOLO, RealSense and embeddings
 ```
+
+The package is published on PyPI as `reli-robot`; it is imported as `reli` and provides the `reli` command.
 
 | Extra | Adds | Needed for |
 |---|---|---|
@@ -90,8 +92,8 @@ ReLI needs one chat model. We set the API key of the configured provider:
 | `llm.provider` | Key (environment variable) | Notes |
 |---|---|---|
 | `openai` | `OPENAI_API_KEY` | default |
-| `anthropic` | `ANTHROPIC_API_KEY` | `pip install "reli[anthropic]"` |
-| `gemini` | `GEMINI_API_KEY` | `pip install "reli[gemini]"` |
+| `anthropic` | `ANTHROPIC_API_KEY` | `pip install "reli-robot[anthropic]"` |
+| `gemini` | `GEMINI_API_KEY` | `pip install "reli-robot[gemini]"` |
 | `openai_compatible` | optional | Ollama, vLLM, llama.cpp, LM Studio, DeepSeek, Groq, OpenRouter, ... |
 
 For fully offline operation, we use a local server such as [Ollama](https://ollama.com) (`ollama pull qwen3:14b`) and configure:
@@ -142,7 +144,7 @@ Multi-step motion plans require confirmation: the user replies *yes*, *ja*, *oui
 reli web -c sim        # http://127.0.0.1:8080
 ```
 
-In the browser, instructions can be typed or spoken. There is also a live map with the destinations and the robot's trail, the camera stream when a camera is configured, and a **STOP** button. Speech is recognised in the browser by default; for server-side recognition, we set `speech.backend: faster_whisper` (with `pip install "reli[speech]"`) or `speech.backend: openai`.
+In the browser, instructions can be typed or spoken. There is also a live map with the destinations and the robot's trail, the camera stream when a camera is configured, and a **STOP** button. Speech is recognised in the browser by default; for server-side recognition, we set `speech.backend: faster_whisper` (with `pip install "reli-robot[speech]"`) or `speech.backend: openai`.
 
 ## Without a robot or an API key
 
@@ -167,7 +169,7 @@ end pose: x=1.56 m, y=0.5 m, heading 18 deg (success)
 `webcam_local` combines the simulated robot with a webcam, SAM 3 and monocular metric depth, so that retrospective queries like *"what do you see?"* and *"where is the cup?"* use real-time perception:
 
 ```bash
-pip install "reli[web,vision]"
+pip install "reli-robot[web,vision]"
 reli web -c webcam_local
 ```
 
@@ -191,7 +193,7 @@ docker run --rm --network host --ipc host rosbridge:noetic
 On the ReLI machine, select the robot configuration:
 
 ```bash
-pip install "reli[ros,vision,web]"
+pip install "reli-robot[ros,vision,web]"
 reli web -c romr_ros1      # ROMR / ROS 1 + move_base
 reli web -c ros2_nav2      # ROS 2 + Nav2
 ```

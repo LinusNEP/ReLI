@@ -3,7 +3,7 @@ requires = ["setuptools>=69", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "reli"
+name = "reli-robot"
 dynamic = ["version"]
 description = "ReLI: cross-lingual language-to-action grounding for human-robot interaction"
 readme = "README.md"
@@ -42,7 +42,7 @@ ros = ["roslibpy>=2.0"]
 web = ["fastapi>=0.110", "uvicorn[standard]>=0.29", "python-multipart>=0.0.9", "opencv-python-headless>=4.9"]
 speech = ["faster-whisper>=1.0"]
 embeddings = ["sentence-transformers>=3.0"]
-all = ["reli[anthropic,gemini,vision,ros,web,speech]"]
+all = ["reli-robot[anthropic,gemini,vision,ros,web,speech]"]
 dev = ["pytest>=8", "ruff>=0.6", "httpx>=0.27", "fastapi>=0.110", "python-multipart>=0.0.9"]
 docs = ["sphinx>=8.0", "sphinx-rtd-theme>=3.0", "myst-parser>=4.0", "sphinx-copybutton>=0.5"]
 

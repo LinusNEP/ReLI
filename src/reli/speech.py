@@ -85,7 +85,7 @@ def build_transcriber(cfg: ReLIConfig) -> Transcriber | None:
             return FasterWhisperTranscriber(cfg)
         except ImportError as exc:
             raise ImportError(
-                "speech.backend 'faster_whisper' needs: pip install 'reli[speech]'"
+                "speech.backend 'faster_whisper' needs: pip install 'reli-robot[speech]'"
             ) from exc
     if cfg.speech.backend == "openai":
         return OpenAITranscriber(cfg)
