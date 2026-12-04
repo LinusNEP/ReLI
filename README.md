@@ -1,4 +1,8 @@
-# ReLI: Cross-Lingual Language-to-Action Grounding for Human-Robot Interaction
+<div align="center">
+
+# ReLI
+
+**ReLI: Cross-Lingual Language-to-Action Grounding for Human-Robot Interaction**
 
 [![Documentation](https://img.shields.io/badge/docs-linusnep.github.io%2FReLI-2a7ae2.svg?logo=readthedocs&logoColor=white)](https://linusnep.github.io/ReLI/)
 [![PyPI](https://img.shields.io/pypi/v/reli-robot.svg)](https://pypi.org/project/reli-robot/)
@@ -6,6 +10,9 @@
 [![CI](https://github.com/LinusNEP/ReLI/actions/workflows/ci.yml/badge.svg)](https://github.com/LinusNEP/ReLI/actions/workflows/ci.yml)
 [![arXiv](https://img.shields.io/badge/arXiv-2505.01862-b31b1b.svg)](https://arxiv.org/abs/2505.01862)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/LinusNEP/ReLI/blob/main/LICENSE)
+
+---
+</div>
 
 ![ReLI overview](https://raw.githubusercontent.com/LinusNEP/ReLI/main/docs/media/hero.webp)
 
