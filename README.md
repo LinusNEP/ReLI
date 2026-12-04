@@ -2,7 +2,7 @@
 
 # ReLI
 
-## Cross-Lingual Language-to-Action Grounding for Human-Robot Interaction
+**Cross-Lingual Language-to-Action Grounding for Human-Robot Interaction**
 
 [![Documentation](https://img.shields.io/badge/docs-linusnep.github.io%2FReLI-2a7ae2.svg?logo=readthedocs&logoColor=white)](https://linusnep.github.io/ReLI/)
 [![PyPI](https://img.shields.io/pypi/v/reli-robot.svg)](https://pypi.org/project/reli-robot/)
